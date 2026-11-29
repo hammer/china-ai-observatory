@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-11-28
-last_automated_run_at: 2026-11-28
+last_research_at: 2026-11-29
+last_automated_run_at: 2026-11-29
 last_run_status: partial
 coverage: >-
-  November 28 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Kingsemi received a first-half filing backfill and the only advanced profile review date.
+  November 29 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Skyverse received a reported adoption update and the only advanced profile review date.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -3845,6 +3845,44 @@ runs:
       leads remain incomplete.
     source_ids:
       - kingsemi-h1-progress-2026-08-26
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: 2026-11-29
+    status: partial
+    companies:
+      - aishengna
+      - amec
+      - cambricon
+      - cxmt
+      - enflame
+      - eoptolink
+      - huawei
+      - innolight
+      - naura
+      - smic
+      - ymtc
+      - yuliangsheng
+      - rslaser
+      - siom
+      - ciomp
+      - moore-threads
+      - skyverse
+    summary: English/Chinese searches overlapped November 21–29 with older context retained. Read NBD’s
+      November 25 Skyverse report; recorded the attributed claim without upgrading it to independent
+      qualification evidence. Primary roadshow Q&A was not retrieved. Only Skyverse profile date
+      advanced. Moore Threads pages 361, 371 and 372 exposed headings and dates but no article body;
+      the advertised 1.358 training ratio and MAGI-2 support require full-source follow-up and were
+      not added as benchmark evidence. RSLaser, SIOM and CIOMP remained search-only coverage. Most
+      priority results repeated existing memory reporting or secondary market commentary. MLPerf
+      Training v6.0 and Inference v6.1 heads unchanged at eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13; no full artifact audit performed. InferenceX
+      unofficial-deployment warning persists. No new matched frontier benchmark verified. Forecasts
+      and benchmark dates unchanged. Private deployments, tenders, yields, volumes, component
+      provenance and earlier unresolved leads remain incomplete.
+    source_ids:
+      - skyverse-brightfield-orders-2026-11-25
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex

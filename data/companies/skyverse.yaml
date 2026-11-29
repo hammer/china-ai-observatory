@@ -16,6 +16,14 @@ key_fact:
   source_ids:
     - skyverse
 facts:
+  - label: Reported bright-field repeat orders
+    value: NBD reports management saying bright-field tools underwent extended validation on domestic
+      advanced-logic and memory lines and secured repeat batch orders from multiple leading customers.
+      Customers, nodes, order sizes, acceptance, sensitivity and throughput remain undisclosed.
+    evidence: reported
+    as_of: 2026-11-25
+    source_ids:
+      - skyverse-brightfield-orders-2026-11-25
   - label: Customer validation and sales
     value: Company says 11 of its 13 equipment families passed leading domestic customer validation
       and generated sales. Mature-process bright-field and X-ray TSV copper-void tools passed validation;
@@ -38,10 +46,11 @@ watch_for:
   - Production throughput
   - Advanced-node and HBM customer qualifications
 source_ids:
+  - skyverse-brightfield-orders-2026-11-25
   - skyverse
   - skyverse-ir-2026-09-11
   - skyverse-2000th-shipment-2026-10-31
-reviewed_at: 2026-11-05
+reviewed_at: 2026-11-29
 slug: skyverse
 layers:
   - metrology
