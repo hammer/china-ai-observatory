@@ -3924,3 +3924,20 @@ runs:
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex
+
+  - date: 2026-11-30
+    status: partial
+    companies:
+      - huawei
+      - cxmt
+      - moore-threads
+      - skyverse
+      - enflame
+      - innolight
+    summary: Completed the November 23–29 weekly synthesis from five in-period disclosures, rereading available original documents and conducting supplemental English/Chinese gap searches. Recorded the ISSCC URL's November 26 draft as a separate source while preserving the November 25 record. Included the in-period Moore Threads source added on November 30 with its addition timing disclosed. No new full company sweep or benchmark-artifact audit; profile and benchmark dates unchanged by this briefing run. Earlier filings, editions, corrections and forecasts preserved. Coverage remains incomplete for private deployments, tenders, production metrics, supplier provenance and unresolved leads.
+    source_ids:
+      - isscc-2027-program-2026-11-26
+      - moore-threads-forgetrain-2026-11-26
+      - skyverse-brightfield-orders-2026-11-25
+      - innolight-buyback-approved-2026-11-24
+      - enflame-briefing-2026-11-23

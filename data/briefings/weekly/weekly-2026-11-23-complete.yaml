@@ -1,0 +1,52 @@
+slug: weekly-2026-11-23-complete
+cadence: weekly
+period_start: '2026-11-23'
+period_end: '2026-11-29'
+through_date: '2026-11-29'
+published_at: '2026-11-30'
+status: complete
+title: Memory research and software tuning advance; production proof remains incomplete
+summary: The week brought memory-conference listings, a vendor training-framework study and reported inspection-tool repeat orders. These strengthen research and adoption evidence without establishing a replenishable domestic supply chain or matched frontier performance. Enflame's customer concentration and InnoLight's approved buyback also sharpen the commercial picture. No dated Observatory forecast changes.
+sections:
+  - heading: Memory research becomes more visible, but supply remains an open question
+    body: The ISSCC advance program lists Huawei custom HBM using wafer-on-wafer hybrid bonding and CXMT bonded DDR5 research in the February 16, 2027 memory session. The November 26 draft retrieved for this briefing confirms those listings; the earlier November 25 source record is retained. This is primary evidence of scheduled research presentations, not completed conference presentations or customer-qualified volume production. It does not identify a complete, replenishable domestic manufacturing and packaging chain. The next evidence threshold is the full papers followed by product-specific yields, qualified shipments and named suppliers. Treating a research listing as commercially available HBM would obscure the principal dependency under review.
+    source_ids:
+      - isscc-2027-program-2026-11-26
+  - heading: Software tuning improves the evidence base without a cross-hardware speedup
+    body: Moore Threads and ModelBest's November 26 developer article reports ForgeTrain versus Megatron-LM on MTT S5000. Qwen3-30B-A3B MFU rises from 26.13% to 35.49% (1.358×); MiniCPM4-0.5B rises from 51.65% to 63.18% (1.223×). These remain vendor results. Microbatch sizes differ, while device count, complete matched configurations, power and independent replication are not established. The reported 300-step loss checks are narrower than full-training time-to-quality. This improves visibility into MUSA software optimization, but does not compare S5000 against NVIDIA hardware. The source was added to the Observatory on November 30; its November 26 publication places it within this week's evidence window.
+    source_ids:
+      - moore-threads-forgetrain-2026-11-26
+  - heading: Inspection-tool repeat orders are an adoption signal
+    body: NBD's November 25 report attributes to Skyverse a claim of extended bright-field equipment validation on logic and memory customer lines and repeat batch orders. Repeat purchases are stronger adoption evidence than a product announcement, but customer identities, acceptance criteria, nodes, throughput and operating performance remain unavailable. The underlying roadshow Q&A was not retrieved. The report therefore supports attributed adoption evidence, not independent qualification or equivalence to foreign inspection equipment. Order conversion into accepted, productive installations remains the important follow-up.
+    source_ids:
+      - skyverse-brightfield-orders-2026-11-25
+  - heading: Commercial scale still depends on concentrated demand and execution
+    body: At its November 23 results briefing, Enflame management expected Tencent to remain a large share of sales while seeking other customers. Its 2027 consolidated-profitability expectation was conditional on operating conditions, demand, orders, delivery timing and costs. This is a management forecast, not achieved earnings. Concentrated demand can support scale but leaves diversification and customer bargaining power material to the commercial assessment. No change to the Observatory's own dated forecasts follows from management's target alone.
+    source_ids:
+      - enflame-briefing-2026-11-23
+  - heading: InnoLight moves from a buyback proposal to board approval
+    body: The November 24 filing records a board-approved RMB 2–4 billion repurchase, capped at RMB 600 per share and limited to three months from approval. This advances the proposal covered in the previous weekly edition, which remains preserved. Approval is distinct from completed purchases; it also allocates capital to shares rather than establishing new manufacturing capacity. No additional optical-module output or component independence is inferred from it.
+    source_ids:
+      - innolight-buyback-approved-2026-11-24
+  - heading: Forecasts and the next evidence thresholds
+    body: No dated Observatory forecast changes. The recorded reviews did not verify a new matched contemporary Chinese-versus-foreign end-to-end benchmark; this is a limit of coverage, not proof that none exists. MLPerf repository-head checks are not exhaustive artifact audits, and standardized submitter-run measurements are not automatically independent. The priorities remain qualified memory shipments, accepted inspection tools and reproducible training or inference results with matched quality and operating conditions. Software progress, research listings and commercial expectations cannot substitute for those measurements.
+    source_ids:
+      - mlperf-training
+      - mlperf-inference-6-1
+      - isscc-2027-program-2026-11-26
+      - skyverse-brightfield-orders-2026-11-25
+news_ids:
+  - isscc-memory-listings-2026-11-25
+  - moore-threads-forgetrain-2026-11-26
+  - skyverse-brightfield-orders-2026-11-25
+  - innolight-buyback-approved-2026-11-24
+  - enflame-briefing-2026-11-23
+source_ids:
+  - isscc-2027-program-2026-11-26
+  - moore-threads-forgetrain-2026-11-26
+  - skyverse-brightfield-orders-2026-11-25
+  - innolight-buyback-approved-2026-11-24
+  - enflame-briefing-2026-11-23
+  - mlperf-training
+  - mlperf-inference-6-1
+coverage_note: This closed-period edition synthesizes five archived disclosures public November 23–29. Their available documents were reread on November 30; the mutable ISSCC URL now serves a November 26 draft, recorded separately without rewriting the earlier version. Supplemental English/Chinese searches checked memory, manufacturing and accelerator gaps; repeated secondary HBM commentary was not upgraded to new production evidence. Earlier filings backfilled during the week are not relabeled as November events. This was a focused synthesis, not a new comprehensive company sweep or benchmark-artifact audit. No company or benchmark review date advances in this briefing run. Daily coverage remained partial, including private deployments, unindexed disclosures, tenders, production yields, tool acceptance and component provenance. MAGI-2 and other previously unresolved leads remain open. Complete denotes the closed calendar period, not exhaustive research. Earlier editions, corrections and dated judgments are preserved.
