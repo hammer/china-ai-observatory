@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-11-29
-last_automated_run_at: 2026-11-29
+last_research_at: 2026-11-30
+last_automated_run_at: 2026-11-30
 last_run_status: partial
 coverage: >-
-  November 29 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Skyverse received a reported adoption update and the only advanced profile review date.
+  November 30 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Moore Threads received a vendor-study update and the only advanced profile review date.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -3883,6 +3883,44 @@ runs:
       provenance and earlier unresolved leads remain incomplete.
     source_ids:
       - skyverse-brightfield-orders-2026-11-25
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: 2026-11-30
+    status: partial
+    companies:
+      - aishengna
+      - amec
+      - cambricon
+      - cxmt
+      - enflame
+      - eoptolink
+      - huawei
+      - innolight
+      - naura
+      - smic
+      - ymtc
+      - yuliangsheng
+      - rslaser
+      - siom
+      - ciomp
+      - moore-threads
+      - hwatsing
+    summary: English/Chinese searches overlapped November 22–30, retaining older context. Resolved
+      the Moore Threads training-headline lead by reading its full developer article; added an
+      attributed study and advanced only that profile date. MAGI-2 remains unresolved. RSLaser,
+      SIOM, CIOMP and Hwatsing remained search-only coverage; procurement and market-commentary
+      leads were not accepted as production evidence. Priority searches chiefly returned existing
+      memory coverage and secondary synthesis. MLPerf Training v6.0 and Inference v6.1 repository
+      heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13; no full artifact audit was performed.
+      InferenceX still displays an unofficial-deployment warning; dashboard performance claims
+      were not accepted. No new matched frontier hardware comparison verified. Historical
+      studies and forecasts preserved. Private deployments, tenders, yields, volumes, component
+      provenance and other unresolved leads remain incomplete.
+    source_ids:
+      - moore-threads-forgetrain-2026-11-26
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex

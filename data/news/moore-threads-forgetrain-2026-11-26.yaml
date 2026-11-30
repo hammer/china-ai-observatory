@@ -1,0 +1,13 @@
+slug: moore-threads-forgetrain-2026-11-26
+published_at: 2026-11-26
+event_date: null
+title: Moore Threads publishes ForgeTrain training-framework comparison
+summary: Moore Threads and ModelBest report framework tuning results on S5000. Benchmark register records the configuration and limitations.
+impact: This resolves the previously unverified headline; it does not establish matched frontier hardware parity.
+companies:
+  - moore-threads
+source_ids:
+  - moore-threads-forgetrain-2026-11-26
+evidence: vendor
+added_at: 2026-11-30
+correction_of: null

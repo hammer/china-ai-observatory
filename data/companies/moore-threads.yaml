@@ -59,6 +59,12 @@ facts:
     as_of: '2026-09-30'
     source_ids:
     - moore-threads-q3-2026-10-29
+  - label: ForgeTrain framework study
+    value: Vendor study compares ForgeTrain with Megatron-LM on MTT S5000; see benchmark register for setup and limits.
+    evidence: vendor
+    as_of: 2026-11-26
+    source_ids:
+      - moore-threads-forgetrain-2026-11-26
 watch_for:
   - Real application portability
   - Sustained training throughput
@@ -70,7 +76,8 @@ source_ids:
   - moore-threads-wuxi-center-2026-09-02
   - moore-threads-wuxi-center-primary-2026-10-16
   - moore-threads-q3-2026-10-29
-reviewed_at: 2026-11-04
+  - moore-threads-forgetrain-2026-11-26
+reviewed_at: 2026-11-30
 slug: moore-threads
 layers:
   - accelerators

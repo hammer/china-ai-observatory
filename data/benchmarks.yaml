@@ -12,7 +12,11 @@ assessment: Follow-up through November 2 did not verify a matched independent en
   A Pengcheng Laboratory preprint adds measured Ascend 910C scientific-computing results against
   A800/H800 controls, but it is not a model-training or inference comparison and does not use current
   frontier foreign hardware. Absence of a verified public result is not evidence of incapability.
-reviewed_at: 2026-11-02
+  November 30 follow-up adds a vendor framework study below, not a matched frontier hardware result.
+  MLPerf repository-head checks were unchanged; this was not a full artifact audit. The retrieved
+  InferenceX dashboard now warns that its deployment is unofficial and its data may be modified or
+  outdated, so current dashboard claims were not accepted as verified evidence.
+reviewed_at: 2026-11-30
 comparison:
   title: DeepSeek-R1 on Ascend 910C and H100
   date: 2025-06
@@ -126,3 +130,14 @@ studies:
       against foreign hardware.
     source_ids:
       - hifloat4
+  - title: ForgeTrain versus Megatron-LM on MTT S5000
+    evidence: vendor
+    date: "2026-11-26 publication; test date unspecified"
+    finding: Moore Threads/ModelBest report Qwen3-30B-A3B MFU 35.49% versus 26.13% (1.358×),
+      and MiniCPM4-0.5B MFU 63.18% versus 51.65% (1.223×). Both use BF16 parameters/gradients
+      and FP32 master weights. Microbatches differ; 300-step loss checks do not establish
+      full-training time-to-quality. Benchmark device count, complete matched configuration,
+      power and independent replication are not established. These are framework comparisons
+      on S5000, not NVIDIA hardware speedups.
+    source_ids:
+      - moore-threads-forgetrain-2026-11-26
