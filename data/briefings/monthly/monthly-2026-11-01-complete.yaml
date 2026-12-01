@@ -1,0 +1,148 @@
+slug: monthly-2026-11-01-complete
+cadence: monthly
+period_start: 2026-11-01
+period_end: 2026-11-30
+through_date: 2026-11-30
+published_at: 2026-12-01
+status: complete
+title: Domestic adoption broadens while production and foreign-input constraints persist
+summary: November links domestic accelerators more closely to operating model services and strengthens
+  equipment-adoption evidence. Memory research, high foundry utilization and optical development do not
+  yet establish independently measured frontier parity or a replenishable domestic supply chain. No dated
+  forecast changes.
+sections:
+  - heading: Domestic compute moves closer to operating model services
+    body: Alibaba's November 19 call says Qwen is training its next model on T-Head chips and Model Studio
+      already serves inference on domestic chips. It targets V900 mass production in calendar Q1 2027 and
+      commercial-scale supernode clusters in Q2. This connects claimed domestic hardware adoption to a
+      major model and cloud platform more directly than shipment announcements alone. It remains company
+      testimony without disclosed training time-to-quality, installed device counts, energy or recovery
+      measurements. The planned rollout must be evaluated separately from existing use. November
+      therefore strengthens the adoption thesis without establishing frontier training efficiency or a
+      replenishable domestic manufacturing chain.
+    source_ids:
+      - alibaba-compute-call-2026-11-19
+  - heading: Foundry activity is high, but expansion has physical constraints
+    body: SMIC's November 12 filing reports Q3 utilization of 97.3%, versus 93.7% in Q2, and quarter-end
+      monthly capacity of 1,116,750 eight-inch-equivalent standard-logic wafers. These are aggregate
+      foundry measures, not November output or qualified advanced-AI-chip capacity. At its November 13
+      briefing, management reportedly cited equipment delivery times of 16–24 months and possible
+      disruption to capital-spending execution while retaining its 2026 expansion plan. Its expectation
+      of tight supply in 2027 and an AI-memory balance around mid-to-late 2028 remains a management
+      forecast. The implication is that demand and funding alone cannot make installed, qualified
+      capacity available on schedule.
+    source_ids:
+      - smic-q3-2026-11-12
+      - smic-supply-outlook-2026-11-13
+  - heading: Equipment evidence improves when operating stages remain separate
+    body: AMEC's November 2 investor record reports a production 60:1 etcher with uptime above 90%, while its
+      90:1 successor remains under customer validation. The uptime claim lacks a fleet definition,
+      measurement window and independent verification. ACM's November 5 release reports Q3 shipments of
+      $343.5 million, explicitly including first tools awaiting customer acceptance. NBD's November 25
+      report attributes repeat bright-field orders to Skyverse following extended customer-line
+      validation; the underlying roadshow Q&A and detailed acceptance metrics remain unavailable.
+      Together these disclosures support progress across equipment categories, but shipment value, repeat
+      orders, validation and accepted productive installations cannot be combined into a single measure
+      of domestic capacity.
+    source_ids:
+      - amec-ir-2026-11-02
+      - acm-parent-q3-2026-11-05
+      - skyverse-brightfield-orders-2026-11-25
+  - heading: Memory research and demand visibility do not yet settle HBM supply
+    body: CXMT's November 17 briefing described negotiations with leading customers for long-term supply
+      agreements. That supports demand-planning efforts, not disclosed executed volumes or HBM
+      deliveries. The November 26 ISSCC draft lists Huawei custom HBM with wafer-on-wafer hybrid bonding
+      and CXMT bonded DDR5 research for February 2027. These are scheduled research presentations, not
+      completed presentations or proof of customer-qualified memory volume. Neither the negotiations nor
+      the program identifies a complete replenishable domestic HBM chain. The evidence needed next is
+      product-specific yield, stack qualification, delivered volume and named fabrication and packaging
+      inputs. Earlier memory assessments remain historical judgments rather than being overwritten by
+      research announcements.
+    source_ids:
+      - cxmt-lta-2026-11-17
+      - isscc-2027-program-2026-11-26
+  - heading: Optical progress exposes a concrete foreign manufacturing dependency
+    body: "Tower and InnoLight's November 3 announcement places InnoLight's first NPO device in early
+      production on Tower's PH18M silicon-photonics process in California, alongside multiple
+      300mm-platform tape-outs. This is a concrete example of Chinese product development using foreign
+      fabrication. It strengthens the product-development record while limiting any inference of domestic
+      supply independence. Early device production is also narrower than qualified high-volume modules or
+      deployed network performance. InnoLight's November 24 filing advances its buyback from proposal to
+      board approval: RMB 2–4 billion, a RMB 600 price cap and up to three months from approval. That
+      capital allocation does not itself fund new industrial capacity or establish completed purchases.
+      The prior proposal remains preserved."
+    source_ids:
+      - innolight-tower-npo-2026-11-03
+      - innolight-buyback-approved-2026-11-24
+  - heading: Software measurements become more specific; commercial concentration persists
+    body: Moore Threads and ModelBest's November 26 study reports ForgeTrain MFU of 35.49% versus
+      Megatron-LM's 26.13% for Qwen3-30B-A3B on S5000, a 1.358× framework result. Microbatches differ;
+      device counts, complete matched configurations, power and independent replication are not
+      established. Short loss-alignment checks do not measure full-training time-to-quality, and this is
+      not an NVIDIA hardware comparison. Separately, Enflame management said on November 23 that Tencent
+      would remain a large share of sales while it pursued diversification, with 2027 profitability
+      conditional on business assumptions. Software usability can improve alongside unresolved
+      performance economics and customer concentration; neither adoption nor a profitability target
+      settles those questions.
+    source_ids:
+      - moore-threads-forgetrain-2026-11-26
+      - enflame-briefing-2026-11-23
+  - heading: Forecasts and what would change the assessment
+    body: No dated Observatory forecast changes. November is consistent with useful domestic compute
+      advancing faster than full supply-chain independence. The reviewed record did not verify a new
+      matched contemporary Chinese-versus-foreign end-to-end benchmark; this is a coverage limit, not a
+      claim that none exists. Repository-head checks do not audit every MLPerf artifact, and standardized
+      submitter-run results are not automatically independent. Priority milestones remain delivered V900
+      systems, customer-qualified domestic HBM, accepted equipment with sustained operating metrics, and
+      reproducible training or inference comparisons matched for quality, precision, scale and operating
+      conditions. Foreign fabrication dependencies and equipment delivery constraints remain relevant
+      even when Chinese-designed products sell successfully.
+    source_ids:
+      - alibaba-compute-call-2026-11-19
+      - isscc-2027-program-2026-11-26
+      - smic-supply-outlook-2026-11-13
+      - innolight-tower-npo-2026-11-03
+      - mlperf-training
+      - mlperf-inference-6-1
+news_ids:
+  - alibaba-compute-call-2026-11-19
+  - smic-q3-2026-11-12
+  - smic-supply-outlook-2026-11-13
+  - amec-ir-2026-11-02
+  - acm-parent-q3-2026-11-05
+  - skyverse-brightfield-orders-2026-11-25
+  - cxmt-lta-2026-11-17
+  - isscc-memory-listings-2026-11-25
+  - innolight-tower-npo-2026-11-03
+  - innolight-buyback-approved-2026-11-24
+  - moore-threads-forgetrain-2026-11-26
+  - enflame-briefing-2026-11-23
+source_ids:
+  - alibaba-compute-call-2026-11-19
+  - smic-q3-2026-11-12
+  - smic-supply-outlook-2026-11-13
+  - amec-ir-2026-11-02
+  - acm-parent-q3-2026-11-05
+  - skyverse-brightfield-orders-2026-11-25
+  - cxmt-lta-2026-11-17
+  - isscc-2027-program-2026-11-26
+  - innolight-tower-npo-2026-11-03
+  - innolight-buyback-approved-2026-11-24
+  - moore-threads-forgetrain-2026-11-26
+  - enflame-briefing-2026-11-23
+  - mlperf-training
+  - mlperf-inference-6-1
+coverage_note: This closed-calendar-month synthesis selects 12 disclosures from 27 in-period archived
+  news records. It is thematic, not an exhaustive inventory. Quarterly operating figures published in
+  November retain their Q3 measurement period. December 1 work reread core Alibaba, SMIC,
+  Tower/InnoLight, CXMT and ACM sources and reused the recently checked AMEC, Skyverse, ISSCC, Moore
+  Threads, Enflame and buyback documents. English/Chinese gap searches found Reuters reports concerning
+  tighter TSMC and overseas-compute access; direct retrieval was unavailable (the Yahoo relay was
+  rate-limited), and underlying rule text was not verified, so legal scope and quantitative effects
+  remain unresolved rather than asserted here. The YMTC domestic-tool report also could not be reread
+  directly; this is a limitation of this synthesis, not a retraction of the existing archive. Other gaps
+  include private deployments, unindexed tenders, yields, customer acceptance and component provenance.
+  No full benchmark-artifact audit or new comprehensive company review was performed. No company, source
+  or benchmark review date advances in this briefing run. The December 1 AMEC summary repair aligns
+  existing November facts and is not a new in-period event. Earlier reports, source versions, corrections
+  and dated forecasts are preserved. Complete refers to the closed period, not exhaustive coverage.

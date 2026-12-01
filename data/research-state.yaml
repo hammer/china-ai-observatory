@@ -3982,3 +3982,38 @@ runs:
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex
+
+  - date: 2026-12-01
+    status: partial
+    companies:
+      - thead
+      - smic
+      - amec
+      - acm
+      - skyverse
+      - cxmt
+      - huawei
+      - innolight
+      - moore-threads
+      - enflame
+    summary: Completed November 1–30 monthly synthesis, selecting 12 of 27 in-period archived disclosures.
+      Reread core sources and searched English/Chinese policy, manufacturing and memory gaps. Direct
+      Reuters retrieval was unavailable and a Yahoo relay was rate-limited; rule-text verification and YMTC
+      rereading remain unresolved. No new company sweep, benchmark-artifact audit or date advancement for
+      profiles, sources or benchmarks. Historical reports and forecasts preserved; private deployments,
+      tenders, qualified production metrics and supplier provenance remain incomplete.
+    source_ids:
+      - alibaba-compute-call-2026-11-19
+      - smic-q3-2026-11-12
+      - smic-supply-outlook-2026-11-13
+      - amec-ir-2026-11-02
+      - acm-parent-q3-2026-11-05
+      - skyverse-brightfield-orders-2026-11-25
+      - cxmt-lta-2026-11-17
+      - isscc-2027-program-2026-11-26
+      - innolight-tower-npo-2026-11-03
+      - innolight-buyback-approved-2026-11-24
+      - moore-threads-forgetrain-2026-11-26
+      - enflame-briefing-2026-11-23
+      - mlperf-training
+      - mlperf-inference-6-1
