@@ -1,11 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-11-30
-last_automated_run_at: 2026-11-30
+last_research_at: 2026-12-01
+last_automated_run_at: 2026-12-01
 last_run_status: partial
 coverage: >-
-  November 30 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Moore Threads received a vendor-study update and the only advanced profile review date.
+  December 1 partial screening covered 12 priority companies and five oldest remaining profiles.
+  AMEC’s existing facts were rechecked against a CNInfo PDF mirror; a stale summary was corrected.
+  Only AMEC’s company review date advanced. No new news event was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -3941,3 +3942,43 @@ runs:
       - skyverse-brightfield-orders-2026-11-25
       - innolight-buyback-approved-2026-11-24
       - enflame-briefing-2026-11-23
+
+  - date: 2026-12-01
+    status: partial
+    companies:
+      - aishengna
+      - amec
+      - cambricon
+      - cxmt
+      - enflame
+      - eoptolink
+      - huawei
+      - innolight
+      - naura
+      - smic
+      - ymtc
+      - yuliangsheng
+      - rslaser
+      - siom
+      - ciomp
+      - hwatsing
+      - ligent
+    summary: English/Chinese searches covered the November 23–December 1 overlap and older-context follow-up.
+      Rechecked AMEC's November 2 investor record via its CNInfo PDF mirror
+      (https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261102/fdfaa78e65478072a81128d3b0e99eef.pdf).
+      The facts were already recorded; corrected only the assessment's stale uptime wording and added no duplicate news. Only AMEC profile date advanced. The reported 80-week
+      order-visibility headline was not traced to primary evidence and was not added. Ligent's November 12
+      conference article was inspected without accepting new shipment or qualification claims. SIOM research
+      listings and procurement leads, CIOMP institutional news, RSLaser listings and Hwatsing searches did not
+      establish new production evidence. A supplier-customer lead involving Yuliangsheng remains unverified.
+      Other priority searches largely repeated memory coverage and market commentary. MLPerf Training v6.0
+      and Inference v6.1 repository heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13; no full artifact audit performed. InferenceX still displays
+      an unofficial-deployment warning and its dashboard claims were not accepted. No new matched frontier
+      comparison verified; benchmark review date and forecasts preserved. Private deployments, unindexed
+      disclosures, tenders, yields, qualified volumes, supplier provenance and earlier leads remain incomplete.
+    source_ids:
+      - amec-ir-2026-11-02
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
