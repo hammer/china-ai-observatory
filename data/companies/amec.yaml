@@ -23,6 +23,13 @@ key_fact:
   source_ids:
     - amec-2026-h1-report
 facts:
+  - label: Reported component delivery bottleneck
+    value: Jiemian reports component shortages delaying AMEC orders; affected tool counts and delivery slippage
+      are undisclosed.
+    evidence: reported
+    as_of: '2026-12-01'
+    source_ids:
+    - equipment-component-shortages-2026-12-01
   - label: Reported installed reaction-chamber scale
     value: China Star Market reported that AMEC had more than 8,800 cumulative reaction chambers
       operating in over 220 domestic and overseas production lines at more than 100 customers by
@@ -117,6 +124,7 @@ watch_for:
   - Signed Qinghe Jingyuan financing and independently verified bonding-tool customer acceptance
   - Customer qualification and production metrics for XD-RIE and Unicore AM
 source_ids:
+  - equipment-component-shortages-2026-12-01
   - amec-ir-2026-11-02
   - amec
   - amec-evaluation-reuters-2026-08-05
@@ -125,7 +133,7 @@ source_ids:
   - amec-qinghe-jingyuan-investment-2026-10-13
   - guoxin-expo-2026-10-12
   - amec-q3-2026-10-31
-reviewed_at: 2026-12-01
+reviewed_at: 2026-12-02
 slug: amec
 layers:
   - equipment

@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-01
-last_automated_run_at: 2026-12-01
+last_research_at: 2026-12-02
+last_automated_run_at: 2026-12-02
 last_run_status: partial
 coverage: >-
-  December 1 partial screening covered 12 priority companies and five oldest remaining profiles.
-  AMEC’s existing facts were rechecked against a CNInfo PDF mirror; a stale summary was corrected.
-  Only AMEC’s company review date advanced. No new news event was verified.
+  December 2 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Added two events and updated NAURA, AMEC and Huawei; only those company review dates advanced.
+  Benchmark documentation was reviewed without rerunning workloads or auditing every MLPerf artifact.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4017,3 +4017,48 @@ runs:
       - enflame-briefing-2026-11-23
       - mlperf-training
       - mlperf-inference-6-1
+
+  - date: '2026-12-02'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - hwatsing
+    - ligent
+    summary: English/Chinese searches screened the November 24–December 2 overlap plus older-context leads. Read
+      original Jiemian reporting and NAURA’s Q3 filing; the Eastmoney syndication established the December 1
+      publication date and was not independent corroboration. Excluded varying supplier-profit figures and unverified
+      domestic-replacement qualification claims. Inspected DeepInfer README, benchmark recipes, evaluation documentation
+      and deployment Q&A at the December 1 commit; verified those three cited documents are unchanged in December
+      2 head 68f0edbe7f273b2465303b014a5b763b0d3643df. Preserved the October release snapshot and dated forecasts.
+      Ligent’s October capacity article was reread and already recorded; no duplicate event. RSLaser listings,
+      CIOMP institutional news, Hwatsing searches and SIOM indexed research did not establish new qualified production.
+      SIOM wavefront article body retrieval was incomplete, so no backfill accepted. Other priority results largely
+      repeated known disclosures or unaudited commentary. MLPerf Training v6.0 and Inference v6.1 heads remain
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and 6623c6c8bac460c46a8768ac261bc0889c9c7f13; no full artifact
+      audit. InferenceX still warns of an unofficial deployment; dashboard claims excluded. No independent matched
+      frontier result verified. Private deployments, tenders, qualification metrics, component provenance and
+      earlier policy leads remain incomplete.
+    source_ids:
+    - equipment-component-shortages-2026-12-01
+    - naura-q3-2026-10-30
+    - deepinfer-ascend-update-2026-12-01
+    - deepinfer-sweeps-2026-12-01
+    - deepinfer-deployment-2026-12-01
+    - ligent-qingdao-capacity-2026-10-23
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex

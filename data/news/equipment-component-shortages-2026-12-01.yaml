@@ -1,0 +1,19 @@
+slug: equipment-component-shortages-2026-12-01
+published_at: '2026-12-01'
+event_date: null
+title: Component shortages reportedly constrain NAURA and AMEC deliveries
+summary: Jiemian reports about RMB 85 billion of NAURA orders, with delivery constrained by flow controllers,
+  specialty steel and sensors. An overseas-component distributor reports lead times up to 100 weeks for some
+  HORIBA MFC models; AMEC also faces parts shortages.
+impact: These are attributed supply-chain reports, not audited backlog or accepted-tool counts. NAURA’s filing
+  separately confirms material-related delivery pressure without naming inputs. Qualified domestic replacement
+  capacity remains unquantified.
+companies:
+- naura
+- amec
+source_ids:
+- equipment-component-shortages-2026-12-01
+- naura-q3-2026-10-30
+evidence: reported
+added_at: '2026-12-02'
+correction_of: null

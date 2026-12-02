@@ -1,0 +1,19 @@
+slug: deepinfer-ascend-update-2026-12-01
+published_at: '2026-12-01'
+event_date: '2026-12-01'
+title: DeepInfer publishes Ascend 950DT benchmark paths and deployment details
+summary: DeepSeek’s December 1 commit adds Ascend performance plots and production-path updates for V4.1-Flash;
+  its internal changelog labels the performance update November 28. The release requires CANN 9.3 and now lists
+  batch-invariant inference and deterministic sampling on Ascend.
+impact: Public recipes improve inspectability, but prefill device counts differ and decode curves assume draft
+  acceptance. KV-cache service, full disaggregation and replica load balancing remain outside the release.
+  This extends the October snapshot without establishing independent end-to-end parity.
+companies:
+- huawei
+source_ids:
+- deepinfer-ascend-update-2026-12-01
+- deepinfer-sweeps-2026-12-01
+- deepinfer-deployment-2026-12-01
+evidence: primary
+added_at: '2026-12-02'
+correction_of: null

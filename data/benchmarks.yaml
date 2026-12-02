@@ -16,7 +16,9 @@ assessment: Follow-up through November 2 did not verify a matched independent en
   MLPerf repository-head checks were unchanged; this was not a full artifact audit. The retrieved
   InferenceX dashboard now warns that its deployment is unofficial and its data may be modified or
   outdated, so current dashboard claims were not accepted as verified evidence.
-reviewed_at: 2026-11-30
+  December 2 adds DeepSeek-authored Ascend 950DT and SM100 stage benchmarks and deployment disclosures.
+  These improve public evidence but do not resolve matched independent end-to-end performance.
+reviewed_at: 2026-12-02
 comparison:
   title: DeepSeek-R1 on Ascend 910C and H100
   date: 2025-06
@@ -141,3 +143,19 @@ studies:
       on S5000, not NVIDIA hardware speedups.
     source_ids:
       - moore-threads-forgetrain-2026-11-26
+  - title: DeepInfer Ascend 950DT versus SM100 stage benchmarks
+    evidence: vendor
+    date: 2026-12-01 public commit; internal changelog November 28; measurement dates unspecified
+    finding: DeepSeek publishes V4.1-Flash plots using 8 Ascend NPUs versus 4 SM100 GPUs for prefill and 64 devices
+      on each platform for decode, within single scale-up domains. Example sweeps use 131072-token context and
+      4096 uncached prefill tokens; prefill batch grids differ. Decode curves assume 75% per-token draft acceptance
+      (effective factor 3.25), not measured acceptance. The Q&A quotes off-peak revenue per accelerator-hour
+      of US$17.6 for 950DT-PC16 UBL128 versus US$47.5 for SM100; revenue is not profit or energy efficiency.
+      These online economics are distinct from offline stage sweeps. Full serving infrastructure is unpublished.
+      Exact foreign product/configuration, matched precision and quality, power, fleet size and recovery conditions
+      are not established for an independent end-to-end comparison. The Observatory inspected documentation,
+      did not rerun benchmarks, and derives no hardware speedup.
+    source_ids:
+    - deepinfer-ascend-update-2026-12-01
+    - deepinfer-sweeps-2026-12-01
+    - deepinfer-deployment-2026-12-01
