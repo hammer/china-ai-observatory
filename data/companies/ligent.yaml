@@ -6,10 +6,10 @@ counterparts:
 priority: 2
 stage: Commercial
 role: Optical transceivers, optical chips and network terminals for data-center and telecom links.
-assessment: Ligent combines optical modules with some chip and terminal development and has raised
-  substantial capital for faster products and capacity. Reuters reported an analyst's view that its
-  current shipments remain weighted toward lower-speed modules; high-speed shipment mix, customer
-  qualification, manufacturing yield and critical component provenance remain undisclosed.
+assessment: Ligent combines modules, optical chips and terminals. Its undated corporate profile claims
+  batch production of 800G/1.6T modules. The September Reuters analyst assessment of lower-speed shipment
+  weighting remains historical context. Datacom revenue share is not a high-speed shipment mix;
+  customer qualification, yield, unit volumes and critical component provenance remain undisclosed.
 key_fact:
   label: IPO capital for R&D and capacity
   value: Raised HKD 5.67 billion; plans about 52.9% of net proceeds for product and chip R&D and 25.1% for capacity expansion
@@ -18,6 +18,20 @@ key_fact:
   source_ids:
     - ligent-ipo-2026-09-22
 facts:
+  - label: Datacom revenue mix
+    value: Company reports datacom optical-module revenue share of 69.4% in H1 2026 versus 24.9% in 2023.
+      The profile does not break this share down by module speed.
+    evidence: vendor
+    as_of: '2026-06-30'
+    source_ids:
+    - ligent-corporate-profile-reviewed-2026-12-03
+  - label: High-speed batch-production claim
+    value: The undated corporate profile reviewed on December 3 claims batch production of 800G and 1.6T
+      modules. Production start dates, unit volumes, named customers and yields are not disclosed.
+    evidence: vendor
+    as_of: '2026-12-03'
+    source_ids:
+    - ligent-corporate-profile-reviewed-2026-12-03
   - label: High-speed product portfolio
     value: Company lists 400G, 800G and 1.6T pluggable transceiver families; the site does not establish shipment mix, customer qualification or production yield.
     evidence: vendor
@@ -52,11 +66,12 @@ watch_for:
   - Optical DSP, laser and analog-component provenance
   - Capacity additions, manufacturing yield and performance per watt
 source_ids:
+  - ligent-corporate-profile-reviewed-2026-12-03
   - ligent-qingdao-capacity-2026-10-23
   - ligent
   - ligent-ipo-2026-09-22
   - ligent-cioe-2026-09-07
-reviewed_at: 2026-11-07
+reviewed_at: 2026-12-03
 slug: ligent
 layers:
   - photonics

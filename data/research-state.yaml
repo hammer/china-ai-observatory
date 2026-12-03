@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-02
-last_automated_run_at: 2026-12-02
+last_research_at: 2026-12-03
+last_automated_run_at: 2026-12-03
 last_run_status: partial
 coverage: >-
-  December 2 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Added two events and updated NAURA, AMEC and Huawei; only those company review dates advanced.
-  Benchmark documentation was reviewed without rerunning workloads or auditing every MLPerf artifact.
+  December 3 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Ligent received a sourced corporate-profile backfill and the only new company review date.
+  No dated news event or new matched independent benchmark was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4059,6 +4059,47 @@ runs:
     - deepinfer-sweeps-2026-12-01
     - deepinfer-deployment-2026-12-01
     - ligent-qingdao-capacity-2026-10-23
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex
+
+  - date: '2026-12-03'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - hwatsing
+    - ligent
+    summary: English/Chinese searches covered the November 25–December 3 overlap and older-context results. Read
+      Ligent’s corporate profile and news index; added company-attributed datacom mix and batch-production claims.
+      Publication date is unknown, so the source is undated and no news event was invented. Preserved its historical
+      portfolio facts and qualified the older analyst assessment in current prose. Priority searches mostly repeated
+      already-recorded equipment constraints, memory reports and DeepInfer coverage. A November 30 third-party
+      call summary contained unverified HBM yields, chip delivery counts and forecasts; none were accepted. A
+      December 2 distributor page about Yuliangsheng did not establish original manufacturing evidence. RSLaser
+      results repeated older reporting; SIOM and CIOMP institutional listings did not establish new qualified
+      lithography production; Hwatsing results repeated November 5 coverage. Targeted official-domain searches
+      were sparse. MLPerf Training v6.0 and Inference v6.1 heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421
+      and 6623c6c8bac460c46a8768ac261bc0889c9c7f13; DeepInfer remains 68f0edbe7f273b2465303b014a5b763b0d3643df.
+      These were head checks, not workload reruns or full artifact audits. InferenceX still displays its unofficial-copy
+      warning; dashboard claims excluded. Other company dates, benchmark review date, historical reports and
+      forecasts preserved. Private deployments, unindexed disclosures, tenders, production metrics, component
+      provenance and unresolved policy leads remain incomplete.
+    source_ids:
+    - ligent-corporate-profile-reviewed-2026-12-03
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex
