@@ -19,6 +19,12 @@ key_fact:
     - enflame-ipo
     - enflame-teardown
 facts:
+  - label: Prospective Tencent spending
+    value: Reuters sources say Tencent may increase spending on Enflame; no finalized allocation was reported.
+    evidence: reported
+    as_of: 2026-12-02
+    source_ids:
+      - cloud-chip-budget-shift-2026-12-02
   - label: Prepayments and operating cash needs
     value: The unaudited September 30 balance sheet reports RMB 7.709 billion of prepayments, versus RMB
       388.132 million at year-end, and RMB 6.385 billion of contract liabilities, versus RMB 346.042
@@ -82,6 +88,7 @@ watch_for:
   - Independent training and inference results
   - Operating ESL64-O deployments with card count, topology, utilization, reliability and power data
 source_ids:
+  - cloud-chip-budget-shift-2026-12-02
   - enflame-briefing-2026-11-23
   - enflame-q3-2026-10-31
   - enflame-ipo
@@ -89,7 +96,7 @@ source_ids:
   - guoxin-expo-2026-10-12
   - enflame-ciif-release-2026-10-16
   - enflame-tencent-inference-2026-10-29
-reviewed_at: 2026-11-24
+reviewed_at: 2026-12-04
 slug: enflame
 layers:
   - accelerators

@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-03
-last_automated_run_at: 2026-12-03
+last_research_at: 2026-12-04
+last_automated_run_at: 2026-12-04
 last_run_status: partial
 coverage: >-
-  December 3 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Ligent received a sourced corporate-profile backfill and the only new company review date.
-  No dated news event or new matched independent benchmark was verified.
+  December 4 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Added two attributed news records and updated Enflame and RoboTechnik facts and review dates.
+  Benchmark repository heads were checked; no new matched independent comparison was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4100,6 +4100,49 @@ runs:
       provenance and unresolved policy leads remain incomplete.
     source_ids:
     - ligent-corporate-profile-reviewed-2026-12-03
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex
+
+  - date: '2026-12-04'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - hwatsing
+    - robotechnik
+    summary: English/Chinese grouped and targeted searches covered the November 26–December 4 overlap and older
+      context. Read the December 2 Reuters original and November 30 Caiwen report; added two news records and
+      facts for Enflame and RoboTechnik. Only those two company review dates advanced. The other affected suppliers
+      are linked through the canonical news record; their profiles were not substantively refreshed. Read a
+      third-party reproduction of RoboTechnik investor replies, but did not add its detailed insertion2/insertion3
+      acceptance and delivery claims without retrieving the original exchange-hosted reply. Institutional SIOM/CIOMP
+      listings were indexed but direct opens failed; no new qualified lithography production was established.
+      RSLaser and Aishengna/Yuliangsheng results were older context. Hwatsing coverage remained search-only;
+      a conference invitation and secondary thinning-tool lead did not establish new acceptance. Equipment and
+      optics results largely repeated existing records; no duplicate events added. MLPerf Training v6.0 and
+      Inference v6.1 heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and 6623c6c8bac460c46a8768ac261bc0889c9c7f13;
+      DeepInfer remains 68f0edbe7f273b2465303b014a5b763b0d3643df. These were repository-head checks, not full
+      artifact audits or workload reruns. InferenceX still displays an unofficial-copy warning, so its dashboard
+      claims were excluded. Benchmark review date, historical reports, corrections and forecasts were preserved.
+      Private deployments, unindexed disclosures, tenders, production yields and volumes, component provenance
+      and original policy documentation remain incomplete.
+    source_ids:
+    - cloud-chip-budget-shift-2026-12-02
+    - robotechnik-taiwan-partners-2026-11-30
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex

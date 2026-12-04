@@ -1,0 +1,18 @@
+slug: cloud-chip-budget-shift-2026-12-02
+published_at: '2026-12-02'
+event_date: null
+title: Cloud companies reportedly reconsider 2027 chip spending
+summary: Reuters sources describe Tencent, Alibaba and ByteDance considering domestic alternatives for
+  2027 spending, potentially benefiting Huawei, Enflame, T-Head and Cambricon. Reallocation amounts remain undecided.
+impact: Reported budget intentions are not binding orders, delivered accelerators or evidence of sufficient
+  production capacity. No legal interpretation or performance comparison is inferred.
+companies:
+- huawei
+- enflame
+- thead
+- cambricon
+source_ids:
+- cloud-chip-budget-shift-2026-12-02
+evidence: reported
+added_at: '2026-12-04'
+correction_of: null
