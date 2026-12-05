@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-04
-last_automated_run_at: 2026-12-04
+last_research_at: 2026-12-05
+last_automated_run_at: 2026-12-05
 last_run_status: partial
 coverage: >-
-  December 4 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Added two attributed news records and updated Enflame and RoboTechnik facts and review dates.
-  Benchmark repository heads were checked; no new matched independent comparison was verified.
+  December 5 partial screening covered 12 priority companies and five oldest remaining profiles.
+  Backfilled Hwatsing shipment and acceptance claims from its 2025 annual report; only its review date advanced.
+  No new current-period news event or matched independent benchmark was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4143,6 +4143,49 @@ runs:
     source_ids:
     - cloud-chip-budget-shift-2026-12-02
     - robotechnik-taiwan-partners-2026-11-30
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex
+
+  - date: '2026-12-05'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - hwatsing
+    - smee
+    summary: 'English/Chinese searches covered the November 27–December 5 overlap and older context. Read Hwatsing
+      annual-report page 21, including the PDF image, and added historical shipment/acceptance facts with period
+      dates kept distinct from the April publication and December review. The November acceptance report was
+      already recorded. No new news event was created for this historical profile backfill. Other profiles remained
+      screening-only: priority results repeated the December 2 budget report and older optics/equipment disclosures.
+      Third-party call summaries and social reposts contained yield, capacity and localization estimates without
+      inspected original evidence; none were accepted. A December 3 Morningstar report could not be opened.
+      SIOM and CIOMP indexed institutional updates and SMEE historical pages did not establish new qualified
+      lithography production; RSLaser results were recruitment and older context. MLPerf Training v6.0, Inference
+      v6.1 and DeepInfer heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      and 68f0edbe7f273b2465303b014a5b763b0d3643df. These were head checks, not full artifact audits or workload
+      reruns. InferenceX retains its unofficial-copy warning; dashboard claims excluded. No new matched independent
+      frontier comparison verified. Other profile dates, benchmark review date, historical reports, correction
+      trails and forecasts preserved. Private deployments, tenders, unindexed filings, production metrics, component
+      provenance and policy-primary checks remain incomplete.'
+    source_ids:
+    - hwatsing-annual-2025-2026-04-23
+    - hwatsing-acceptance-2026-11-05
+    - cloud-chip-budget-shift-2026-12-02
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex

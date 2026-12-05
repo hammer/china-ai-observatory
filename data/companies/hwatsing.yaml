@@ -18,6 +18,22 @@ key_fact:
   source_ids:
     - hwatsing-panel-cmp-2026-09-09
 facts:
+  - label: Historical CMP shipment scale
+    value: The 2025 annual report says cumulative 8-inch, 12-inch and other CMP equipment shipments
+      exceeded 1,000 units by its April 2026 disclosure. This is a shipment count, not a count of
+      accepted tools or HBM-qualified installations.
+    evidence: vendor
+    as_of: 2026-04-23
+    source_ids:
+      - hwatsing-annual-2025-2026-04-23
+  - label: Historical thinning-tool acceptance
+    value: For 2025, the company reports over 20 cumulative GP300 shipments, multiple customer
+      acceptances and revenue contributions; GM300 had batch shipments and its first acceptance.
+      Customers, acceptance criteria, yield and throughput are not specified in this passage.
+    evidence: vendor
+    as_of: 2025-12-31
+    source_ids:
+      - hwatsing-annual-2025-2026-04-23
   - label: Placement share registration
     value: Hwatsing reports completing registration of the placement's 16,080,508 new shares
       on October 15, with net proceeds of RMB 3.7731166749 billion. This is the same financing
@@ -55,12 +71,13 @@ watch_for:
   - Production yield and customer acceptance
   - HBM and packaging demand
 source_ids:
+  - hwatsing-annual-2025-2026-04-23
   - hwatsing
   - hwatsing-panel-cmp-2026-09-09
   - hwatsing-placement-2026-09-30
   - hwatsing-share-registration-2026-10-17
   - hwatsing-acceptance-2026-11-05
-reviewed_at: 2026-11-06
+reviewed_at: 2026-12-05
 slug: hwatsing
 layers:
   - equipment
