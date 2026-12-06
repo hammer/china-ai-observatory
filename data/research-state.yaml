@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-05
-last_automated_run_at: 2026-12-05
+last_research_at: 2026-12-06
+last_automated_run_at: 2026-12-06
 last_run_status: partial
 coverage: >-
-  December 5 partial screening covered 12 priority companies and five oldest remaining profiles.
-  Backfilled Hwatsing shipment and acceptance claims from its 2025 annual report; only its review date advanced.
-  No new current-period news event or matched independent benchmark was verified.
+  December 6 partial screening covered 12 priority companies and five oldest remaining profiles over the November 28–December 6 overlap.
+  No additional company fact, news event or matched benchmark was verified; company and benchmark review dates remain unchanged.
+  Model-based compute estimates and secondary forecasts require further source and methodology review.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4186,6 +4186,54 @@ runs:
     - hwatsing-annual-2025-2026-04-23
     - hwatsing-acceptance-2026-11-05
     - cloud-chip-budget-shift-2026-12-02
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex
+
+  - date: '2026-12-06'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - smee
+    - guowang
+    summary: >-
+      English/Chinese grouped and targeted searches covered the November 28–December 6 overlap and older context.
+      Priority-company results largely repeated existing budget, equipment, memory and optical-interconnect records.
+      Read the December 3 New Fortune Times equipment story, which attributes its central shortage/backlog claims
+      to the December 1 Jiemian report already recorded; no duplicate event or independent corroboration was added
+      (https://www.newfortunetimes.com/peeling-back-the-layers-of-chinas-semiconductor-challenge-booming-equipment-orders-hobbled-by-shortages-of-overseas-components/).
+      Screened the December Center for Technology & Statecraft compute assessment executive summary
+      (https://techstatecraft.org/compute/): its end-2026 figures are projections in B300-equivalent units,
+      not matched workload measurements. Underlying input data, appendices and policy assumptions were not fully
+      audited, so numerical estimates and policy claims were not adopted. Third-party call summaries and a December 5
+      Morgan Stanley forecast reproduction were not accepted without inspected originals. SMEE search results retained
+      its August event notice; SIOM institutional listings showed December research updates but did not establish
+      qualified lithography production. CIOMP results included an external profile, not a newly inspected primary
+      production disclosure. RSLaser, Guowang, Aishengna and Yuliangsheng searches yielded older context; their
+      coverage remains search-only. MLPerf Training v6.0, Inference v6.1 and DeepInfer heads remain
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      68f0edbe7f273b2465303b014a5b763b0d3643df. These were repository-head checks, not full artifact audits or
+      workload reruns. InferenceX still displays an unofficial-copy warning, so its dashboard claims were excluded.
+      No additional company fact, current-period news event or matched independent frontier comparison was verified.
+      All company and benchmark review dates, historical reports, corrections and dated forecasts were preserved.
+      Private deployments, unindexed disclosures, tenders, production yields and volumes, component provenance,
+      model-input verification and policy-primary checks remain incomplete.
+    source_ids:
+    - equipment-component-shortages-2026-12-01
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex
