@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-06
-last_automated_run_at: 2026-12-06
+last_research_at: 2026-12-07
+last_automated_run_at: 2026-12-07
 last_run_status: partial
 coverage: >-
-  December 6 partial screening covered 12 priority companies and five oldest remaining profiles over the November 28–December 6 overlap.
-  No additional company fact, news event or matched benchmark was verified; company and benchmark review dates remain unchanged.
-  Model-based compute estimates and secondary forecasts require further source and methodology review.
+  December 7 partial screening covered 12 priority companies and five oldest remaining profiles over the November 29–December 7 overlap.
+  Backfilled RSLaser's stated business scope from an undated institutional enterprise profile; only its profile review date advanced.
+  No new qualified production milestone or matched independent accelerator benchmark was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4234,6 +4234,53 @@ runs:
       model-input verification and policy-primary checks remain incomplete.
     source_ids:
     - equipment-component-shortages-2026-12-01
+    - mlperf-training
+    - mlperf-inference-6-1
+    - inferencex
+
+  - date: '2026-12-07'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - rslaser
+    - siom
+    - ciomp
+    - smee
+    - guowang
+    summary: >-
+      English/Chinese grouped and targeted searches covered the November 29–December 7 overlap and older context.
+      Read RSLaser's enterprise profile on CAST's Kechuang China platform; added its attributed business scope,
+      separating domestic exposure-source development from imported-source servicing. Publication date is unknown,
+      so the source retains null and the fact uses the actual review date. No current-period news event was created
+      for this undated backfill. The company website could not be retrieved. Third-party product listings with
+      power, stability and node claims were not accepted as primary specifications. Only RSLaser's review date
+      advanced. Other profiles remained screening-only: equipment results repeated the December 1 shortage report;
+      lithography results largely repeated older DUV reporting, recruitment and institutional listings. SIOM
+      December research listings and CIOMP-related satellite laser-communications results did not establish new
+      qualified lithography production. SMEE results retained its August event notice. Optics searches surfaced
+      market-price coverage and an expert-call reproduction, not verified new production metrics. A December 6
+      third-party cHBM call summary and December 7 HBM aggregation contained yield, shipment and roadmap estimates
+      without inspected original evidence; none were adopted. Original policy and analyst-report checks remain
+      unresolved. MLPerf Training v6.0, Inference v6.1 and DeepInfer heads remain
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      68f0edbe7f273b2465303b014a5b763b0d3643df. These were head checks, not full artifact audits or workload reruns.
+      InferenceX still displays an unofficial-copy warning; dashboard claims excluded. No new matched independent
+      frontier comparison verified. Other profile dates, benchmark review date, historical reports, corrections
+      and dated forecasts preserved. Private deployments, unindexed filings, tenders, production yields and volumes,
+      source lifetime and qualification data, and component provenance remain incomplete.
+    source_ids:
+    - rslaser-kczg-profile
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex

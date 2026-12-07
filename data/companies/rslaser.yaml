@@ -15,13 +15,25 @@ key_fact:
   as_of: 2026-09-11
   source_ids:
     - duv-ft
-facts: []
+facts:
+  - label: Stated business scope
+    value: The undated enterprise profile on CAST's Kechuang China platform lists domestically
+      developed lithography exposure sources, technical services for imported high-end sources,
+      integrated-circuit inspection sources, and core source components. This describes the
+      company's stated business scope, not verified production deliveries. It gives no named
+      scanner qualification, unit volume, source lifetime, uptime or component provenance;
+      imported-source servicing must be distinguished from domestic-source manufacture.
+    evidence: vendor
+    as_of: '2026-12-07'
+    source_ids:
+      - rslaser-kczg-profile
 watch_for:
   - Source stability and lifetime
   - Production scanner qualifications
 source_ids:
   - duv-ft
-reviewed_at: 2026-09-11
+  - rslaser-kczg-profile
+reviewed_at: 2026-12-07
 slug: rslaser
 layers:
   - optics
