@@ -1,0 +1,52 @@
+slug: weekly-2026-11-30-complete
+cadence: weekly
+period_start: '2026-11-30'
+period_end: '2026-12-06'
+through_date: '2026-12-06'
+published_at: '2026-12-07'
+status: complete
+title: Domestic demand strengthens while components and serving evidence constrain scale
+summary: The week juxtaposed reported domestic chip-budget shifts with equipment delivery constraints and more inspectable Ascend inference recipes. Demand intentions, supplier partnerships and public code each advance the evidence base, but none establishes a replenishable domestic production chain or matched end-to-end frontier performance. No dated Observatory forecast changes.
+sections:
+  - heading: Budget intentions strengthen the demand case
+    body: Reuters reported on December 2 that Tencent, Alibaba and ByteDance were reconsidering 2027 spending in favor of domestic chips, potentially benefiting Huawei, Enflame, T-Head and Cambricon. Reallocation amounts remained undecided. These are attributed intentions, not binding orders or delivered accelerators. The implication is a stronger prospective domestic customer base, with realization still dependent on manufacturing capacity and usable software.
+    source_ids:
+      - cloud-chip-budget-shift-2026-12-02
+  - heading: Equipment demand runs into component availability
+    body: Jiemian's December 1 report attributes about RMB 85 billion of NAURA orders to supply-chain sources and describes delivery constraints from mass-flow controllers, specialty steel and sensors; AMEC also faces shortages. A distributor reports lead times reaching 100 weeks for some HORIBA controller models. These remain attributed estimates, not audited backlog or accepted-tool counts. NAURA's October filing supplies older primary context for material-related delivery pressure. The strategic implication is that domestic tool design does not remove dependence on imported inputs. Follow-up should measure qualified replacement components and conversion of orders into accepted, productive tools, rather than treating orders as installed capacity.
+    source_ids:
+      - equipment-component-shortages-2026-12-01
+      - naura-q3-2026-10-30
+  - heading: DeepInfer makes Ascend inference more inspectable
+    body: The December 1 public DeepInfer commit adds Ascend 950DT performance paths for DeepSeek V4.1-Flash; its internal changelog dates the update November 28. The pinned release specifies CANN 9.3 and lists batch-invariant inference and deterministic sampling. Its prefill comparison uses eight Ascend NPUs versus four SM100 GPUs, while decode uses 64 devices per platform within single scale-up domains. Example sweeps use 131072-token context and 4096 uncached prefill tokens, with differing prefill batch grids. Decode plots assume 75% per-token draft acceptance, yielding an accounting factor of 3.25, rather than measuring acceptance. Public recipes improve scrutiny, but the release omits a KV-cache service, full serving disaggregation and replica load balancing. These vendor stage results do not establish independent end-to-end parity, power efficiency or frontier training time-to-quality. The October release snapshot remains preserved.
+    source_ids:
+      - deepinfer-ascend-update-2026-12-01
+      - deepinfer-sweeps-2026-12-01
+      - deepinfer-deployment-2026-12-01
+  - heading: Optical test-equipment capacity remains internationally distributed
+    body: Caiwen's November 30 report attributes to RoboTechnik an investor reply saying Taiwan partners have been introduced for certain test-equipment capacity needs. Production and volume schedules remain conditional on introduction, training, customer validation and orders. This adds evidence of a geographically distributed production strategy, not proof of operating capacity, completed customer acceptance or wholly domestic inputs. The original exchange-hosted reply was not retrieved, so the report remains an attributed vendor statement. Partnership announcements should be followed through to qualified equipment deliveries before increasing the production assessment.
+    source_ids:
+      - robotechnik-taiwan-partners-2026-11-30
+  - heading: Forecasts and next evidence thresholds
+    body: No dated Observatory forecast changes. The period supports the existing distinction between useful domestic compute and full supply-chain independence. The recorded reviews did not verify a new matched contemporary Chinese-versus-foreign end-to-end benchmark; this is a coverage limit, not proof that none exists. MLPerf head checks are narrower than artifact audits, and submitter-run standardized results are not automatically independent. The next consequential evidence would be firm chip orders followed by deliveries, qualified domestic component output, and independently replicated inference results with matched quality, precision, context, batching, device counts, latency, power and recovery conditions. HBM yield commentary without inspected originals does not resolve memory supply or packaging provenance.
+    source_ids:
+      - mlperf-training
+      - mlperf-inference-6-1
+      - deepinfer-sweeps-2026-12-01
+      - equipment-component-shortages-2026-12-01
+news_ids:
+  - cloud-chip-budget-shift-2026-12-02
+  - deepinfer-ascend-update-2026-12-01
+  - equipment-component-shortages-2026-12-01
+  - robotechnik-taiwan-partners-2026-11-30
+source_ids:
+  - cloud-chip-budget-shift-2026-12-02
+  - deepinfer-ascend-update-2026-12-01
+  - deepinfer-sweeps-2026-12-01
+  - deepinfer-deployment-2026-12-01
+  - equipment-component-shortages-2026-12-01
+  - naura-q3-2026-10-30
+  - robotechnik-taiwan-partners-2026-11-30
+  - mlperf-training
+  - mlperf-inference-6-1
+coverage_note: This closed-period edition synthesizes four archived disclosures public November 30–December 6. Sources were rechecked December 7, including pinned DeepInfer documentation, Jiemian and Caiwen; Reuters' direct open failed but its indexed original text was retrieved. Supplemental English/Chinese searches checked memory, lithography and equipment gaps. Secondary HBM yield reports lacked inspected analyst originals and were excluded; December 7 material was not treated as in-period evidence. The December compute net assessment remains an unresolved model-input and methodology review, not an accepted workload benchmark. Undated Ligent and RSLaser profiles and the April Hwatsing filing were not relabeled as new events this week. Daily coverage was partial, including private deployments, unindexed disclosures, tenders, production yields and volumes, tool acceptance, component provenance and primary policy documentation. No comprehensive new company sweep or benchmark rerun was performed for this synthesis; company and benchmark review dates remain unchanged. Complete denotes a closed calendar period, not exhaustive research. Earlier reports, corrections and dated forecasts are preserved.

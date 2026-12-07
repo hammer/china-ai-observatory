@@ -4284,3 +4284,24 @@ runs:
     - mlperf-training
     - mlperf-inference-6-1
     - inferencex
+
+  - date: '2026-12-07'
+    status: partial
+    companies: [huawei, enflame, thead, cambricon, naura, amec, robotechnik]
+    summary: >-
+      Weekly synthesis for the fully closed November 30–December 6 period, selected with the weekly helper
+      on December 7. Appended weekly-2026-11-30-complete from four in-period news records; retained all
+      historical editions. Rechecked Jiemian, Caiwen, pinned DeepInfer README, sweep setup and deployment
+      documentation. Reuters direct open failed but its indexed original was retrieved. Supplemental
+      English/Chinese searches screened memory, lithography and equipment gaps. Uninspected analyst originals
+      behind HBM yield commentary remain unresolved; later December 7 coverage was excluded from period findings.
+      No company or benchmark review dates advanced, no dated forecast changed and no benchmark rerun occurred.
+      Coverage limitations are explicit in the report. This synthesis supplements the earlier December 7 daily
+      sweep without replacing its coverage metadata or asserting a new comprehensive company review.
+    source_ids:
+    - cloud-chip-budget-shift-2026-12-02
+    - equipment-component-shortages-2026-12-01
+    - robotechnik-taiwan-partners-2026-11-30
+    - deepinfer-ascend-update-2026-12-01
+    - deepinfer-sweeps-2026-12-01
+    - deepinfer-deployment-2026-12-01
