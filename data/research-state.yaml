@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-07
-last_automated_run_at: 2026-12-07
+last_research_at: 2026-12-08
+last_automated_run_at: 2026-12-08
 last_run_status: partial
 coverage: >-
-  December 7 partial screening covered 12 priority companies and five oldest remaining profiles over the November 29–December 7 overlap.
-  Backfilled RSLaser's stated business scope from an undated institutional enterprise profile; only its profile review date advanced.
-  No new qualified production milestone or matched independent accelerator benchmark was verified.
+  December 8 partial screening covered 12 priority companies and five oldest remaining profiles over the November 30–December 8 overlap.
+  Backfilled ACM Shanghai's November 24 panel-plating orders and delivery targets; only ACM's profile review date advanced.
+  HBM yield claims remain unverified, and no new matched independent accelerator benchmark was established.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4305,3 +4305,34 @@ runs:
     - deepinfer-ascend-update-2026-12-01
     - deepinfer-sweeps-2026-12-01
     - deepinfer-deployment-2026-12-01
+
+  - date: '2026-12-08'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, acm]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the November 30–December 8 overlap plus older
+      context for the five oldest nonpriority profiles. Read ACM Shanghai's November 24 primary announcement
+      and backfilled two panel-plating orders with explicitly prospective delivery dates. Only ACM's profile
+      review date advanced. SEMI's November 5 financial roundup at https://www.semi.org.cn/news_details.html?id=9931
+      describes the evaluation tool as shipped, whereas the November 24 company announcement calls delivery
+      planned. The discrepancy remains unresolved; no shipment or acceptance upgrade was made. A December 7
+      Southern Metropolis Daily article syndicated at https://finance.eastmoney.com/a/202612073949041721.html
+      attributes HBM3e production and yield figures to Morgan Stanley and says CXMT had not responded.
+      The original analyst report and company confirmation were not inspected; figures were not adopted.
+      Equipment results repeated the December 1 component-shortage reporting. Lithography searches returned
+      social-media summaries, distributor profiles and older reporting rather than new qualified production
+      evidence. SIOM research listings did not establish a lithography production milestone. Institutional,
+      optics and other company screening remains partial; no full profile revalidation is implied.
+      Checked MLPerf Training v6.0, Inference v6.1 and DeepInfer repository heads:
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      68f0edbe7f273b2465303b014a5b763b0d3643df respectively, unchanged from the previous check.
+      This was not a full artifact audit or workload rerun. InferenceX still displays an unofficial-copy
+      warning; its dashboard claims were excluded. No new matched independent frontier comparison verified.
+      Other profile dates, benchmark review date, historical reports, corrections and dated forecasts retained.
+      Private deployments, unindexed filings and tenders, production yields and volumes, customer acceptance,
+      component provenance and original analyst-report checks remain incomplete.
+    source_ids:
+      - acm-panel-plating-orders-2026-11-24
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex

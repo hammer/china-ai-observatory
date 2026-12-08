@@ -38,6 +38,16 @@ facts:
     as_of: '2026-10-21'
     source_ids:
     - acm-hot-spm-recycling-2026-10-21
+  - label: Panel-plating orders and delivery targets
+    value: >-
+      Shanghai reports one 510 x 515 mm Ultra ECP ap-p production-tool order from an existing mainland
+      packaging customer, with delivery planned for H1 2027, and one 310 x 310 mm evaluation-tool order
+      from a new Asian panel customer, planned for Q4 2026. Customer names, acceptance, yield, throughput
+      and component provenance are undisclosed; orders do not establish qualified production.
+    evidence: vendor
+    as_of: '2026-11-24'
+    source_ids:
+      - acm-panel-plating-orders-2026-11-24
 watch_for:
   - Domestic-fab adoption
   - Advanced packaging and HBM process qualifications
@@ -47,7 +57,8 @@ source_ids:
   - acm
   - acm-orders-2026-10-01
   - acm-hot-spm-recycling-2026-10-21
-reviewed_at: 2026-11-12
+  - acm-panel-plating-orders-2026-11-24
+reviewed_at: 2026-12-08
 slug: acm
 layers:
   - equipment
