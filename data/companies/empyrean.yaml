@@ -50,6 +50,16 @@ facts:
     as_of: '2026-10-13'
     source_ids:
     - empyrean-yake-s2c-investment-2026-10-13
+  - label: Announced AI and EDA collaboration
+    value: >-
+      Empyrean announces cooperation with an unnamed domestic large-model company on EDA agents,
+      industry models, exploration of an Agentic EDA platform and model API integration for internal
+      R&D and downstream customers. No partner identity, delivered platform, customer tape-out,
+      sign-off qualification or measured productivity improvement is disclosed.
+    evidence: vendor
+    as_of: '2026-12-01'
+    source_ids:
+      - empyrean-ai-eda-2026-12-01
 watch_for:
   - Complete-flow customer tape-outs
   - Frontier-node sign-off accuracy
@@ -59,7 +69,8 @@ source_ids:
   - empyrean
   - empyrean-2026-h1-report
   - empyrean-yake-s2c-investment-2026-10-13
-reviewed_at: 2026-11-13
+  - empyrean-ai-eda-2026-12-01
+reviewed_at: 2026-12-09
 slug: empyrean
 layers:
   - eda

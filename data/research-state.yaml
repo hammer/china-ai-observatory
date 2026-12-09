@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-08
-last_automated_run_at: 2026-12-08
+last_research_at: 2026-12-09
+last_automated_run_at: 2026-12-09
 last_run_status: partial
 coverage: >-
-  December 8 partial screening covered 12 priority companies and five oldest remaining profiles over the November 30–December 8 overlap.
-  Backfilled ACM Shanghai's November 24 panel-plating orders and delivery targets; only ACM's profile review date advanced.
-  HBM yield claims remain unverified, and no new matched independent accelerator benchmark was established.
+  December 9 partial screening covered 12 priority companies and five oldest remaining profiles over the December 1–9 overlap.
+  Added Empyrean's attributed AI/EDA collaboration announcement; only its profile review date advanced.
+  No new qualified production milestone or matched independent accelerator benchmark was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4333,6 +4333,40 @@ runs:
       component provenance and original analyst-report checks remain incomplete.
     source_ids:
       - acm-panel-plating-orders-2026-11-24
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-09'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, empyrean]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the December 1–9 overlap and older context.
+      Read the indexed primary Empyrean announcement and the company's dated news listing; direct opens
+      failed. Recorded its unnamed model-company collaboration as vendor evidence, with no delivered
+      platform, tape-out, sign-off or measured productivity claim. Only Empyrean's profile date advanced.
+      SIOM and CIOMP results showed research and institutional activity, not new qualified lithography
+      production. SMEE results repeated existing product and CIIE coverage. Guowang searches surfaced a
+      December 4 Building 4 interior-design procurement aggregator; the original procurement record remains
+      uninspected, so no construction or production milestone was added. Optical-company results included
+      rankings and general portfolio descriptions, not verified new shipment or component-provenance data.
+      CXMT HBM coverage continued to repeat Morgan Stanley estimates; the original analyst report and
+      customer qualification remain unresolved, with no yield or production upgrade made. Equipment searches
+      also returned an older Nomura transcript reproduction; figures were not adopted without its original.
+      Opened the December 3 Pilz/Khan Center for Technology and Statecraft compute assessment and reviewed
+      its executive summary and unit definition. Its production, installed-capacity and use estimates rely
+      on modeled chip aggregates and simplified FLOPS/bandwidth equivalents, not matched workload runs.
+      Full appendices and underlying commercial data remain unaudited; no numeric claim or forecast was added.
+      Follow-up source: https://techstatecraft.org/wp-content/uploads/2026/12/A-US-China-Net-Assessment-in-AI-Compute_Pilz-and-Khan_December-2026_2026-12-04_1348-ET.pdf.
+      MLPerf Training v6.0, Inference v6.1 and DeepInfer head checks remained respectively
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      68f0edbe7f273b2465303b014a5b763b0d3643df. These were not full artifact audits or workload reruns.
+      InferenceX retained its unofficial-copy warning; dashboard claims excluded. No new matched independent
+      frontier comparison verified. All other profile dates, benchmark review date, historical reports,
+      corrections and dated forecasts retained. Private deployments, unindexed filings, tenders, production
+      volume and yield, acceptance and component provenance remain incompletely covered.
+    source_ids:
+      - empyrean-ai-eda-2026-12-01
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex
