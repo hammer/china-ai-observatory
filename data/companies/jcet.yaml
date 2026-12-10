@@ -72,6 +72,24 @@ facts:
     as_of: 2026-09-03
     source_ids:
       - jcet-private-placement-plan-2026-09-04
+  - label: XDIPE optical-engine deliveries
+    value: >-
+      At its December 3 conference, JCET reported multiple batches of 3.2T optical-engine packages
+      delivered to three unnamed customers, with 6.4T products in joint development. The XDIPE-B
+      route uses an RDL interposer. Unit counts, customer acceptance criteria, yield, power and
+      domestic component provenance were not disclosed; delivery does not establish deployed system performance.
+    evidence: vendor
+    as_of: '2026-12-03'
+    source_ids: [jcet-xdipe-stcn-2026-12-03]
+  - label: Large-package small-batch production
+    value: >-
+      JCET says 3-reticle silicon-interposer and 5.5-reticle silicon-bridge products entered small-batch
+      production, while 3.5-reticle interposer and 8-reticle bridge products remain in joint development.
+      Hybrid-bonded 3D optical stacking remains internal development and exploratory research.
+      No package yield, volume, customer identity or matched system benchmark was disclosed.
+    evidence: vendor
+    as_of: '2026-12-03'
+    source_ids: [jcet-packaging-nbd-2026-12-03]
 watch_for:
   - Large compute-plus-HBM package yield
   - Capacity, thermal limits and reliability
@@ -81,7 +99,9 @@ source_ids:
   - jcet-2026-h1-report
   - jcet-private-placement-plan-2026-09-04
   - jcet-packaging-investment-2026-10-28
-reviewed_at: 2026-11-14
+  - jcet-xdipe-stcn-2026-12-03
+  - jcet-packaging-nbd-2026-12-03
+reviewed_at: 2026-12-10
 slug: jcet
 layers:
   - packaging

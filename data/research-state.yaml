@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-09
-last_automated_run_at: 2026-12-09
+last_research_at: 2026-12-10
+last_automated_run_at: 2026-12-10
 last_run_status: partial
 coverage: >-
-  December 9 partial screening covered 12 priority companies and five oldest remaining profiles over the December 1–9 overlap.
-  Added Empyrean's attributed AI/EDA collaboration announcement; only its profile review date advanced.
-  No new qualified production milestone or matched independent accelerator benchmark was verified.
+  December 10 partial screening covered 12 priority companies and five oldest remaining profiles over the December 2–10 overlap.
+  Added JCET's December 3 optical-engine delivery and small-batch packaging claims; only JCET's profile review date advanced.
+  No new matched independent accelerator benchmark was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4367,6 +4367,39 @@ runs:
       volume and yield, acceptance and component provenance remain incompletely covered.
     source_ids:
       - empyrean-ai-eda-2026-12-01
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-10'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, jcet]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the December 2–10 overlap and older context.
+      Read original December 3 Securities Times and National Business Daily conference reporting; recorded
+      JCET's attributed optical-engine deliveries and large-package small-batch production. Preserved earlier
+      validation-stage facts as dated history. Only JCET's profile review date advanced. A direct corporate
+      announcement was not found. JCET financing-application acceptance appeared in news indexes but the
+      original filing was not inspected; no financing-completion upgrade was made. Priority-company searches
+      largely returned earlier Huawei roadmap, HBM constraints, equipment and optical-module coverage.
+      SIOM and CIOMP results showed research, laboratory works and institutional activity, not new qualified
+      scanner production. Guowang's December 4 interior-design procurement remains an aggregator lead without
+      inspected original documentation. A December 4 engineering-academy lithography conference notice was
+      screened; conference participation does not establish production capability. No new lithography
+      qualification or domestic component-provenance claim was accepted.
+      MLPerf Training v6.0 and Inference v6.1 heads remain eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13. DeepInfer advanced to f894829c56c72ac9cfc5ecae95fbe3583c9b0e60.
+      Inspected its compare diff from 68f0edbe7f273b2465303b014a5b763b0d3643df: asynchronous scheduling
+      documentation and answer-extraction/rollout-scoring changes, not a new measured accelerator comparison.
+      Compare: https://github.com/deepseek-ai/DeepInfer/compare/68f0edbe7f273b2465303b014a5b763b0d3643df...f894829c56c72ac9cfc5ecae95fbe3583c9b0e60.
+      No workload rerun or comprehensive result-artifact audit was performed. InferenceX still displays an
+      unofficial-copy warning; dashboard claims excluded. Benchmark review date, other company review dates,
+      historical reports, corrections and dated forecasts retained. Coverage remains incomplete for private
+      deployments, unindexed filings, tenders, original analyst reports, production yield and volume,
+      customer acceptance and component provenance.
+    source_ids:
+      - jcet-xdipe-stcn-2026-12-03
+      - jcet-packaging-nbd-2026-12-03
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex

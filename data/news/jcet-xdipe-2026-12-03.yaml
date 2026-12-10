@@ -1,0 +1,17 @@
+slug: jcet-xdipe-2026-12-03
+published_at: '2026-12-03'
+event_date: '2026-12-03'
+title: JCET reports optical-engine deliveries and large-package small-batch production
+summary: >-
+  At APDC, JCET introduced XDIPE and reported 3.2T optical-engine package deliveries to three unnamed
+  customers. It also reported small-batch production of 3-reticle silicon-interposer and 5.5-reticle
+  silicon-bridge packages; larger variants and higher-bandwidth optical engines remain in development.
+impact: >-
+  These company claims add adoption evidence beyond earlier sample validation. Customer acceptance,
+  shipment quantities, yield, thermal performance and domestic input provenance remain unknown.
+  They do not establish frontier compute-plus-HBM production economics or an independent system benchmark.
+companies: [jcet]
+source_ids: [jcet-xdipe-stcn-2026-12-03, jcet-packaging-nbd-2026-12-03]
+evidence: vendor
+added_at: '2026-12-10'
+correction_of: null
