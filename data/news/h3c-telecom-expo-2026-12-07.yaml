@@ -1,0 +1,15 @@
+slug: h3c-telecom-expo-2026-12-07
+published_at: '2026-12-07'
+event_date: null
+title: H3C advertises S80000 cluster scale without a disclosed training baseline
+summary: Reporting on its December 4–6 exhibition, H3C advertises S80000 expansion to 16,384 cards and a 70%
+  training-performance improvement.
+impact: No comparison baseline, accelerator configuration, model, precision or software setup is provided.
+  This does not establish a deployed cluster or a reproducible performance comparison.
+companies:
+- h3c
+source_ids:
+- h3c-telecom-expo-2026-12-07
+evidence: vendor
+added_at: '2026-12-11'
+correction_of: null

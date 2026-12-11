@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-10
-last_automated_run_at: 2026-12-10
+last_research_at: 2026-12-11
+last_automated_run_at: 2026-12-11
 last_run_status: partial
 coverage: >-
-  December 10 partial screening covered 12 priority companies and five oldest remaining profiles over the December 2–10 overlap.
-  Added JCET's December 3 optical-engine delivery and small-batch packaging claims; only JCET's profile review date advanced.
+  December 11 partial screening covered 12 priority companies and five oldest remaining profiles over the December 3–11 overlap.
+  Added H3C architecture claims and a reported YMTC NAND wafer-input forecast; only H3C and YMTC profile review dates advanced.
   No new matched independent accelerator benchmark was verified.
 timezone: Europe/London
 runs:
@@ -4400,6 +4400,41 @@ runs:
     source_ids:
       - jcet-xdipe-stcn-2026-12-03
       - jcet-packaging-nbd-2026-12-03
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-11'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, h3c]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the December 3–11 overlap and older context.
+      Read H3C's December 1, 4 and 7 original disclosures: backfilled named Tencent/Broadcom rack-switch
+      architecture work and added S80000 engineering/scale claims with deployment and benchmark limitations.
+      Read The Korea Herald's December 8 original reporting of Omdia's YMTC NAND wafer-input forecast.
+      The underlying Omdia dataset was not found; secondary coverage disagrees on the historical baseline
+      year, so no baseline growth ratio was adopted. Only H3C and YMTC profile review dates advanced.
+      Cambricon's alleged December 7 new-chip launch appeared on a secondary site, but targeted primary-site
+      searches did not verify it; no release added. Opened a December 10 Reportify summary attributed to
+      TrendForce; its underlying source chain was not inspected, so new customer, chip and HBM claims were
+      not adopted. The December 10 WSJ report was only partially accessible; no new remote-access policy
+      or accelerator capability claim was accepted from the excerpt. Equipment searches mainly returned
+      earlier filings and analyst summaries. SIOM/CIOMP search results showed research and institutional
+      activity; SMEE procurement aggregators did not establish scanner qualification. No new qualified
+      lithography production or domestic component-provenance claim was verified. Search-only checks did
+      not advance the other profile dates.
+      GitHub API head checks for MLPerf Training v6.0, Inference v6.1 and DeepInfer remain respectively
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      f894829c56c72ac9cfc5ecae95fbe3583c9b0e60. These were not full artifact audits or workload reruns.
+      InferenceX still displays an unofficial-copy warning; dashboard claims excluded. No new matched
+      independent frontier comparison verified. Benchmark review date, historical reports, corrections
+      and dated forecasts retained. Coverage remains incomplete for private deployments, unindexed
+      filings and tenders, original analyst datasets, production yield/volume, acceptance and provenance.
+    source_ids:
+      - h3c-npo-dci-2026-12-01
+      - h3c-s80000-engineering-2026-12-04
+      - h3c-telecom-expo-2026-12-07
+      - ymtc-omdia-forecast-2026-12-08
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex

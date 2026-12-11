@@ -1,0 +1,16 @@
+slug: h3c-s80000-engineering-2026-12-04
+published_at: '2026-12-04'
+event_date: null
+title: H3C details S80000 high-power rack engineering
+summary: H3C specifies up to 128 accelerators per S80000 rack, 800 V DC supply, support above 350 kW and 80%
+  liquid cooling.
+impact: These are vendor engineering claims, not verified installed-card counts. No accelerator identities,
+  measured power, failure/recovery data or named operating site are disclosed. Claimed PUE below 1.1 does not
+  establish observed data-center efficiency.
+companies:
+- h3c
+source_ids:
+- h3c-s80000-engineering-2026-12-04
+evidence: vendor
+added_at: '2026-12-11'
+correction_of: null

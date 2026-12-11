@@ -1,0 +1,16 @@
+slug: h3c-npo-dci-2026-12-01
+published_at: '2026-12-01'
+event_date: null
+title: H3C names Tencent and Broadcom in rack-switch architecture work
+summary: H3C describes a proposed DCI rack-switch architecture with Tencent and Broadcom, rated for up to 240
+  kW supply and 6 kW cooling per slot. In-rack optical interconnect is a future upgrade.
+impact: Named foreign participation matters for sovereignty analysis; the announcement does not identify installed
+  deployments, component models or qualified production. Separate NPO discussion flags thermal reliability,
+  serviceability and manufacturing yield as engineering challenges.
+companies:
+- h3c
+source_ids:
+- h3c-npo-dci-2026-12-01
+evidence: vendor
+added_at: '2026-12-11'
+correction_of: null

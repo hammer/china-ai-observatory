@@ -20,6 +20,13 @@ key_fact:
   source_ids:
     - ymtc
 facts:
+  - label: Reported NAND wafer-input forecast
+    value: The Korea Herald attributes to Omdia a Q4 2027 forecast of 666,000 NAND wafers per quarter
+      for YMTC versus 450,000 for SK hynix including Solidigm. This forecasts input, not usable bit output,
+      yield or HBM capability; the underlying dataset was not inspected.
+    evidence: reported
+    as_of: '2026-12-08'
+    source_ids: [ymtc-omdia-forecast-2026-12-08]
   - label: Capacity expansion
     value: Reuters reported two additional factories planned beyond one due for completion in 2026;
       completed capacity, qualified output and domestic equipment provenance remain unverified.
@@ -99,6 +106,7 @@ watch_for:
   - Equipment localization
   - IPO approval, final proceeds and attributable capacity spending
 source_ids:
+  - ymtc-omdia-forecast-2026-12-08
   - ymtc-ipo-delay-2026-11-04
   - ymtc
   - china-memory-expansion-reuters-2026-07-24
@@ -108,7 +116,7 @@ source_ids:
   - ymtc-star-market-ipo-2026-08-21
   - counterpoint-ymtc-ipo-dram-2026-10-13
   - ymtc-domestic-tools-2026-11-06
-reviewed_at: 2026-11-08
+reviewed_at: 2026-12-11
 slug: ymtc
 layers:
   - memory

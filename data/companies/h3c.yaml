@@ -19,6 +19,19 @@ key_fact:
   source_ids:
     - h3c-odx-2026-09-04
 facts:
+  - label: Rack-switch architecture partners
+    value: H3C names Tencent and Broadcom in a proposed DCI rack-switch design with up to 240 kW supply
+      and 6 kW cooling per slot; in-rack optics remain a future upgrade. No deployment or component BOM is disclosed.
+    evidence: vendor
+    as_of: '2026-12-01'
+    source_ids: [h3c-npo-dci-2026-12-01]
+  - label: S80000 rack and cluster claims
+    value: H3C specifies up to 128 accelerators per rack, 800 V DC and support above 350 kW, with 80% liquid cooling.
+      A later exhibition report advertises 16,384-card cluster expansion and 70% training improvement without
+      hardware identities, baseline, workload or measured operating results. These are not installed counts.
+    evidence: vendor
+    as_of: '2026-12-07'
+    source_ids: [h3c-s80000-engineering-2026-12-04, h3c-telecom-expo-2026-12-07]
   - label: Education AI-platform adoption
     value: H3C reports deployments at seven of twelve approved national AI industry-education platform universities.
       Hardware counts, utilization and domestic provenance remain undisclosed.
@@ -64,13 +77,16 @@ watch_for:
   - Switch and NIC silicon provenance
   - Large-cluster collective performance
 source_ids:
+  - h3c-npo-dci-2026-12-01
+  - h3c-s80000-engineering-2026-12-04
+  - h3c-telecom-expo-2026-12-07
   - h3c-science-adoption-2026-11-13
   - h3c
   - h3c-odx-2026-09-04
   - h3c-unipod-s81000-x1-2026-09-29
   - h3c-npo-standard-2026-10-28
   - h3c-tsinghua-sig-2026-10-27
-reviewed_at: 2026-11-18
+reviewed_at: 2026-12-11
 slug: h3c
 layers:
   - networking

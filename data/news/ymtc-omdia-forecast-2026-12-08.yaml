@@ -1,0 +1,16 @@
+slug: ymtc-omdia-forecast-2026-12-08
+published_at: '2026-12-08'
+event_date: null
+title: Omdia forecast reported for YMTC’s late-2027 NAND wafer input
+summary: The Korea Herald attributes to Omdia a forecast of 666,000 NAND wafers per quarter for YMTC in Q4
+  2027, versus 450,000 for SK hynix including Solidigm.
+impact: This is a reported forecast of wafer input, not observed production or a ranking by usable bits, revenue
+  or yield. The underlying Omdia dataset was not inspected; no HBM capability or fully domestic manufacturing
+  flow follows from it.
+companies:
+- ymtc
+source_ids:
+- ymtc-omdia-forecast-2026-12-08
+evidence: reported
+added_at: '2026-12-11'
+correction_of: null
