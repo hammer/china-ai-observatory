@@ -15,6 +15,13 @@ key_fact:
   source_ids:
     - biren
 facts:
+  - label: Optical-switching cluster commercialization
+    value: Biren reports a commercial thousand-card-class LightSphere X cluster and domestic-process silicon-photonics
+      transceiver-chip mass production. Its claimed training gain above 30% lacks a matched test setup;
+      exact deployment count, utilization, yield and full component provenance remain undisclosed.
+    evidence: vendor
+    as_of: '2026-08-03'
+    source_ids: [biren-lightsphere-2026-08-03]
   - label: Upstream RLinf SUPA support
     value: RLinf PR 1581 merged on September 20, adding device discovery, visibility, BCCL communication and
       runtime installation. Its author reports a PI0.5 SFT end-to-end test; this review did not reproduce it
@@ -94,6 +101,7 @@ watch_for:
   - Customer utilization
   - Repeatable manufacturing supply
 source_ids:
+  - biren-lightsphere-2026-08-03
   - rlinf-biren-supa-pr
   - rlinf-biren-grpo-2026-11-10
   - llmd-biren-compatibility
@@ -105,7 +113,7 @@ source_ids:
   - biren-shanghai-lab-2026-09-10
   - biren-placement-2026-10-08
   - biren-placement-completion-2026-10-12
-reviewed_at: 2026-11-18
+reviewed_at: 2026-12-12
 slug: biren
 layers:
   - accelerators

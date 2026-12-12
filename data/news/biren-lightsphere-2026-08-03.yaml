@@ -1,0 +1,16 @@
+slug: biren-lightsphere-2026-08-03
+published_at: '2026-08-03'
+event_date: null
+title: Biren reports commercial LightSphere X optical-switching cluster
+summary: In an August account of WAIC, Biren reports a thousand-card-class LightSphere X cluster with Shanghai
+  INESA, Lightelligence and ZTE, plus domestic-process silicon-photonics transceiver-chip mass production.
+impact: Historical vendor evidence, backfilled December 12. Claimed training improvement above 30% lacks a
+  baseline, model, precision, software and matched hardware configuration. Exact installed count, utilization,
+  manufacturing yield and complete component provenance are undisclosed; this does not establish frontier parity.
+companies:
+- biren
+source_ids:
+- biren-lightsphere-2026-08-03
+evidence: vendor
+added_at: '2026-12-12'
+correction_of: null

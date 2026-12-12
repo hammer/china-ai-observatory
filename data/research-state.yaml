@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-11
-last_automated_run_at: 2026-12-11
+last_research_at: 2026-12-12
+last_automated_run_at: 2026-12-12
 last_run_status: partial
 coverage: >-
-  December 11 partial screening covered 12 priority companies and five oldest remaining profiles over the December 3–11 overlap.
-  Added H3C architecture claims and a reported YMTC NAND wafer-input forecast; only H3C and YMTC profile review dates advanced.
+  December 12 partial screening covered 12 priority companies and five oldest remaining profiles over the December 4–12 overlap.
+  Backfilled Biren's August optical-cluster commercialization claim; only Biren's profile review date advanced.
   No new matched independent accelerator benchmark was verified.
 timezone: Europe/London
 runs:
@@ -4435,6 +4435,39 @@ runs:
       - h3c-s80000-engineering-2026-12-04
       - h3c-telecom-expo-2026-12-07
       - ymtc-omdia-forecast-2026-12-08
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-12'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, biren]
+    summary: >-
+      English/Chinese grouped and targeted searches screened December 4–12 and older context. Reviewed
+      Biren's current homepage and linked historical optical-interconnect announcement, then read its
+      August 3 WAIC account. Added a dated vendor-claim backfill, not a December deployment event.
+      Only Biren's review date advanced. Opened the annual-report PDF but did not audit its deployment
+      passages; no additional precise card count was adopted. Shanghai Securities News's July 18 article
+      had indexed body text but its opened page lacked the body; it was not treated as independent validation.
+      Opened the December 7 Eoptolink Q&A reproduction: it describes lengthy customer certification but
+      supplies no new yield or acceptance metrics. The original exchange Q&A was not inspected; no fact added.
+      Biren filing-index results showed monthly equity returns and already-recorded October placement.
+      SIOM/CIOMP results showed research, institutional activities and laboratory works, not new scanner
+      qualification. SMEE tracker coverage repeated already-recorded CIIE claims. AMIES' November 30
+      100-tool delivery target appeared in SEMI and TrendForce reproductions, both read; the original
+      WeChat announcement was not inspected and current delivered count remains unknown. This remains
+      a follow-up lead for packaging/compound-semiconductor lithography, not advanced logic immersion.
+      Priority searches also returned earlier memory/equipment filings, analyst reports and an unattributed
+      cHBM conference-summary aggregator; no numerical yield, shipment or provenance claim was adopted.
+      MLPerf Training v6.0, Inference v6.1 and DeepInfer GitHub API heads remained respectively
+      eabf23a07b2a0c60a289ff871dc3a46fff0d0421, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      f894829c56c72ac9cfc5ecae95fbe3583c9b0e60. No full artifact audit or workload rerun performed.
+      InferenceX retained its unofficial-copy warning; dashboard claims excluded. No new matched independent
+      frontier comparison verified. Other profile dates, benchmark date, historical reports, corrections
+      and dated forecasts retained. Private deployments, unindexed filings/tenders, original analyst
+      datasets, production yield/volume, acceptance and component provenance remain incompletely covered.
+    source_ids:
+      - biren-lightsphere-2026-08-03
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex
