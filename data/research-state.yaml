@@ -1,12 +1,13 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-12
+last_research_at: 2026-12-13
 last_automated_run_at: 2026-12-12
 last_run_status: partial
 coverage: >-
-  December 12 partial screening covered 12 priority companies and five oldest remaining profiles over the December 4–12 overlap.
-  Backfilled Biren's August optical-cluster commercialization claim; only Biren's profile review date advanced.
-  No new matched independent accelerator benchmark was verified.
+  December 13 partial screening covered 12 priority companies and five oldest remaining profiles over the December 5–13 overlap.
+  Verified public T-Head PCCL implementation and SAIL component boundaries; only T-Head's profile review date advanced.
+  Added MLPerf Training v6.1 and Endpoints v1.0 coverage, correcting the monitoring gap without rewriting historical checks.
+  No new matched independent end-to-end accelerator comparison was verified; full result-artifact audits remain incomplete.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4468,6 +4469,56 @@ runs:
       datasets, production yield/volume, acceptance and component provenance remain incompletely covered.
     source_ids:
       - biren-lightsphere-2026-08-03
+      - mlperf-training
+      - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-13'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, thead]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the December 5–13 overlap and older context.
+      Reviewed T-Head's existing profile, public PCCL README, December 11 commit diff and license notices,
+      and Alibaba Cloud SAIL documentation. Recorded public implementation availability, NCCL ancestry,
+      SDK requirements and explicitly closed-source acceleration libraries. No SDK install or hardware run
+      was performed; complete-stack openness, migration performance and independent parity remain unverified.
+      Preserved the July SAIL announcement and November roadmap facts. Only T-Head's profile date advanced.
+      Alibaba's November 19 results presentation and FlagOS's July 21 announcement supplied context; no new
+      shipment count, performance multiplier or cloud-instance acceptance claim was adopted. The developer
+      homepage's indexed release notices were visible, but its direct open returned no readable body.
+      AMEC search results repeated already recorded September production scale and November 2 etch claims;
+      no new production upgrade was made. Priority memory and accelerator searches returned earlier filings,
+      roadmap coverage and unattributed supply-chain estimates, which were not promoted to verified facts.
+      Optical-company searches returned prior disclosures and a December 11 Gigalight commentary lead
+      (https://www.gigalight.com/news-events/insights-11075.html); original support for its cross-company
+      claims was not inspected, so no new optics production claim was adopted. SIOM and CIOMP screening
+      showed optical/materials research and institutional activity, not qualified lithography production.
+      SMEE, Aishengna, Yuliangsheng and Guowang searches returned earlier coverage and social summaries;
+      unindexed tenders, original procurement records and private qualifications remain unresolved.
+      Benchmark discovery found a monitoring gap: prior daily checks continued following Training v6.0
+      after Training v6.1's November 16 release. Read the new MLCommons release and repository inventory
+      at d5458b9f8c3c4a767e6f2c894b008cb95200e6f7; added a dated register entry and historical news backfill.
+      Read the official results index and Endpoints v1.0 default standardized DeepSeek V4.1-Flash agentic
+      view, which contained ten results without a Chinese-accelerator row. This is not an audit of all
+      models, divisions, system JSONs or run artifacts. Historical review logs and reports remain intact.
+      Training v6.0 and Inference v6.1 heads remained eabf23a07b2a0c60a289ff871dc3a46fff0d0421 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13. DeepInfer advanced to 5393484725695547dbe5e84f28688ea5b11ea762.
+      Inspected the diff from f894829c56c72ac9cfc5ecae95fbe3583c9b0e60: ModelScope downloads, local model-path
+      handling and Ascend device-selection ordering, not a new measured accelerator comparison.
+      Compare: https://github.com/deepseek-ai/DeepInfer/compare/f894829c56c72ac9cfc5ecae95fbe3583c9b0e60...5393484725695547dbe5e84f28688ea5b11ea762.
+      InferenceX still displays an unofficial-copy warning; dashboard claims excluded. No benchmark rerun
+      or new matched independent frontier result verified. Benchmark review date advances for the new
+      source/register review; all other profile dates and dated forecasts are preserved. Coverage remains
+      partial for private deployments, original analyst reports, filings, tenders, production yield and
+      volume, customer acceptance, component provenance and full software/result-artifact audits.
+    source_ids:
+      - thead-pccl-2026-12-11
+      - thead-pccl-snapshot-2026-12-11
+      - thead-sail-stack-docs
+      - mlperf-training-6-1-release
+      - mlperf-training-6-1
+      - mlperf-results-index
+      - mlperf-endpoints-1-0
       - mlperf-training
       - mlperf-inference-6-1
       - inferencex

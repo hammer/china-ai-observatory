@@ -18,7 +18,10 @@ assessment: Follow-up through November 2 did not verify a matched independent en
   outdated, so current dashboard claims were not accepted as verified evidence.
   December 2 adds DeepSeek-authored Ascend 950DT and SM100 stage benchmarks and deployment disclosures.
   These improve public evidence but do not resolve matched independent end-to-end performance.
-reviewed_at: 2026-12-02
+  December 13 expands coverage to the Training v6.1 release and the default Endpoints v1.0 agentic view.
+  Neither inspected source establishes a matched Chinese-versus-frontier result; full submission-artifact
+  review remains outstanding. Earlier v6.0 checks are preserved as historical coverage, not current-round coverage.
+reviewed_at: 2026-12-13
 comparison:
   title: DeepSeek-R1 on Ascend 910C and H100
   date: 2025-06
@@ -159,3 +162,24 @@ studies:
     - deepinfer-ascend-update-2026-12-01
     - deepinfer-sweeps-2026-12-01
     - deepinfer-deployment-2026-12-01
+  - title: MLPerf Training v6.1 coverage update
+    evidence: standardized
+    date: '2026-11-16 release; reviewed 2026-12-13'
+    finding: The release identifies NVIDIA, AMD and Google hardware, including Rubin and TPUv7, and adds
+      recommendation and GRPO post-training workloads. Reviewed the release and repository inventory,
+      not all system configurations or run logs. No matched Chinese-accelerator comparison established.
+      These are standardized submitter-run results, not automatically independent measurements.
+    source_ids:
+      - mlperf-training-6-1-release
+      - mlperf-training-6-1
+  - title: MLPerf Endpoints v1.0 default agentic view
+    evidence: standardized
+    date: '2026-12-02 release; view reviewed 2026-12-13'
+    finding: The inspected standardized DeepSeek V4.1-Flash agentic view lists ten results on AMD MI300X
+      and NVIDIA H200, GB300 and Rubin systems, with no Chinese-accelerator row. This is a view-specific
+      observation, not an audit of every model, division or artifact. Individual result dates can precede
+      the release date. Provisioned and estimated power are not measured workload energy. No performance
+      ratio or independent hardware-parity conclusion is derived.
+    source_ids:
+      - mlperf-results-index
+      - mlperf-endpoints-1-0

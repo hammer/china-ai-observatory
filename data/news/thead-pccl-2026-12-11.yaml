@@ -1,0 +1,19 @@
+slug: thead-pccl-2026-12-11
+published_at: '2026-12-11'
+event_date: '2026-12-11'
+title: T-Head publishes PCCL network-proxy selection fix
+summary: A public PCCL commit changes topology-based network-proxy selection, including PHBH fallback when
+  a preferred PXB attachment is unavailable. The inspected patch changes routing logic; it contains no new
+  measured throughput result.
+impact: Public implementation evidence strengthens the earlier SAIL announcement. The README identifies NCCL-derived
+  code and requires the SAIL SDK; Alibaba Cloud separately lists closed-source acceleration libraries. This
+  does not establish complete-stack openness, CUDA parity or reproducible model-serving performance.
+companies:
+- thead
+source_ids:
+- thead-pccl-2026-12-11
+- thead-pccl-snapshot-2026-12-11
+- thead-sail-stack-docs
+evidence: primary
+added_at: '2026-12-13'
+correction_of: null

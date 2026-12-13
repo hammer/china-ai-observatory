@@ -1,0 +1,17 @@
+slug: mlperf-endpoints-1-0-2026-12-02
+published_at: '2026-12-02'
+event_date: '2026-12-02'
+title: MLPerf Endpoints v1.0 adds a current inference-results source
+summary: MLCommons lists Endpoints v1.0 as released December 2. The default standardized DeepSeek V4.1-Flash
+  agentic view inspected December 13 lists ten results on AMD MI300X and NVIDIA H200, GB300 and Rubin systems;
+  some individual results have earlier publication dates.
+impact: Coverage is limited to the inspected default view, not every model or division. No Chinese-accelerator
+  row was present in that view. Provisioned or estimated power must not be treated as measured energy, and
+  no cross-hardware performance ratio is derived.
+companies: []
+source_ids:
+- mlperf-results-index
+- mlperf-endpoints-1-0
+evidence: standardized
+added_at: '2026-12-13'
+correction_of: null

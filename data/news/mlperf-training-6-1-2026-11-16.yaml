@@ -1,0 +1,16 @@
+slug: mlperf-training-6-1-2026-11-16
+published_at: '2026-11-16'
+event_date: '2026-11-16'
+title: MLPerf Training v6.1 broadens workloads and frontier hardware coverage
+summary: MLCommons added DLRMv4-HSTU recommendation and Qwen3.5-397B GRPO post-training benchmarks. Its release
+  identifies NVIDIA, AMD and Google accelerator hardware, including Rubin and TPUv7.
+impact: Backfilled December 13 after prior monitoring continued checking v6.0. Standardized submitter-run
+  results are not automatically independent runs; the release does not establish a matched Chinese-accelerator
+  comparison. Earlier review records are retained.
+companies: []
+source_ids:
+- mlperf-training-6-1-release
+- mlperf-training-6-1
+evidence: standardized
+added_at: '2026-12-13'
+correction_of: null

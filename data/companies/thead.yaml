@@ -10,6 +10,9 @@ assessment: T-Head reports broad shipment and customer deployment and has accele
   commercialization target, but does not disclose precision-specific workload performance, power,
   fabrication, memory provenance, customer acceptance or operating utilization. Vendor performance
   and cluster-scale claims still require disclosed baselines, topology and reproducible workloads.
+  December 13 inspection verifies public PCCL implementation and build instructions, while official SAIL
+  documentation identifies closed-source acceleration libraries. Public components do not establish
+  complete-stack openness or independently measured migration performance.
 key_fact:
   label: Reported deployment scale
   value: More than 560,000 Zhenwu units shipped; over 400 external customers across 20 industries
@@ -19,6 +22,18 @@ key_fact:
     - m890
     - thead
 facts:
+  - label: Public software and dependency boundaries
+    value: December 13 inspection verified public PCCL code and build instructions. Its README identifies
+      NVIDIA NCCL ancestry and requires the SAIL SDK with HGGC compiler/runtime. Alibaba Cloud documentation
+      lists acDNN, acBLAS, acFFT, acSOLVER, acRAND and acSPARSE as closed-source acceleration libraries.
+      The December 11 PCCL routing fix supplies implementation evidence, not a measured throughput gain.
+      SDK installation, hardware execution and full-stack licensing were not audited.
+    evidence: primary
+    as_of: '2026-12-13'
+    source_ids:
+      - thead-pccl-2026-12-11
+      - thead-pccl-snapshot-2026-12-11
+      - thead-sail-stack-docs
   - label: V900 supernode commercialization target
     value: Alibaba targets commercial-scale V900 supernode clusters in Q2 2027 and says Qwen is training its
       next model on T-Head chips. Configuration, time-to-quality, utilization and power are undisclosed.
@@ -91,6 +106,9 @@ watch_for:
   - Product mix, utilization and acceptance behind reported shipment counts
   - V900 production, customer acceptance and reproducible cluster-scale workloads
 source_ids:
+  - thead-pccl-2026-12-11
+  - thead-pccl-snapshot-2026-12-11
+  - thead-sail-stack-docs
   - alibaba-compute-call-2026-11-19
   - thead-spinoff-2026-11-10
   - thead-sail-announcement-2026-07-18
@@ -99,7 +117,7 @@ source_ids:
   - alibaba-v900-2026-09-22
   - alibaba-v900-primary-2026-09-22
   - china-ai-accelerator-share-reuters-2026-10-13
-reviewed_at: 2026-11-20
+reviewed_at: 2026-12-13
 slug: thead
 layers:
   - accelerators
