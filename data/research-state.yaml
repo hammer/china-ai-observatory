@@ -4556,3 +4556,28 @@ runs:
       - mlperf-inference-6-1
       - mlperf-endpoints-1-0
       - inferencex
+
+  - date: '2026-12-14'
+    status: partial
+    companies: [huawei, thead, h3c, ymtc, smic, cxmt, cambricon]
+    summary: >-
+      Prepared the missing complete December 7–13 weekly briefing with the cadence helper.
+      Rechecked selected original sources and pinned PCCL documentation/patch; direct retrieval
+      resolved GCC and PCCL web-open failures. Supplemental English/Chinese memory, manufacturing
+      and lithography searches found Counterpoint’s December 9 assessment, added as attributed
+      analyst evidence without upgrading production or forecast claims. An FT chip-rerouting lead
+      returned a subscription wall; no snippet-derived claims adopted. Omdia and Morgan Stanley
+      originals, HBM qualification, procurement records and full benchmark artifacts remain gaps.
+      Excluded December 14 MFlashKV documentation and later Endpoints changes from period evidence;
+      retained the in-period conference account. No company or benchmark review dates advanced,
+      no workload rerun and no dated forecast change. Preserved all earlier editions and daily logs.
+      Complete refers to the closed period; research remains partial.
+    source_ids:
+      - thead-pccl-2026-12-11
+      - thead-pccl-snapshot-2026-12-11
+      - ascend-open-source-conference-2026-12-13
+      - h3c-telecom-expo-2026-12-07
+      - ymtc-omdia-forecast-2026-12-08
+      - counterpoint-manufacturing-2026-12-09
+      - mlperf-training-6-1-release
+      - mlperf-training-6-1

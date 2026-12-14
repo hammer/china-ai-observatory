@@ -1,0 +1,93 @@
+slug: weekly-2026-12-07-complete
+cadence: weekly
+period_start: '2026-12-07'
+period_end: '2026-12-13'
+through_date: '2026-12-13'
+published_at: '2026-12-14'
+status: complete
+title: Software progress sharpens the manufacturing and verification gap
+summary: Public communication-library code and Ascend partner claims improve software visibility, while cluster-scale
+  claims and NAND expansion forecasts still outrun verified operating evidence. Manufacturing, packaging and HBM
+  remain central uncertainties. No dated Observatory forecast changes.
+sections:
+- heading: Software becomes more inspectable, while training ambitions remain prospective
+  body: The December 11 T-Head PCCL patch changes network-proxy selection and allows a PHBH fallback when a preferred
+    PXB attachment is unavailable. Its pinned README documents NCCL ancestry and dependence on the SAIL SDK and
+    HGGC runtime. This is inspectable implementation evidence, not a new throughput measurement or proof of a fully
+    open stack. Separately, GCC’s December 13 account of the December 12 Ascend conference reports MiniMax MSA2/MFlashKV
+    optimization, Kimi K3.1 Pro adaptation and LoRA validation, and China Telecom training optimizations. These
+    named partner claims strengthen evidence of ecosystem participation, but lack matched operating configurations
+    and independent results. Huawei’s support for next-generation 10T-scale pretraining remains a future goal, not
+    a completed training run.
+  source_ids:
+  - thead-pccl-2026-12-11
+  - thead-pccl-snapshot-2026-12-11
+  - ascend-open-source-conference-2026-12-13
+- heading: Cluster specifications need deployment and workload evidence
+  body: H3C’s December 7 account of its December 4–6 exhibition advertises S80000 expansion to 16,384 cards and
+    a 70% training-performance improvement. The announcement is in this reporting week; the exhibition itself preceded
+    it. Without a comparison baseline, model, precision, accelerator configuration and software setup, the performance
+    number cannot support a cross-platform ranking. Expandability also does not establish an installed cluster of
+    that size. The consequential next evidence is customer acceptance followed by sustained utilization, failure
+    recovery, training time-to-quality and energy measurements.
+  source_ids:
+  - h3c-telecom-expo-2026-12-07
+- heading: NAND expansion forecasts do not resolve HBM supply
+  body: The Korea Herald’s December 8 report attributes to Omdia a forecast of 666,000 quarterly NAND wafer input
+    for YMTC in Q4 2027, versus 450,000 for SK hynix including Solidigm. It signals prospective manufacturing scale,
+    not observed output, usable-bit share, yield or revenue leadership. The underlying Omdia dataset was not inspected.
+    NAND capacity is not evidence of HBM capability or a replenishable domestic tool-and-material supply chain.
+    Investors and customers still need delivered capacity and qualified output rather than wafer-input projections
+    alone.
+  source_ids:
+  - ymtc-omdia-forecast-2026-12-08
+- heading: Manufacturing remains the central uncertainty
+  body: Counterpoint’s December 9 assessment identifies fabrication, yields, packaging and HBM as the main constraints
+    and expects advanced-process shortages through late 2028. It distinguishes CXMT’s G5 DRAM production from its
+    assessment of HBM3 trial production. These are attributed analyst judgments, not audited factory measurements;
+    they do not resolve differing HBM-generation and yield claims in other reporting. Its proposed system-level
+    gains by 2028 are a forecast, not measured inference-cost parity. The implication is to track qualified memory
+    and packaging deliveries alongside software progress, without equating the two.
+  source_ids:
+  - counterpoint-manufacturing-2026-12-09
+- heading: Benchmark monitoring improved; forecasts remain unchanged
+  body: 'The December 13 research review corrected a monitoring gap: earlier daily checks had continued following
+    Training v6.0 after MLCommons released v6.1 on November 16. That release is older context, not a new event this
+    week. It adds recommendation and GRPO post-training workloads and identifies NVIDIA, AMD and Google hardware,
+    including Rubin and TPUv7. The recorded review did not verify a new matched independent Chinese-versus-frontier
+    end-to-end comparison; it was not an exhaustive artifact audit. Standardized submitter-run results are not automatically
+    independently executed. No dated Observatory forecast changes. Evidence that would change the assessment includes
+    customer-qualified domestic HBM at sustained volume, accepted manufacturing tools with yield and uptime data,
+    and replicated training or inference results aligned on quality, precision, context, batching, device counts,
+    software, latency, power and recovery.'
+  source_ids:
+  - mlperf-training-6-1-release
+  - mlperf-training-6-1
+  - counterpoint-manufacturing-2026-12-09
+news_ids:
+- ascend-open-source-conference-2026-12-13
+- thead-pccl-2026-12-11
+- ymtc-omdia-forecast-2026-12-08
+- h3c-telecom-expo-2026-12-07
+- counterpoint-manufacturing-2026-12-09
+source_ids:
+- thead-pccl-2026-12-11
+- thead-pccl-snapshot-2026-12-11
+- ascend-open-source-conference-2026-12-13
+- h3c-telecom-expo-2026-12-07
+- ymtc-omdia-forecast-2026-12-08
+- counterpoint-manufacturing-2026-12-09
+- mlperf-training-6-1-release
+- mlperf-training-6-1
+coverage_note: This closed-period edition covers five disclosures public December 7–13, including a December 9 analyst
+  assessment found during supplemental English/Chinese research on December 14. Rechecked GCC, H3C, the Korea Herald,
+  the pinned PCCL README and patch, Counterpoint’s original assessment, and the MLCommons release. GCC and PCCL
+  web opens failed; direct retrieval supplied their text. Daily reviews were partial. Original Omdia and Morgan
+  Stanley datasets, HBM qualification and yield reconciliation, procurement originals, private deployments, production
+  volumes, component provenance and comprehensive benchmark artifacts remain unresolved. An FT chip-rerouting lead
+  returned a subscription wall and was not adopted from snippets. No new policy conclusion or financing total is
+  inferred. December 14 MFlashKV documentation and the later Endpoints view are not treated as evidence known by
+  the cutoff; MFlashKV appears here only through the in-period conference account. Historical backfills are not
+  relabeled as this week’s events. No full new company sweep, hardware rerun or profile-date advancement was performed
+  for this synthesis. Complete denotes a closed calendar period, not exhaustive coverage. Earlier editions, corrections
+  and dated forecasts remain intact.
