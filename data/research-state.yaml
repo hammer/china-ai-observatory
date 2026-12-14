@@ -1,13 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-13
-last_automated_run_at: 2026-12-12
+last_research_at: 2026-12-14
+last_automated_run_at: 2026-12-14
 last_run_status: partial
 coverage: >-
-  December 13 partial screening covered 12 priority companies and five oldest remaining profiles over the December 5–13 overlap.
-  Verified public T-Head PCCL implementation and SAIL component boundaries; only T-Head's profile review date advanced.
-  Added MLPerf Training v6.1 and Endpoints v1.0 coverage, correcting the monitoring gap without rewriting historical checks.
-  No new matched independent end-to-end accelerator comparison was verified; full result-artifact audits remain incomplete.
+  December 14 partial screening covered 12 priority companies and five oldest remaining profiles over the December 6–14 overlap.
+  Added attributed Ascend conference claims and MiniMax MFlashKV software documentation; only Huawei's profile date advanced.
+  No new matched independent frontier accelerator comparison verified. Source and artifact coverage remains incomplete.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4521,4 +4520,39 @@ runs:
       - mlperf-endpoints-1-0
       - mlperf-training
       - mlperf-inference-6-1
+      - inferencex
+
+  - date: '2026-12-14'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, zhiqi]
+    summary: >-
+      English/Chinese grouped and targeted searches screened the December 6–14 overlap and older context.
+      Read GCC's participant account of the December 12 Ascend conference through direct HTML retrieval
+      after web open failed, and IT Home's original conference reporting. Recorded partner claims and the
+      prospective training goal without adopting numerical speedup, cost or code-contribution claims as
+      independently verified results. Read MiniMax's MFlashKV README at 5d61ab9d5b01bf3bcb281362b1dadae6d88bafaa,
+      including the December 6 release notice and Ascend build requirements. The paper, full implementation,
+      hardware execution, production savings and SSD provenance remain unaudited. Only Huawei's profile
+      date advanced; older roadmap, deployment and benchmark snapshots retained.
+      Other priority searches largely returned prior memory filings, roadmap coverage and equipment delivery
+      constraints. The unverified December 7 Cambricon product claim at neuroai.site remains unresolved.
+      SIOM/CIOMP results concern research and institutional activity, not qualified scanner production.
+      SMEE and Guowang recruitment summaries do not establish production. Zhiqi searches surfaced a December 2
+      phase-two assembly-workshop tender at https://www.yfbzb.com/inviteBid/detail/20261202_653175813.html;
+      the original procurement record was not inspected, so no construction or qualification upgrade was made.
+      MLPerf Training v6.1 and Inference v6.1 heads remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7 and
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13. DeepInfer remains 5393484725695547dbe5e84f28688ea5b11ea762.
+      Endpoints' default agentic view now reports ten displayed out of twelve results; the displayed systems
+      do not establish a Chinese-accelerator comparison. Hidden rows, other views and full result artifacts
+      were not audited. The December 13 snapshot is preserved. InferenceX retains its unofficial-copy warning;
+      dashboard claims excluded. No workload rerun or new matched independent frontier comparison verified.
+      Benchmark review date and all other profile dates retained. Coverage remains partial for private
+      deployments, unindexed filings and tenders, original analyst reports, production yield and volume,
+      customer acceptance, component provenance and complete software or benchmark artifacts.
+    source_ids:
+      - ascend-open-source-conference-2026-12-13
+      - mflashkv-2026-12-14
+      - mlperf-training-6-1
+      - mlperf-inference-6-1
+      - mlperf-endpoints-1-0
       - inferencex

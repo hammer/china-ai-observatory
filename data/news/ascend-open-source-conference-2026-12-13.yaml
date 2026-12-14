@@ -1,0 +1,17 @@
+slug: ascend-open-source-conference-2026-12-13
+published_at: '2026-12-13'
+event_date: '2026-12-12'
+title: Ascend conference reports partner software progress and a future training goal
+summary: GCC reports Huawei plans software improvements to support next-generation 10T-scale pretraining. Partner
+  presentations describe MiniMax MSA2/MFlashKV optimization, Kimi K3.1 Pro adaptation and LoRA validation,
+  and China Telecom training optimizations.
+impact: Participant and partner claims are not independent measurements. No matched configuration, time-to-quality,
+  power or recovery evidence was established. The 10T goal is prospective, not a completed training run; conference
+  speedup claims are not adopted as hardware comparisons.
+companies:
+- huawei
+source_ids:
+- ascend-open-source-conference-2026-12-13
+evidence: vendor
+added_at: '2026-12-14'
+correction_of: null

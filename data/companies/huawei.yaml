@@ -22,6 +22,23 @@ key_fact:
     - ascend
     - hbm-reuters
 facts:
+  - label: Ascend conference partner claims
+    value: GCC's December 12 conference account reports Kimi K3.1 Pro adaptation and LoRA validation,
+      MiniMax MSA2/MFlashKV optimization and China Telecom training optimizations. Huawei's 10T-scale
+      pretraining support remains a future goal; configurations and independent operating measurements
+      were not established.
+    evidence: vendor
+    as_of: '2026-12-12'
+    source_ids:
+      - ascend-open-source-conference-2026-12-13
+  - label: MFlashKV storage-access software
+    value: MiniMax's public README documents Ascend 950 AIV/UDMA access to NVMe blocks, requiring CANN,
+      matching ACLSHMEM and HCCP dependencies. This is inspectable software documentation, not verified
+      end-to-end KV-cache savings, HBM independence or domestic SSD provenance. No hardware run was performed.
+    evidence: primary
+    as_of: '2026-12-14'
+    source_ids:
+      - mflashkv-2026-12-14
   - label: December DeepInfer production-path update
     value: DeepSeek now publishes Ascend 950DT prefill/decode plots for V4.1-Flash and adds Ascend reproducibility
       features. Its deployment Q&A describes production service on 950DT-PC16 UBL128. Results remain author-run,
@@ -223,6 +240,8 @@ watch_for:
   - 960DT and 960PR delivery against the new 2027 launch targets
   - Capacity, order fulfillment and verified performance of commercial Ascend 950 systems
 source_ids:
+  - ascend-open-source-conference-2026-12-13
+  - mflashkv-2026-12-14
   - deepinfer-ascend-update-2026-12-01
   - deepinfer-sweeps-2026-12-01
   - deepinfer-deployment-2026-12-01
@@ -248,7 +267,7 @@ source_ids:
   - semianalysis-ascend-950pr-2026-10-21
   - deepinfer-release-2026-10-20
   - huawei-nisco-2026-10-27
-reviewed_at: 2026-12-02
+reviewed_at: 2026-12-14
 slug: huawei
 layers:
   - accelerators
