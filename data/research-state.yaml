@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-14
-last_automated_run_at: 2026-12-14
+last_research_at: 2026-12-15
+last_automated_run_at: 2026-12-15
 last_run_status: partial
 coverage: >-
-  December 14 partial screening covered 12 priority companies and five oldest remaining profiles over the December 6–14 overlap.
-  Added attributed Ascend conference claims and MiniMax MFlashKV software documentation; only Huawei's profile date advanced.
-  No new matched independent frontier accelerator comparison verified. Source and artifact coverage remains incomplete.
+  December 15 partial screening covered 12 priority companies and five oldest remaining profiles over the December 7–15 overlap.
+  Added CIOMP's laboratory optics research with explicit limits; only CIOMP's profile review date advanced.
+  No new matched independent frontier accelerator comparison verified. Production, procurement and artifact coverage remains incomplete.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4581,3 +4581,39 @@ runs:
       - counterpoint-manufacturing-2026-12-09
       - mlperf-training-6-1-release
       - mlperf-training-6-1
+
+  - date: '2026-12-15'
+    status: partial
+    companies: [aishengna, amec, cambricon, cxmt, enflame, eoptolink, huawei, innolight, naura, smic, ymtc, yuliangsheng, siom, ciomp, smee, guowang, zhiqi]
+    summary: >-
+      English/Chinese grouped and targeted searches screened December 7–15 and older context.
+      Read CIOMP's December 11 institutional account through its ciomp.ac.cn mirror after the cas.cn
+      page failed in web open and returned HTTP 503 through direct retrieval. Recorded a laboratory
+      meta-axicon demonstration, not qualified scanner optics or commercial production. Only CIOMP's
+      profile date advanced. The linked Photonics Research paper and raw measurements remain unaudited.
+      SIOM searches returned research and departmental descriptions, not a new production light source.
+      SMEE, Guowang, Aishengna and Yuliangsheng searches returned earlier coverage and analyst-summary
+      aggregators. A December 12 Nomura digest was not treated as original yield, throughput or policy
+      evidence. Zhiqi's December 2 workshop tender remains an aggregator lead; the original procurement
+      record was not inspected. No production qualification was inferred from recruitment or tenders.
+      Enflame searches found a December 14 Chengdu Huamicro Q&A reproduction reiterating an August 2025
+      agreement; it provides no new product, order or deployment verification. The original exchange
+      reply was not inspected, so no new fact was adopted. Priority equipment and optical searches largely
+      repeated prior component constraints, financial commentary and November operating disclosures.
+      Memory searches returned prior filings and unattributed HBM summaries; no new yield or volume
+      estimate was adopted. Private deliveries, customer acceptance and domestic component provenance
+      remain incomplete.
+      Fresh GitHub API heads for MLPerf Training v6.1, Inference v6.1 and DeepInfer remain respectively
+      d5458b9f8c3c4a767e6f2c894b008cb95200e6f7, 6623c6c8bac460c46a8768ac261bc0889c9c7f13 and
+      5393484725695547dbe5e84f28688ea5b11ea762. Endpoints' default view shows ten of twelve results;
+      two displayed December 13 NVIDIA entries are explicitly provisional, pending verification.
+      Hidden rows, other views and full artifacts were not audited. InferenceX still displays an
+      unofficial-copy warning; new dashboard microbenchmark claims were excluded. No workload rerun
+      or new matched independent frontier comparison verified. Benchmark review date, other profile
+      dates, historical reports, corrections and dated forecasts are preserved.
+    source_ids:
+      - ciomp-meta-axicon-2026-12-11
+      - mlperf-training-6-1
+      - mlperf-inference-6-1
+      - mlperf-endpoints-1-0
+      - inferencex

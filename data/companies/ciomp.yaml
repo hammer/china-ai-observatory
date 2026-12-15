@@ -14,7 +14,16 @@ key_fact:
   source_ids:
     - ciomp
     - euv-reuters
-facts: []
+facts:
+  - label: Broadband meta-axicon research
+    value: CIOMP reports a joint KIT demonstration of a 10 mm meta-axicon for 850–1300 nm computational
+      imaging, using dispersion design and fabrication-error correction. This laboratory result does not
+      establish lithography projection-optics qualification, commercial yield or scanner deployment.
+      The underlying paper and raw measurements were not audited.
+    evidence: primary
+    as_of: '2026-12-11'
+    source_ids:
+      - ciomp-meta-axicon-2026-12-11
 watch_for:
   - Integrated scanner performance
   - Independent optics measurements
@@ -22,7 +31,8 @@ source_ids:
   - ciomp
   - euv-reuters
   - ciomp-chinese-research
-reviewed_at: 2026-10-25
+  - ciomp-meta-axicon-2026-12-11
+reviewed_at: 2026-12-15
 slug: ciomp
 layers:
   - optics
