@@ -18,6 +18,14 @@ key_fact:
   source_ids:
     - kunlunxin
 facts:
+  - label: Claimed cluster deployment scale
+    value: Kunlunxin reports thousand- and ten-thousand-card deployment practice across several industries.
+      Named sites, exact installed counts, utilization, workload results and independent customer confirmation
+      are absent from the December 7 account; fabrication and memory provenance remain undisclosed.
+    evidence: vendor
+    as_of: 2026-12-07
+    source_ids:
+      - kunlunxin-cluster-practice-2026-12-07
   - label: November model compatibility claims
     value: Kunlunxin reports release-day adaptation and accuracy validation for SenseNova Loop-9B
       (November 17) and MiniMax H3-Image (November 10). Hardware configuration, numerical accuracy,
@@ -64,6 +72,7 @@ watch_for:
   - Model-specific cost/performance
   - Manufacturing provenance
 source_ids:
+  - kunlunxin-cluster-practice-2026-12-07
   - kunlunxin-loop-2026-11-19
   - kunlunxin-h3-image-2026-11-12
   - kunlunxin
@@ -72,7 +81,7 @@ source_ids:
   - kunlunxin-rlinf-2026-10-10
   - rlinf-kunlunxin-support
   - kunlunxin-openeuler-2026-10-19
-reviewed_at: 2026-11-22
+reviewed_at: 2026-12-16
 slug: kunlunxin
 layers:
   - accelerators

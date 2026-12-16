@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-15
+last_research_at: 2026-12-16
 last_automated_run_at: 2026-12-15
 last_run_status: partial
 coverage: >-
-  December 15 partial screening covered 12 priority companies and five oldest remaining profiles over the December 7–15 overlap.
-  Added CIOMP's laboratory optics research with explicit limits; only CIOMP's profile review date advanced.
-  No new matched independent frontier accelerator comparison verified. Production, procurement and artifact coverage remains incomplete.
+  December 16 partial screening covered 12 priority companies and five oldest remaining profiles over the December 8–16 overlap,
+  with older backfill. Added Kunlunxin's attributed cluster-deployment claim; only its profile review date advanced.
+  No new matched independent frontier accelerator comparison verified. Original filings, procurement and benchmark artifacts remain incompletely reviewed.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4617,3 +4617,51 @@ runs:
       - mlperf-inference-6-1
       - mlperf-endpoints-1-0
       - inferencex
+  - date: '2026-12-16'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - siom
+    - smee
+    - guowang
+    - zhiqi
+    - kunlunxin
+    summary: 'English/Chinese grouped and targeted searches screened December 8–16 and older context. Read Kunlunxin''s
+      December 7 Tongming Lake Forum account and CEO speech; backfilled the attributed cluster-deployment claim.
+      Only Kunlunxin''s profile review date advanced. The CEO''s qualitative AI-assisted ALU-design and software-optimization
+      discussion supplies no quantified validation; no speedup was adopted. Read SIOM''s December 14 engineering-mobilization
+      account: no identified lithography source, acceptance result or production metric. SMEE, Guowang, Aishengna
+      and Yuliangsheng results mostly repeated older accounts and secondary estimates; no new qualified-delivery
+      or yield claim adopted. Zhiqi''s December 2 workshop tender remains a reproduced procurement lead, with
+      the original platform record uninspected. Priority equipment and optical searches returned trading commentary
+      and older operating disclosures. Innolight''s December 15 rumor-denial filing was surfaced but not substantively
+      reviewed. Enflame and Cambricon searches supplied no newly verified deployment evidence. Memory/foundry
+      searches surfaced secondary summaries and a December 15 YMTC board-change report; original registrations
+      and filings remain unchecked. Read the available December 15 SCMP/Nomura excerpt; capital-spending expectations
+      and a reported Huawei shipment claim were not converted into audited production or utilization facts. Private
+      deliveries, acceptance, HBM provenance and upstream component sourcing remain incomplete. Fresh GitHub
+      API checks found MLPerf Training v6.1 and Inference v6.1 heads unchanged at d5458b9f8c3c4a767e6f2c894b008cb95200e6f7
+      and 6623c6c8bac460c46a8768ac261bc0889c9c7f13. DeepInfer advanced to cdd32f0ce5827ccdb817745d961d27c5353ec61e
+      on December 16; inspected commit metadata and portions of the sampler/EOS fallback diff, not a complete
+      code audit or hardware run. This is not a new throughput measurement. Endpoints'' default view still exposes
+      ten of twelve results and labels the two December 13 NVIDIA entries provisional. Hidden rows and full result
+      artifacts remain unaudited. InferenceX still shows an unofficial-copy warning; its new dashboard claims
+      were excluded. No new matched independent frontier comparison was verified. Benchmark review date, other
+      profile dates, historical reports, corrections and dated forecasts are preserved.'
+    source_ids:
+    - kunlunxin-cluster-practice-2026-12-07
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
