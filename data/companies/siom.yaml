@@ -14,6 +14,14 @@ key_fact:
   source_ids:
     - siom
 facts:
+  - label: Multi-surface optical metrology
+    value: SIOM reports a method for selecting measurement conditions to reduce harmonic leakage in transparent-plate
+      Fizeau interferometry. Institutional laboratory evidence; commercial tool qualification and production
+      deployment are not established.
+    evidence: primary
+    as_of: '2026-12-16'
+    source_ids:
+    - siom-fizeau-metrology-2026-12-16
   - label: Active-glass photonics research
     value: The institute reports molecular sol-gel design combined with DLP 3D printing to make rare-earth-doped
       active glass and demonstrate optical amplification in a glass waveguide. This is laboratory materials
@@ -26,9 +34,10 @@ watch_for:
   - Stable integrated light-source demonstrations
   - Production-relevant lifetime and power
 source_ids:
+  - siom-fizeau-metrology-2026-12-16
   - siom
   - siom-active-glass-2026-10-23
-reviewed_at: 2026-10-24
+reviewed_at: 2026-12-17
 slug: siom
 layers:
   - optics

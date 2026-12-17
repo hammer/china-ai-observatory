@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-16
-last_automated_run_at: 2026-12-15
+last_research_at: 2026-12-17
+last_automated_run_at: 2026-12-17
 last_run_status: partial
 coverage: >-
-  December 16 partial screening covered 12 priority companies and five oldest remaining profiles over the December 8–16 overlap,
-  with older backfill. Added Kunlunxin's attributed cluster-deployment claim; only its profile review date advanced.
-  No new matched independent frontier accelerator comparison verified. Original filings, procurement and benchmark artifacts remain incompletely reviewed.
+  December 17 partial screening covered 12 priority companies and five oldest remaining profiles over the December 9–17 overlap.
+  Added SIOM laboratory metrology and attributed MetaX delivery/system claims. Only SIOM and MetaX profile dates advanced.
+  No new matched independent frontier benchmark verified; customer acceptance, component provenance and full artifacts remain incomplete.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4661,6 +4661,55 @@ runs:
       profile dates, historical reports, corrections and dated forecasts are preserved.'
     source_ids:
     - kunlunxin-cluster-practice-2026-12-07
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+  - date: '2026-12-17'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - siom
+    - smee
+    - guowang
+    - zhiqi
+    - metax
+    summary: "English/Chinese grouped and targeted searches screened December 9\u201317 and older context. Read\
+      \ SIOM's December 16 institutional metrology announcement; the linked Measurement DOI 10.1016/j.measurement.2026.124007\
+      \ failed retrieval, so paper methods and raw results remain unaudited. Read MetaX's December 14 Chinese\
+      \ original after its English-path page failed; recorded C600 volume-delivery and S600 scale claims with\
+      \ explicit vendor attribution. No numerical accelerator output record was created because this account\
+      \ lacks the required dense BF16 and HBM specification basis. A linked December 17 MetaX AI4S performance\
+      \ item was surfaced but not reviewed. Only SIOM and MetaX profile review dates advanced. SMEE, Guowang,\
+      \ Aishengna and Yuliangsheng searches mostly returned earlier reporting and secondary Nomura digests; no\
+      \ new qualified-delivery, yield or component-localization claim adopted. Zhiqi's December 2 tender remains\
+      \ a reproduced lead, original procurement record uninspected; historical factory plans are not current\
+      \ acceptance evidence. Priority equipment/optical searches returned prior financial disclosures and market\
+      \ commentary; no new order-to-delivery conversion verified. Memory/foundry and accelerator searches returned\
+      \ older reporting, analyst summaries and corporate-news indexes, not newly verified manufacturing volumes\
+      \ or matched workloads. The December compute-net-assessment PDF and aggregated procurement-budget claims\
+      \ surfaced as follow-up leads, not adopted evidence. Private orders, customer utilization, HBM provenance\
+      \ and detailed filings remain incompletely reviewed. Fresh GitHub API heads for MLPerf Training v6.1, Inference\
+      \ v6.1 and DeepInfer remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7, 6623c6c8bac460c46a8768ac261bc0889c9c7f13\
+      \ and cdd32f0ce5827ccdb817745d961d27c5353ec61e. Endpoints' default view still shows ten of twelve rows,\
+      \ including two provisional December 13 NVIDIA entries; hidden rows and result artifacts were not audited.\
+      \ InferenceX continues to display an unofficial-copy warning; new dashboard claims excluded. No hardware\
+      \ runs or new matched independent frontier comparisons verified. Other profile dates, benchmark review\
+      \ date, historical reports, corrections and dated forecasts preserved."
+    source_ids:
+    - siom-fizeau-metrology-2026-12-16
+    - metax-system-claims-2026-12-14
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0

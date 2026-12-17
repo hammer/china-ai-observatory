@@ -19,6 +19,14 @@ key_fact:
   source_ids:
     - hbm-reuters
 facts:
+  - label: C600 and S600 delivery and system claims
+    value: MetaX reports C600 volume delivery and S600 support for 128 cards per cabinet, with ten-thousand-card
+      scaling and commercial cluster deployment claims. Quantities, customer acceptance, workload performance
+      and component provenance remain undisclosed.
+    evidence: vendor
+    as_of: '2026-12-14'
+    source_ids:
+    - metax-system-claims-2026-12-14
   - label: Reported nine-month results
     value: Unaudited revenue was RMB 2.824 billion and attributable profit RMB 638.977 million;
       profit excluding non-recurring items was RMB 259.421 million. Operating cash outflow was
@@ -64,13 +72,14 @@ watch_for:
   - Product availability
   - Memory sourcing
 source_ids:
+  - metax-system-claims-2026-12-14
   - metax-q3-2026-10-31
   - metax-rlinf-validation-2026-10-26
   - rlinf-metax-upstream-pr-1656
   - hbm-reuters
   - metax-atria-2026-09-14
   - metax-nine-month-forecast-2026-10-16
-reviewed_at: 2026-11-23
+reviewed_at: 2026-12-17
 slug: metax
 layers:
   - accelerators

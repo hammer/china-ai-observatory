@@ -1,0 +1,16 @@
+slug: metax-system-claims-2026-12-14
+published_at: '2026-12-14'
+event_date: null
+title: MetaX reports C600 deliveries and S600 cluster capabilities
+summary: MetaX says C600 has entered volume delivery, S600 supports 128 interconnected cards per cabinet and
+  MetaXLink can scale to ten-thousand-card clusters. It also claims commercial deployment at that cluster scale.
+impact: Vendor claims without named acceptance sites, delivered quantities, utilization, workload results or
+  power measurements. The domestic-supply-chain assertion lacks a component-level provenance audit; standards
+  participation does not independently certify performance.
+companies:
+- metax
+source_ids:
+- metax-system-claims-2026-12-14
+evidence: vendor
+added_at: '2026-12-17'
+correction_of: null
