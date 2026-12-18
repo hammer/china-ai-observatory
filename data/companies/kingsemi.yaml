@@ -16,6 +16,16 @@ key_fact:
   source_ids:
     - kingsemi
 facts:
+  - label: December packaging qualification and delivery pressure
+    value: Management reiterated multi-customer validation and gradual ramp-up of temporary bonding/debonding
+      equipment, alongside order growth and overloaded production. Tool counts, customer identities, acceptance
+      and operating metrics remain undisclosed. This does not independently validate the earlier volume-production
+      claim.
+    evidence: reported
+    as_of: '2026-12-11'
+    source_ids:
+    - kingsemi-bonding-validation-2026-12-11
+    - kingsemi-production-pressure-2026-12-11
   - label: First-half customer qualification claims
     value: The company reports SPM chemical-cleaning process validation at multiple customers and repeat
       orders. It also reports customer validation and volume production of temporary bonding/debonding
@@ -53,11 +63,13 @@ watch_for:
   - Advanced lithography integration
   - Customer-qualified throughput and defect rates
 source_ids:
+  - kingsemi-bonding-validation-2026-12-11
+  - kingsemi-production-pressure-2026-12-11
   - kingsemi-h1-progress-2026-08-26
   - kingsemi
   - kingsemi-capacity-2026-10-10
   - kingsemi-q3-2026-10-30
-reviewed_at: 2026-11-28
+reviewed_at: 2026-12-18
 slug: kingsemi
 layers:
   - equipment

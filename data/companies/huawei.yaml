@@ -22,6 +22,13 @@ key_fact:
     - ascend
     - hbm-reuters
 facts:
+  - label: Reported 2027 supplier planning target
+    value: Reuters reports planning guidance above two million AI chips for 2027, constrained by HBM and
+      fabrication capacity; this is not an actual-delivery forecast.
+    evidence: reported
+    as_of: '2026-12-18'
+    source_ids:
+    - huawei-2027-target-reuters-2026-12-18
   - label: Ascend conference partner claims
     value: GCC's December 12 conference account reports Kimi K3.1 Pro adaptation and LoRA validation,
       MiniMax MSA2/MFlashKV optimization and China Telecom training optimizations. Huawei's 10T-scale
@@ -240,6 +247,7 @@ watch_for:
   - 960DT and 960PR delivery against the new 2027 launch targets
   - Capacity, order fulfillment and verified performance of commercial Ascend 950 systems
 source_ids:
+  - huawei-2027-target-reuters-2026-12-18
   - ascend-open-source-conference-2026-12-13
   - mflashkv-2026-12-14
   - deepinfer-ascend-update-2026-12-01
@@ -267,7 +275,7 @@ source_ids:
   - semianalysis-ascend-950pr-2026-10-21
   - deepinfer-release-2026-10-20
   - huawei-nisco-2026-10-27
-reviewed_at: 2026-12-14
+reviewed_at: 2026-12-18
 slug: huawei
 layers:
   - accelerators

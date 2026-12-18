@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-17
-last_automated_run_at: 2026-12-17
+last_research_at: 2026-12-18
+last_automated_run_at: 2026-12-18
 last_run_status: partial
 coverage: >-
-  December 17 partial screening covered 12 priority companies and five oldest remaining profiles over the December 9–17 overlap.
-  Added SIOM laboratory metrology and attributed MetaX delivery/system claims. Only SIOM and MetaX profile dates advanced.
-  No new matched independent frontier benchmark verified; customer acceptance, component provenance and full artifacts remain incomplete.
+  December 18 partial screening covered 12 priority companies and five oldest remaining profiles over December 10–18.
+  Added Huawei supplier-planning reporting and Kingsemi management qualification/delivery statements; only these two profile dates advanced.
+  Benchmark artifacts, private customer acceptance, manufacturing yield and component provenance remain incompletely reviewed.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4710,6 +4710,57 @@ runs:
     source_ids:
     - siom-fizeau-metrology-2026-12-16
     - metax-system-claims-2026-12-14
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+  - date: '2026-12-18'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - guowang
+    - zhiqi
+    - iluvatar
+    - kingsemi
+    summary: 'English/Chinese grouped and targeted searches screened December 10–18 plus older context for twelve
+      priority-1 companies and the five oldest remaining profiles: SMEE, Guowang, Zhiqi, Iluvatar and Kingsemi.
+      Read the Reuters December 18 report through its full indexed text and syndicated extract after direct-page
+      and mirror opens failed; syndication is not corroboration. Recorded Huawei planning guidance without adopting
+      second-hand analyst yield/HBM estimates as verified production. The underlying analyst report and supplier/customer
+      records remain unreviewed. Read original Securities Times and Yicai December 11 accounts of Kingsemi’s
+      briefing, compared them with the profile’s first-half and October claims, and preserved those earlier statements.
+      A December 15 Stockstar Q&A reproduction was also read, but its underlying filing and technical adhesive-compatibility
+      claims were not independently checked or adopted. Only Huawei and Kingsemi profile dates advanced. Iluvatar’s
+      developer-news index and a reproduced RLinf integration lead surfaced; upstream integration commits, configurations
+      and performance claims remain unaudited. Lithography searches largely returned older reports and secondary
+      digests, without newly verified qualified deliveries; Zhiqi procurement originals remain unresolved. Equipment
+      and optics searches returned earlier financial disclosures, component-shortage reporting and future optical-packaging
+      expectations, not newly verified accepted deliveries. Other memory/foundry and accelerator searches did
+      not establish new independently verified production or workload facts. Private deployments, acceptance,
+      utilization and supply-chain provenance remain gaps. Fresh GitHub API checks found MLPerf Training v6.1,
+      Inference v6.1 and DeepInfer heads unchanged at d5458b9f8c3c4a767e6f2c894b008cb95200e6f7, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      and cdd32f0ce5827ccdb817745d961d27c5353ec61e. These are repository-head checks, not re-audits of all results.
+      Endpoints’ default view exposed ten of twelve results, including two provisional December 13 NVIDIA rows;
+      hidden rows and complete artifacts were not audited. InferenceX still displayed an unofficial-copy warning,
+      so its new dashboard claims were excluded. No hardware runs or new matched independent frontier comparisons
+      verified. Benchmark review date, other profile dates, historical reports, corrections and dated forecasts
+      preserved.'
+    source_ids:
+    - huawei-2027-target-reuters-2026-12-18
+    - kingsemi-bonding-validation-2026-12-11
+    - kingsemi-production-pressure-2026-12-11
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
