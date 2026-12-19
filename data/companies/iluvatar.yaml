@@ -20,6 +20,13 @@ key_fact:
   source_ids:
     - iluvatar-2026-h1-report
 facts:
+  - label: Upstream RLinf integration
+    value: RLinf merged CoreX support on December 14. Selected models require float64-to-float32 conversion;
+      integration and contributor testing do not establish independently measured frontier performance.
+    evidence: primary
+    as_of: '2026-12-14'
+    source_ids:
+    - iluvatar-rlinf-upstream-1966
   - label: Product revenue mix
     value: >-
       Company reports RMB 654.2 million of inference-product revenue, up 651.8%, and RMB 261.9
@@ -60,11 +67,12 @@ watch_for:
   - Utilization and deployment economics
   - Independent contemporary benchmarks
 source_ids:
+  - iluvatar-rlinf-upstream-1966
   - iluvatar-shipments-primary-2026-11-02
   - iluvatar
   - iluvatar-2026-h1-report
   - iluvatar-shipments-2026-11-02
-reviewed_at: 2026-11-26
+reviewed_at: 2026-12-19
 slug: iluvatar
 layers:
   - accelerators

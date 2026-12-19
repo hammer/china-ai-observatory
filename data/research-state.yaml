@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-18
-last_automated_run_at: 2026-12-18
+last_research_at: 2026-12-19
+last_automated_run_at: 2026-12-19
 last_run_status: partial
 coverage: >-
-  December 18 partial screening covered 12 priority companies and five oldest remaining profiles over December 10–18.
-  Added Huawei supplier-planning reporting and Kingsemi management qualification/delivery statements; only these two profile dates advanced.
-  Benchmark artifacts, private customer acceptance, manufacturing yield and component provenance remain incompletely reviewed.
+  December 19 partial screening covered twelve priority companies and five oldest remaining profiles over December 11–19.
+  Verified Iluvatar upstream software integration; only its profile review date advanced. Benchmark artifacts,
+  customer acceptance, manufacturing yield and component provenance remain incompletely reviewed.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4761,6 +4761,53 @@ runs:
     - huawei-2027-target-reuters-2026-12-18
     - kingsemi-bonding-validation-2026-12-11
     - kingsemi-production-pressure-2026-12-11
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+  - date: '2026-12-19'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - guowang
+    - zhiqi
+    - iluvatar
+    - skyverse
+    summary: English/Chinese grouped and targeted searches screened December 11–19 plus older context. Priority
+      coverage included Huawei, Cambricon, Enflame, CXMT, YMTC, SMIC, AMEC, NAURA, InnoLight, Eoptolink, Aishengna
+      and Yuliangsheng; oldest remaining profiles were SMEE, Guowang, Zhiqi, Iluvatar and Skyverse. Read Iluvatar
+      reporting in Beijing News and verified the upstream PR merge through GitHub metadata; inspected its description,
+      file list and portions of the accelerator/configuration diffs, not a complete audit. Merge commit is 8bae0dda478302f9efc5c99ae7e6fb14dbe993e8.
+      Company long-run training claims were not promoted to independently measured evidence. A separate Docker/CI
+      PR 2115 surfaced as unmerged and was not adopted as shipped support. Only Iluvatar’s profile date advanced.
+      Skyverse searches surfaced the already-recorded October shipment disclosure, half-year qualification claims
+      and a December related-party announcement index; no new accepted-tool count was verified. Lithography searches
+      mainly returned earlier production plans; original procurement, advanced immersion acceptance and component
+      provenance remain unresolved. Equipment/optics searches returned older financial disclosures, not newly
+      verified deliveries. Memory/foundry coverage surfaced differing analyst accounts of HBM maturity; underlying
+      analyst datasets and production records remain unaudited. Huawei’s December 18 planning report is already
+      recorded and was not duplicated. Other priority-company search-only reviews did not advance dates. Private
+      deployments, utilization and customer acceptance remain gaps. Fresh GitHub API heads for MLPerf Training
+      v6.1, Inference v6.1 and DeepInfer remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      and cdd32f0ce5827ccdb817745d961d27c5353ec61e. These were metadata checks, not full artifact audits. Endpoints’
+      default view exposes ten of twelve results; hidden rows and full configurations remain unreviewed. InferenceX
+      still displays an unofficial-copy warning and its new claims were excluded. No hardware runs or new matched
+      independent frontier comparison verified. Other review dates, benchmark review date, historical reports,
+      corrections and forecasts are preserved.
+    source_ids:
+    - iluvatar-rlinf-upstream-1966
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0

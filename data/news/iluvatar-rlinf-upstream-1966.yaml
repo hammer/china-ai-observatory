@@ -1,0 +1,16 @@
+slug: iluvatar-rlinf-upstream-1966
+published_at: '2026-12-14'
+event_date: '2026-12-14'
+title: RLinf merges Iluvatar CoreX support
+summary: RLinf merged pull request 1966, adding Iluvatar device scheduling, installation support and OpenPI
+  fine-tuning configuration.
+impact: The implementation converts selected float64 operations to float32 on some CoreX models. Contributor
+  tests and older A100 comparison plots do not establish independent frontier parity; the PR explicitly leaves
+  a clean installation and its end-to-end test unexecuted.
+companies:
+- iluvatar
+source_ids:
+- iluvatar-rlinf-upstream-1966
+evidence: primary
+added_at: '2026-12-19'
+correction_of: null
