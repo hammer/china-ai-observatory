@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-19
-last_automated_run_at: 2026-12-19
+last_research_at: 2026-12-20
+last_automated_run_at: 2026-12-20
 last_run_status: partial
 coverage: >-
-  December 19 partial screening covered twelve priority companies and five oldest remaining profiles over December 11–19.
-  Verified Iluvatar upstream software integration; only its profile review date advanced. Benchmark artifacts,
-  customer acceptance, manufacturing yield and component provenance remain incompletely reviewed.
+  December 20 partial screening covered twelve priority companies and five oldest remaining profiles over December 12–20,
+  with older backfill. Added Moore Threads' delivery filing; only that profile date advanced. Customer acceptance,
+  production provenance and full benchmark artifacts remain incompletely reviewed.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4808,6 +4808,53 @@ runs:
       corrections and forecasts are preserved.
     source_ids:
     - iluvatar-rlinf-upstream-1966
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+  - date: '2026-12-20'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - guowang
+    - zhiqi
+    - skyverse
+    - moore-threads
+    summary: 'English/Chinese grouped and targeted searches screened December 12–20 plus older context. Priority
+      companies: Huawei, Cambricon, Enflame, CXMT, YMTC, SMIC, AMEC, NAURA, InnoLight, Eoptolink, Aishengna and
+      Yuliangsheng. Oldest remaining profiles: SMEE, Guowang, Zhiqi, Skyverse and Moore Threads. Read both pages
+      of Moore Threads announcement 2026-047 from CNInfo and added a December 7 backfill; exact delivery/power-on
+      dates are unspecified, so event_date remains null. Only Moore Threads’ profile review date advanced. Its
+      news index surfaced December conference previews and an AI4S speedup claim, but underlying configurations
+      and study artifacts were not reviewed or adopted. Skyverse searches returned older qualification disclosures
+      and recruitment/company information rather than new verified customer acceptance. Lithography searches
+      returned earlier production plans, recruiting indexes and secondary digests; these do not establish advanced
+      immersion qualification. Original Zhiqi procurement and Guowang delivery records remain unresolved. Other
+      priority searches mainly surfaced prior financial disclosures, software-adaptation summaries and memory-supply
+      reporting. Conflicting HBM maturity estimates and a recent memory-purchase renegotiation lead require original-source
+      review; no production/yield estimate or demand conclusion was adopted. Previously recorded Huawei planning
+      guidance was not duplicated. Search-only reviews did not advance other profile dates. Private deployments,
+      utilization, acceptance and component provenance remain incomplete. Fresh GitHub API heads for MLPerf Training
+      v6.1, Inference v6.1 and DeepInfer remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      and cdd32f0ce5827ccdb817745d961d27c5353ec61e; metadata checks are not full result audits. Endpoints’ default
+      view still shows ten of twelve results, including two provisional December 13 NVIDIA entries; hidden rows
+      and complete artifacts were not inspected. InferenceX still displays an unofficial-copy warning; its new
+      claims were excluded. No hardware run or new matched independent frontier comparison verified. Benchmark
+      review date, other profile dates, historical reports, corrections and dated forecasts preserved.'
+    source_ids:
+    - moore-threads-20000-delivery-2026-12-07
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
