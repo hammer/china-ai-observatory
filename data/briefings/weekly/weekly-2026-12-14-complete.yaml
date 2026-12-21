@@ -1,0 +1,98 @@
+slug: weekly-2026-12-14-complete
+cadence: weekly
+period_start: '2026-12-14'
+period_end: '2026-12-20'
+through_date: '2026-12-20'
+published_at: '2026-12-21'
+status: complete
+title: Supply pressure outpaces verified domestic capacity
+summary: Chip supply uncertainty raises the importance of domestic alternatives, while software integration
+  advances and system-scale claims still lack matched operating evidence. HBM, manufacturing and customer acceptance
+  remain central constraints. No dated forecast changes.
+sections:
+- heading: Supply pressure does not guarantee domestic deliveries
+  body: 'Reuters reported a pause in permitted NVIDIA chip shipments on December 15. Separately, its December
+    18 report describes Huawei supplier planning above two million AI chips in 2027, constrained by HBM and
+    manufacturing. The target is guidance rather than a delivery forecast. Our inference: substitution demand
+    can rise faster than usable domestic supply; neither report establishes accepted replacement orders.'
+  source_ids:
+  - nvidia-china-shipment-pause-2026-12-15
+  - huawei-2027-target-reuters-2026-12-18
+- heading: System deployment claims need operating evidence
+  body: MetaX’s December 14 statement claims C600 volume delivery, 128-card S600 cabinets and commercial ten-thousand-card
+    clusters. It supplies neither named acceptance sites nor delivered quantities, sustained utilization, workload
+    quality or power measurements. Standards participation and a domestic-supply-chain assertion do not independently
+    certify performance or component provenance. The next decisive evidence is an identifiable operating installation
+    with reproducible training time-to-quality, inference latency and recovery data.
+  source_ids:
+  - metax-system-claims-2026-12-14
+- heading: Software support becomes inspectable
+  body: RLinf merged Iluvatar CoreX support on December 14. The PR adds device scheduling, installation support
+    and OpenPI configuration, with selected float64 operations downcast to float32 on specified models. Contributor
+    tests provide integration evidence; the author explicitly lists a fresh installation and the end-to-end
+    configuration as unexecuted. Older A100 comparisons cannot establish current frontier parity, and numerical
+    adaptations need workload-quality validation. No hardware rerun was performed for this briefing.
+  source_ids:
+  - iluvatar-rlinf-upstream-1966
+- heading: Optics progress spans research and premises, not qualified output
+  body: SIOM’s December 16 announcement describes simulation and experimental work on choosing multi-surface
+    Fizeau measurement conditions. It is laboratory metrology evidence; the underlying Measurement paper and
+    raw results remain unaudited. Guowang’s December 18 Building 4 notice covers renovation prequalification
+    with an estimated RMB 36.6785 million contract. Neither document establishes qualified scanner optics,
+    customer acceptance or production throughput. Guowang’s notice was recorded on December 21 but was public
+    within the covered week.
+  source_ids:
+  - siom-fizeau-metrology-2026-12-16
+  - guowang-building4-tender-2026-12-18
+- heading: Benchmark and forecast implications
+  body: The recorded daily reviews through December 20 did not verify a new matched independent Chinese-versus-frontier
+    comparison. MLPerf repository-head checks were not complete artifact audits; standardized submissions are
+    not automatically independent runs. Endpoints coverage was limited to the default visible results. The
+    monitored InferenceX page displayed an unofficial-copy warning and its new claims were excluded. No dated
+    Observatory forecast changes. Reassessment requires qualified HBM deliveries, customer-accepted tools with
+    yield and uptime evidence, and comparable end-to-end workloads matched on model, quality, precision, context,
+    batching, device count, software, latency, power and recovery.
+  source_ids:
+  - mlperf-training-6-1
+  - mlperf-inference-6-1
+  - mlperf-endpoints-1-0
+  - inferencex
+- heading: Next milestones
+  body: Watch delivery evidence against Huawei’s planning guidance; named MetaX cluster acceptance and operating
+    data; reproducible Iluvatar installation and quality checks; and Guowang’s December 28 application deadline
+    followed by any award and completion notices. These are evidence requests and prospective milestones, not
+    predictions of successful production.
+  source_ids:
+  - huawei-2027-target-reuters-2026-12-18
+  - metax-system-claims-2026-12-14
+  - iluvatar-rlinf-upstream-1966
+  - guowang-building4-tender-2026-12-18
+news_ids:
+- nvidia-china-shipment-pause-2026-12-15
+- huawei-2027-target-reuters-2026-12-18
+- metax-system-claims-2026-12-14
+- iluvatar-rlinf-upstream-1966
+- siom-fizeau-metrology-2026-12-16
+- guowang-building4-tender-2026-12-18
+source_ids:
+- nvidia-china-shipment-pause-2026-12-15
+- huawei-2027-target-reuters-2026-12-18
+- metax-system-claims-2026-12-14
+- iluvatar-rlinf-upstream-1966
+- siom-fizeau-metrology-2026-12-16
+- guowang-building4-tender-2026-12-18
+- mlperf-training-6-1
+- mlperf-inference-6-1
+- mlperf-endpoints-1-0
+- inferencex
+coverage_note: This closed-period edition covers six disclosures public December 14–20. Supplemental December
+  21 research added the NVIDIA report and incorporated the already-recorded Guowang backfill; addition dates
+  are not event dates. Rechecked Reuters reporting, MetaX via direct retrieval, the RLinf PR and merge metadata,
+  SIOM and the government tender. Reuters’ Huawei page failed to open directly, but search returned its original
+  report. Daily coverage remained partial. Benchmark conclusions reflect recorded reviews through December
+  20, not a new complete audit. SIOM’s paper, original analyst datasets, conflicting HBM yields, private deployments,
+  equipment acceptance, component provenance and full benchmark configurations remain unresolved. No new policy
+  ruling, financing total or hardware result is inferred. Older Moore Threads delivery and Ligent expansion
+  disclosures are not relabeled as this week’s news. No company profile dates or forecasts advanced for this
+  synthesis. Complete denotes a closed calendar period, not exhaustive coverage; earlier reports and corrections
+  remain intact.

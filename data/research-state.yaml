@@ -3,10 +3,9 @@ baseline_date: 2026-09-11
 last_research_at: 2026-12-21
 last_automated_run_at: 2026-12-21
 last_run_status: partial
-coverage: December 21 partial screening covered twelve priority companies and five oldest remaining profiles
-  over December 13–21, with older context. Added Guowang premises procurement and Ligent overseas expansion
-  evidence; only those two profile dates advanced. Production acceptance, HBM provenance and full benchmark
-  artifacts remain incomplete.
+coverage: December 21 daily screening and the December 14–20 weekly synthesis are recorded below. The weekly
+  edition covers six in-period disclosures and adds a Reuters shipment-pause report. Daily coverage and paper-level,
+  manufacturing, acceptance and benchmark audits remain partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4903,6 +4902,34 @@ runs:
     source_ids:
     - guowang-building4-tender-2026-12-18
     - ligent-overseas-expansion-2026-12-08
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-21'
+    status: partial
+    companies:
+    - huawei
+    - metax
+    - iluvatar
+    - siom
+    - guowang
+    summary: Published a closed-period December 14–20 weekly synthesis covering six public disclosures. Supplemental
+      English/Chinese source discovery and original-source checks added the December 15 NVIDIA shipment-pause
+      report. Rechecked MetaX by direct HTTP retrieval after a web-open failure; RLinf PR description and GitHub
+      merge metadata; SIOM announcement; Guowang tender; and original Reuters search text for Huawei after a
+      direct-open failure. This is focused synthesis, not a new priority-company sweep. Retained daily-review
+      benchmark limitations through December 20; no new hardware test or complete result audit. Paper-level validation,
+      analyst datasets, yields, acceptance, provenance and private deployment coverage remain incomplete. No
+      historical briefing, company review date, benchmark review date or dated forecast changed.
+    source_ids:
+    - nvidia-china-shipment-pause-2026-12-15
+    - huawei-2027-target-reuters-2026-12-18
+    - metax-system-claims-2026-12-14
+    - iluvatar-rlinf-upstream-1966
+    - siom-fizeau-metrology-2026-12-16
+    - guowang-building4-tender-2026-12-18
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
