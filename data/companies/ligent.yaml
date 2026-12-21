@@ -18,6 +18,13 @@ key_fact:
   source_ids:
     - ligent-ipo-2026-09-22
 facts:
+  - label: Overseas expansion targets
+    value: December 8 company statement targets completion of New Jersey module lines at end-2026 and chip
+      lines in 2027; two Thai bases are operating. Completion and qualified output remain unverified.
+    evidence: vendor
+    as_of: '2026-12-08'
+    source_ids:
+    - ligent-overseas-expansion-2026-12-08
   - label: Datacom revenue mix
     value: Company reports datacom optical-module revenue share of 69.4% in H1 2026 versus 24.9% in 2023.
       The profile does not break this share down by module speed.
@@ -66,12 +73,13 @@ watch_for:
   - Optical DSP, laser and analog-component provenance
   - Capacity additions, manufacturing yield and performance per watt
 source_ids:
+  - ligent-overseas-expansion-2026-12-08
   - ligent-corporate-profile-reviewed-2026-12-03
   - ligent-qingdao-capacity-2026-10-23
   - ligent
   - ligent-ipo-2026-09-22
   - ligent-cioe-2026-09-07
-reviewed_at: 2026-12-03
+reviewed_at: 2026-12-21
 slug: ligent
 layers:
   - photonics

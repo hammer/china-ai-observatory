@@ -14,6 +14,13 @@ key_fact:
   source_ids:
     - guowang
 facts:
+  - label: Building 4 renovation tender
+    value: December 18 notice specifies 14,491.73 m², an estimated RMB 36.6785 million contract and 143
+      planned construction days. Prequalification is not an award, completion or qualified optics capacity.
+    evidence: primary
+    as_of: '2026-12-18'
+    source_ids:
+    - guowang-building4-tender-2026-12-18
   - label: Yizhuang facility renovation procurement
     value: A November 2 government notice discloses qualified applicants for Building 3 renovation. The
       August 18 tender specifies 11,610.69 square metres, an estimated RMB 76.9104 million contract
@@ -38,11 +45,12 @@ watch_for:
   - Customer qualifications
   - Verified projection-optics production
 source_ids:
+  - guowang-building4-tender-2026-12-18
   - guowang-renovation-tender-2026-08-18
   - guowang-renovation-applicants-2026-11-02
   - guowang
   - guowang-recruitment-2026-10-16
-reviewed_at: 2026-11-11
+reviewed_at: 2026-12-21
 slug: guowang
 layers:
   - optics

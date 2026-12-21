@@ -1,12 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-20
-last_automated_run_at: 2026-12-20
+last_research_at: 2026-12-21
+last_automated_run_at: 2026-12-21
 last_run_status: partial
-coverage: >-
-  December 20 partial screening covered twelve priority companies and five oldest remaining profiles over December 12–20,
-  with older backfill. Added Moore Threads' delivery filing; only that profile date advanced. Customer acceptance,
-  production provenance and full benchmark artifacts remain incompletely reviewed.
+coverage: December 21 partial screening covered twelve priority companies and five oldest remaining profiles
+  over December 13–21, with older context. Added Guowang premises procurement and Ligent overseas expansion
+  evidence; only those two profile dates advanced. Production acceptance, HBM provenance and full benchmark
+  artifacts remain incomplete.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4855,6 +4855,54 @@ runs:
       review date, other profile dates, historical reports, corrections and dated forecasts preserved.'
     source_ids:
     - moore-threads-20000-delivery-2026-12-07
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-21'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - guowang
+    - zhiqi
+    - skyverse
+    - ligent
+    summary: English/Chinese grouped and targeted searches screened December 13–21 plus earlier context. Read
+      the full public Guowang Building 4 prequalification notice and Ligent December 8 statement, checking its
+      October 23 predecessor to distinguish reiterated targets from completed expansion. Added two sourced events
+      and profile facts; only Guowang and Ligent review dates advanced. SMEE searches mainly returned the already-recorded
+      November exhibition; Zhiqi searches surfaced older investor answers and secondary construction listings,
+      without verified completion or procurement acceptance. Skyverse results repeated prior shipment and customer-validation
+      disclosures. Priority-company searches mostly returned existing Huawei planning guidance, earlier chip-budget
+      reallocation reporting, component shortages, optical-module production claims and financial disclosures.
+      A Caixin December 18 cover-story lead was opened but the accessible original exposed only its introduction;
+      underlying memory-yield and production accounts remain unreviewed and were not adopted from a third-party
+      copy. Original recent optical-supplier and AMEC site-visit leads require further review; no new output
+      or benchmark specification was inferred. Search-only screens did not advance other profile dates. Fresh
+      GitHub API heads for MLPerf Training v6.1, Inference v6.1 and DeepInfer remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7,
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13 and cdd32f0ce5827ccdb817745d961d27c5353ec61e. These are metadata
+      checks, not complete artifact audits. Endpoints default view still exposes ten of twelve results, including
+      two provisional December 13 NVIDIA entries; hidden rows and full configurations remain unreviewed. InferenceX
+      still displays an unofficial-copy warning, so its new claims were excluded. No hardware run or new matched
+      independent frontier comparison was verified. Private deployments, yields, customer acceptance, utilization
+      and component provenance remain gaps. Historical reports, corrections, benchmark review date and dated
+      forecasts preserved.
+    source_ids:
+    - guowang-building4-tender-2026-12-18
+    - ligent-overseas-expansion-2026-12-08
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
