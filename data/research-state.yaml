@@ -1,11 +1,12 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-21
-last_automated_run_at: 2026-12-21
+last_research_at: 2026-12-22
+last_automated_run_at: 2026-12-22
 last_run_status: partial
-coverage: December 21 daily screening and the December 14–20 weekly synthesis are recorded below. The weekly
-  edition covers six in-period disclosures and adds a Reuters shipment-pause report. Daily coverage and paper-level,
-  manufacturing, acceptance and benchmark audits remain partial.
+coverage: December 22 screening covered twelve priority-1 companies and the five oldest-reviewed remaining
+  profiles. Two issuer-document reviews updated RoboTechnik and Hwatsing; remaining searches and benchmark
+  checks are partial. Private deployments, acceptance metrics, yields and component provenance remain
+  incompletely covered.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4930,6 +4931,51 @@ runs:
     - iluvatar-rlinf-upstream-1966
     - siom-fizeau-metrology-2026-12-16
     - guowang-building4-tender-2026-12-18
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-22'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - robotechnik
+    - hwatsing
+    summary: 'English/Chinese grouped and targeted searches screened December 14–22 with older context.
+      Read both complete four-page issuer PDFs mirrored by Sina: RoboTechnik investor-relations record 2026-07
+      and Hwatsing announcement 2026-092. Added two events and profile facts; only those two profile review
+      dates advanced. Priority-company searches mostly returned already-recorded disclosures and financial/analyst
+      coverage; no new accelerator specification was adopted. SMEE and Zhiqi searches did not establish
+      new completed production or procurement acceptance. Skyverse searches repeated shipment and product-line
+      claims; the recent analyst report was screened, not treated as independently verified tool performance.
+      Older Hwatsing and Skyverse half-year reports and an AMEC site-visit report remain leads, not newly
+      audited sources. A December 22 FT memory/DUV-policy lead was opened but blocked by its subscription
+      wall; the underlying report and any legal instruments remain unreviewed, and no policy claim was adopted.
+      Fresh GitHub API heads for MLPerf Training v6.1, Inference v6.1 and DeepInfer remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7,
+      6623c6c8bac460c46a8768ac261bc0889c9c7f13 and cdd32f0ce5827ccdb817745d961d27c5353ec61e. This is metadata
+      screening, not a complete artifact audit. Endpoints default view shows ten of twelve results, with
+      two December 13 NVIDIA entries still provisional; hidden rows and complete configurations were not
+      audited. InferenceX still displays an unofficial-copy warning; new claims were excluded. No hardware
+      run or new matched independent frontier comparison was verified. Historical reports, corrections,
+      other profile dates, benchmark review date and dated forecasts are preserved.'
+    source_ids:
+    - robotechnik-testing-ir-2026-12-17
+    - hwatsing-ipo-project-close-2026-12-15
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0

@@ -18,6 +18,15 @@ key_fact:
   source_ids:
     - hwatsing-panel-cmp-2026-09-09
 facts:
+  - label: Earlier IPO-funded project closure
+    value: The board closed the IC high-end equipment R&D and industrialization project on December 14,
+      reporting construction complete and intended usable condition reached. RMB 114.1959 million of residual
+      IPO funds is designated for working capital, subject to final balance; unpaid contractual amounts
+      remain payable from own funds. This is separate from the 2026 placement.
+    evidence: primary
+    as_of: '2026-12-14'
+    source_ids:
+    - hwatsing-ipo-project-close-2026-12-15
   - label: Historical CMP shipment scale
     value: The 2025 annual report says cumulative 8-inch, 12-inch and other CMP equipment shipments
       exceeded 1,000 units by its April 2026 disclosure. This is a shipment count, not a count of
@@ -71,13 +80,14 @@ watch_for:
   - Production yield and customer acceptance
   - HBM and packaging demand
 source_ids:
+  - hwatsing-ipo-project-close-2026-12-15
   - hwatsing-annual-2025-2026-04-23
   - hwatsing
   - hwatsing-panel-cmp-2026-09-09
   - hwatsing-placement-2026-09-30
   - hwatsing-share-registration-2026-10-17
   - hwatsing-acceptance-2026-11-05
-reviewed_at: 2026-12-05
+reviewed_at: 2026-12-22
 slug: hwatsing
 layers:
   - equipment
