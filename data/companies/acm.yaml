@@ -19,6 +19,15 @@ key_fact:
   source_ids:
     - acm-orders-2026-10-01
 facts:
+  - label: Lingang ramp and delivery lead time
+    value: At the November 16 call, management reported the first building near full capacity and the second
+      entering production in Q4, with combined annual output capacity of about RMB 20 billion conditional
+      on full operation. Lead times were roughly 7–8 months. These are vendor claims, not realized output
+      or customer acceptance metrics.
+    evidence: vendor
+    as_of: '2026-11-16'
+    source_ids:
+    - acm-lingang-investor-record-2026-11-24
   - label: Parent-level shipment measure
     value: US-listed parent ACM Research reports Q3 shipments of USD 343.5 million, up 30.6%, and
       revenue of USD 367.7 million. Shipments include first tools awaiting customer acceptance as well
@@ -53,12 +62,13 @@ watch_for:
   - Advanced packaging and HBM process qualifications
   - Backlog conversion, cancellations and customer acceptance
 source_ids:
+  - acm-lingang-investor-record-2026-11-24
   - acm-parent-q3-2026-11-05
   - acm
   - acm-orders-2026-10-01
   - acm-hot-spm-recycling-2026-10-21
   - acm-panel-plating-orders-2026-11-24
-reviewed_at: 2026-12-08
+reviewed_at: 2026-12-23
 slug: acm
 layers:
   - equipment

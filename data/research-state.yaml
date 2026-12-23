@@ -1,12 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-22
-last_automated_run_at: 2026-12-22
+last_research_at: 2026-12-23
+last_automated_run_at: 2026-12-23
 last_run_status: partial
-coverage: December 22 screening covered twelve priority-1 companies and the five oldest-reviewed remaining
-  profiles. Two issuer-document reviews updated RoboTechnik and Hwatsing; remaining searches and benchmark
-  checks are partial. Private deployments, acceptance metrics, yields and component provenance remain
-  incompletely covered.
+coverage: December 23 screened twelve priority-1 companies and the five oldest-reviewed remaining profiles.
+  ACM Shanghai received a sourced historical capacity update; other company searches and benchmark metadata
+  checks remain partial. No new independent matched accelerator comparison was verified.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -4976,6 +4975,50 @@ runs:
     source_ids:
     - robotechnik-testing-ir-2026-12-17
     - hwatsing-ipo-project-close-2026-12-15
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-23'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - acm
+    summary: English/Chinese grouped and targeted searches covered December 15–23 plus earlier context.
+      Read ACM Shanghai November 16 investor Q&A in the SEC November 24 exhibit, after December 21 reporting
+      repeated its Lingang claim; added a historical event with distinct event, publication and addition
+      dates. Only ACM profile review date advanced. RSLaser results repeated its already-recorded enterprise
+      scope; SMEE, Zhiqi, Aishengna and Yuliangsheng searches mainly returned older lithography reporting
+      and unverified secondary claims. Skyverse results returned its prior results meeting and analyst summaries,
+      not new verified qualification metrics. Other priority-company screens returned existing Huawei planning
+      coverage, financial reports and supplier leads. FT December 22 memory/DUV policy reporting remains
+      an unresolved original-source/legal-instrument review from the previous run; no new policy assertion
+      adopted. Xin Juhong optical-component IPO and IEEE Spectrum memory-industry leads require original-document
+      review and were not adopted. Fresh GitHub API heads remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7
+      (Training v6.1), 6623c6c8bac460c46a8768ac261bc0889c9c7f13 (Inference v6.1) and cdd32f0ce5827ccdb817745d961d27c5353ec61e
+      (DeepInfer). This is metadata screening, not complete artifact review. Endpoints visible table and
+      InferenceX warning were rechecked; hidden results and full configurations remain unaudited, and new
+      InferenceX claims were excluded. No hardware run or new matched independent frontier comparison verified.
+      Other review dates, benchmark review date, historical reports, corrections and forecasts preserved.
+      Private deployments, yield, acceptance, utilization and component provenance remain gaps.
+    source_ids:
+    - acm-lingang-investor-record-2026-11-24
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
