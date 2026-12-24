@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-23
-last_automated_run_at: 2026-12-23
+last_research_at: 2026-12-24
+last_automated_run_at: 2026-12-24
 last_run_status: partial
-coverage: December 23 screened twelve priority-1 companies and the five oldest-reviewed remaining profiles.
-  ACM Shanghai received a sourced historical capacity update; other company searches and benchmark metadata
-  checks remain partial. No new independent matched accelerator comparison was verified.
+coverage: December 24 screened twelve priority-1 companies and five oldest-reviewed remaining profiles.
+  Empyrean received a sourced collaboration update and one scoped vendor study was appended to the benchmark
+  register. Coverage remains partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5019,6 +5019,48 @@ runs:
       Private deployments, yield, acceptance, utilization and component provenance remain gaps.
     source_ids:
     - acm-lingang-investor-record-2026-11-24
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-24'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - empyrean
+    summary: English/Chinese grouped and targeted searches covered December 16–24 plus older context. Read
+      the full MiniMax original announcement; updated Empyrean and appended a scoped vendor study. Did not
+      infer that the December 1 unnamed partner is MiniMax. Underlying design artifacts, benchmark code,
+      FPGA measurements and energy calculations were not independently reproduced. Other priority screens
+      returned existing memory-policy reporting, financial disclosures and optical-supplier IPO leads; original
+      policy instruments and Xin Juhong filings remain unresolved. SMEE, Zhiqi, RSLaser and domestic DUV
+      searches did not establish new qualified production; Skyverse results returned earlier results-meeting
+      and exchange announcement listings. These screens do not advance profile review dates. Fresh GitHub
+      API heads remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7 for Training v6.1, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      for Inference v6.1 and cdd32f0ce5827ccdb817745d961d27c5353ec61e for DeepInfer. Metadata checks are
+      not full artifact audits. Reopened Endpoints default view (ten of twelve results) and InferenceX,
+      whose unofficial-deployment warning still precludes accepting new dashboard claims. No new matched
+      independent frontier comparison verified. Benchmark register aggregate review date retained because
+      only the appended study received substantive new review. Historical reports, facts, corrections and
+      forecasts preserved; private deployment, yield, acceptance and provenance gaps remain.
+    source_ids:
+    - minimax-empyrean-design-2026-12-22
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0

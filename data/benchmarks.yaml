@@ -183,3 +183,13 @@ studies:
     source_ids:
       - mlperf-results-index
       - mlperf-endpoints-1-0
+
+  - title: MiniMax MSA accelerator design evaluation
+    evidence: vendor
+    date: 2026-12-22; reviewed 2026-12-24
+    finding: The project team claims up to 7.86x energy efficiency versus a CUDA implementation on RTX PRO
+      6000 Blackwell for a 32K-context sparse-attention workload under the same latency constraint. FPGA
+      validation and design evaluation are not measured fabricated-ASIC performance or independent end-to-end
+      model benchmarks; process/prototype assumptions constrain generalization.
+    source_ids:
+    - minimax-empyrean-design-2026-12-22

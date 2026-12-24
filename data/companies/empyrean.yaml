@@ -19,6 +19,14 @@ key_fact:
   source_ids:
     - empyrean
 facts:
+  - label: Named MiniMax collaboration
+    value: MiniMax names Empyrean as a chip-design-agent partner and reports integration of domestic EDA
+      tools. Its FPGA demonstration does not establish fabricated ASICs, advanced-node sign-off or customer
+      production.
+    evidence: vendor
+    as_of: '2026-12-22'
+    source_ids:
+    - minimax-empyrean-design-2026-12-22
   - label: Proposed digital-logic EDA acquisition
     value: The October 30 board approved a proposed investment of up to RMB 220
       million to acquire no more than 51% of Qijie Technology (Shenzhen). The
@@ -65,12 +73,13 @@ watch_for:
   - Frontier-node sign-off accuracy
   - Interoperability and productivity
 source_ids:
+  - minimax-empyrean-design-2026-12-22
   - empyrean-qijie-board-2026-11-02
   - empyrean
   - empyrean-2026-h1-report
   - empyrean-yake-s2c-investment-2026-10-13
   - empyrean-ai-eda-2026-12-01
-reviewed_at: 2026-12-09
+reviewed_at: 2026-12-24
 slug: empyrean
 layers:
   - eda
