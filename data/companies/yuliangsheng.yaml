@@ -15,15 +15,23 @@ key_fact:
   source_ids:
     - duv-ft
     - duv-reuters
-facts: []
+facts:
+- label: Dated production outlook
+  value: The December 23 analysis contrasts its five-tool 2026 estimate with an earlier twelve-tool target.
+    Neither is a verified year-end production count; earlier forecasts remain historical.
+  evidence: reported
+  as_of: '2026-12-23'
+  source_ids:
+  - duv-component-outlook-2026-12-23
 watch_for:
   - Qualified wafer production
   - Overlay, throughput and uptime
   - Independent component-provenance evidence
 source_ids:
+  - duv-component-outlook-2026-12-23
   - duv-ft
   - duv-reuters
-reviewed_at: 2026-09-11
+reviewed_at: 2026-12-25
 slug: yuliangsheng
 layers:
   - lithography

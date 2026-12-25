@@ -90,10 +90,18 @@ facts:
     evidence: vendor
     as_of: '2026-12-03'
     source_ids: [jcet-packaging-nbd-2026-12-03]
+  - label: Financing application accepted for review
+    value: JCET received SSE acceptance on December 7, according to its December 8 announcement. Exchange review
+      and CSRC registration remained outstanding; proceeds were not established as received.
+    evidence: primary
+    as_of: '2026-12-07'
+    source_ids:
+    - jcet-financing-application-2026-12-08
 watch_for:
   - Large compute-plus-HBM package yield
   - Capacity, thermal limits and reliability
 source_ids:
+  - jcet-financing-application-2026-12-08
   - jcet-h1-briefing-2026-08-31
   - jcet
   - jcet-2026-h1-report
@@ -101,7 +109,7 @@ source_ids:
   - jcet-packaging-investment-2026-10-28
   - jcet-xdipe-stcn-2026-12-03
   - jcet-packaging-nbd-2026-12-03
-reviewed_at: 2026-12-10
+reviewed_at: 2026-12-25
 slug: jcet
 layers:
   - packaging
