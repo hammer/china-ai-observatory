@@ -1,10 +1,10 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-25
-last_automated_run_at: 2026-12-25
+last_research_at: 2026-12-26
+last_automated_run_at: 2026-12-26
 last_run_status: partial
-coverage: December 25 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. Aishengna,
-  Yuliangsheng and JCET received sourced updates; other screens and benchmark checks remain partial.
+coverage: December 26 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. H3C
+  and YMTC received sourced updates. Other screens and benchmark checks remain partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5103,6 +5103,48 @@ runs:
     source_ids:
     - duv-component-outlook-2026-12-23
     - jcet-financing-application-2026-12-08
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-26'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - h3c
+    summary: English/Chinese grouped searches covered December 18–26 plus older context. Read H3C December 21
+      announcement and Counterpoint original Q3 NAND analysis; updated only H3C and YMTC profile review dates.
+      H3C test date was unspecified and no reproducible harness or matched AI workload result was reviewed. Counterpoint
+      page publication date is December 2, distinct from December 1 body dateline; the paid tracker and prior-quarter
+      revisions were not audited. Other priority screens returned exchange directories, financial summaries and
+      previously recorded DUV reporting; no further facts adopted. Oldest-profile searches for SMEE, Zhiqi, Skyverse
+      and RSLaser returned older announcements or directory material, not new acceptance evidence. Policy instruments,
+      optical-supplier filings, private deployments, yields and provenance remain incompletely covered. Fresh
+      GitHub API heads remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7 for Training v6.1, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      for Inference v6.1 and cdd32f0ce5827ccdb817745d961d27c5353ec61e for DeepInfer; these metadata checks are
+      not artifact audits. Reopened Endpoints default ten-of-twelve view and InferenceX. InferenceX continues
+      to warn of an unofficial deployment; new dashboard headlines were excluded. No new matched independent
+      frontier comparison verified. Benchmark register, historical facts, reports, corrections and forecasts
+      preserved.
+    source_ids:
+    - h3c-switch-interop-2026-12-21
+    - ymtc-q3-nand-share-2026-12-02
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0

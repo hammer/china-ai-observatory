@@ -72,11 +72,19 @@ facts:
     as_of: '2026-10-27'
     source_ids:
     - h3c-tsinghua-sig-2026-10-27
+  - label: S9828-64FP interoperability claim
+    value: H3C reports joint testing with ICC at 102.4 Tb/s full-rate forwarding. This does not establish collective-communication
+      performance, customer acceptance or domestic switch-silicon provenance.
+    evidence: vendor
+    as_of: '2026-12-21'
+    source_ids:
+    - h3c-switch-interop-2026-12-21
 watch_for:
   - RDMA behavior under congestion
   - Switch and NIC silicon provenance
   - Large-cluster collective performance
 source_ids:
+  - h3c-switch-interop-2026-12-21
   - h3c-npo-dci-2026-12-01
   - h3c-s80000-engineering-2026-12-04
   - h3c-telecom-expo-2026-12-07
@@ -86,7 +94,7 @@ source_ids:
   - h3c-unipod-s81000-x1-2026-09-29
   - h3c-npo-standard-2026-10-28
   - h3c-tsinghua-sig-2026-10-27
-reviewed_at: 2026-12-11
+reviewed_at: 2026-12-26
 slug: h3c
 layers:
   - networking

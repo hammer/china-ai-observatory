@@ -100,12 +100,21 @@ facts:
     as_of: '2026-11-04'
     source_ids:
     - ymtc-ipo-delay-2026-11-04
+  - label: Third-quarter NAND market estimate
+    value: Counterpoint estimates 16% global NAND bit share and 13% revenue share in Q3 2026, ranking third and
+      fifth respectively. Its 2027 Fab 3 outlook is prospective; underlying paid tracker data were not independently
+      audited.
+    evidence: reported
+    as_of: '2026-09-30'
+    source_ids:
+    - ymtc-q3-nand-share-2026-12-02
 watch_for:
   - NAND density and yield
   - Enterprise SSD qualifications
   - Equipment localization
   - IPO approval, final proceeds and attributable capacity spending
 source_ids:
+  - ymtc-q3-nand-share-2026-12-02
   - ymtc-omdia-forecast-2026-12-08
   - ymtc-ipo-delay-2026-11-04
   - ymtc
@@ -116,7 +125,7 @@ source_ids:
   - ymtc-star-market-ipo-2026-08-21
   - counterpoint-ymtc-ipo-dram-2026-10-13
   - ymtc-domestic-tools-2026-11-06
-reviewed_at: 2026-12-11
+reviewed_at: 2026-12-26
 slug: ymtc
 layers:
   - memory
