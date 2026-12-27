@@ -106,11 +106,20 @@ facts:
     as_of: '2026-11-23'
     source_ids:
     - innolight-buyback-approved-2026-11-24
+  - label: December order and guidance distinction
+    value: Company says most customers placed 2027 orders, with no observed cuts to placed orders; some guidance
+      reductions concern unplaced orders. It attributes the industry delivery shortfall versus guidance to material
+      shortages. No quantities were disclosed. These remain management claims, not independently verified deliveries.
+    evidence: vendor
+    as_of: '2026-12-23'
+    source_ids:
+    - innolight-order-guidance-2026-12-24
 watch_for:
   - 1.6T product shipments and customer qualification
   - DSP and laser sourcing
   - Performance per watt and manufacturing yield
 source_ids:
+  - innolight-order-guidance-2026-12-24
   - innolight-buyback-approved-2026-11-24
   - innolight-buyback-proposal-2026-11-18
   - innolight-supply-preparation-2026-11-06
@@ -124,7 +133,7 @@ source_ids:
   - innolight-operations-2026-10-23
   - innolight-q3-2026-10-30
   - innolight-ir-2026-11-03
-reviewed_at: 2026-11-25
+reviewed_at: 2026-12-27
 slug: innolight
 layers:
   - photonics

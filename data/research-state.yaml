@@ -1,10 +1,10 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-26
-last_automated_run_at: 2026-12-26
+last_research_at: 2026-12-27
+last_automated_run_at: 2026-12-27
 last_run_status: partial
-coverage: December 26 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. H3C
-  and YMTC received sourced updates. Other screens and benchmark checks remain partial.
+coverage: December 27 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. Only
+  InnoLight received a substantive sourced update. Other company screens and benchmark checks remain partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5145,6 +5145,48 @@ runs:
     source_ids:
     - h3c-switch-interop-2026-12-21
     - ymtc-q3-nand-share-2026-12-02
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-27'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - biren
+    summary: English/Chinese grouped and targeted searches covered December 19–27 plus older context. Read the
+      original six-page InnoLight investor-call filing, published December 24 for the December 23 event; appended
+      one vendor-attributed fact and news event. Only InnoLight profile review date advanced. Other priority
+      screens returned existing HBM, memory-policy and component-shortage reporting or exchange directories;
+      no additional facts adopted. SMEE, Zhiqi, Skyverse and RSLaser searches returned older reports or directories
+      without new qualified-production or acceptance evidence. Biren results included a December 1 broker summary
+      of earlier BR20X validation, not a newly verified matched hardware comparison. Cambricon December 17 interactive-response
+      reporting was located but the underlying primary response was not checked. Policy instruments, optical-supplier
+      filings, private deployments, yields and provenance remain incompletely covered. Fresh GitHub API heads
+      remain d5458b9f8c3c4a767e6f2c894b008cb95200e6f7 for Training v6.1, 6623c6c8bac460c46a8768ac261bc0889c9c7f13
+      for Inference v6.1 and cdd32f0ce5827ccdb817745d961d27c5353ec61e for DeepInfer; metadata checks are not
+      artifact audits. Reopened Endpoints default ten-of-twelve view, with two provisional NVIDIA results, and
+      InferenceX. The latter still warns of an unofficial deployment; new dashboard headlines were excluded.
+      No new matched independent frontier comparison verified. Benchmark register and historical facts, reports,
+      corrections and forecasts preserved.
+    source_ids:
+    - innolight-order-guidance-2026-12-24
     - mlperf-training-6-1
     - mlperf-inference-6-1
     - mlperf-endpoints-1-0
