@@ -1,10 +1,10 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-27
-last_automated_run_at: 2026-12-27
+last_research_at: 2026-12-28
+last_automated_run_at: 2026-12-28
 last_run_status: partial
-coverage: December 27 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. Only
-  InnoLight received a substantive sourced update. Other company screens and benchmark checks remain partial.
+coverage: December 28 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. Only
+  Enflame received a substantive update. Source and benchmark coverage remains partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5189,5 +5189,46 @@ runs:
     - innolight-order-guidance-2026-12-24
     - mlperf-training-6-1
     - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-28'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - biren
+    summary: English/Chinese grouped and targeted searches covered December 20–28 with older context. Read Enflame
+      original transaction filing and appended one fact and event; only its profile review date advanced. The
+      filing is dated December 26 and records December 25 board decisions; reporting indicates availability after
+      market close December 25. Publication follows the formal filing date. Older concentration figures and forecasts
+      retained. Other priority results returned existing HBM, memory-policy and optics reporting or market-price
+      summaries. New MATCH policy claims in a broker report were not adopted without original legal instruments.
+      Zhiqi searches found a December 24 construction-tender candidate notice and December 22 property-transaction
+      lead on an aggregator; underlying procurement records remain unchecked, so no production claim adopted.
+      RSLaser results returned vendor-directory material; SMEE and domestic lithography screens returned earlier
+      restructuring and delivery-target reports. Skyverse results returned December 8 commentary on Q3 operations;
+      Biren results repeated earlier validation-stage reporting. These screens do not constitute full profile
+      revalidation. Reopened MLPerf Endpoints default ten-of-twelve view and InferenceX; the latter still carries
+      an unofficial-deployment warning, so its new headlines were excluded. No new matched independent frontier
+      comparison verified. No fresh repository artifact audit performed; benchmark register review date unchanged.
+      Private deployments, yields, acceptance, component provenance and unindexed disclosures remain incompletely
+      covered.
+    source_ids:
+    - enflame-tencent-agreement-2026-12-26
     - mlperf-endpoints-1-0
     - inferencex

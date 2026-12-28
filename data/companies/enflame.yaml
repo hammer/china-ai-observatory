@@ -82,12 +82,21 @@ facts:
     as_of: '2026-11-23'
     source_ids:
     - enflame-briefing-2026-11-23
+  - label: Tencent concentration and delivery supplement
+    value: "The December filing reports RMB 2.165 billion of unaudited January\u2013November Tencent-related\
+      \ sales/services, 86.17% of the same business category, and supply-related order delays. The proposed delivery\
+      \ supplement remains subject to shareholder approval; model and quantities are undisclosed."
+    evidence: vendor
+    as_of: '2026-12-25'
+    source_ids:
+    - enflame-tencent-agreement-2026-12-26
 watch_for:
   - Adoption beyond Tencent
   - Manufacturing route for new generations
   - Independent training and inference results
   - Operating ESL64-O deployments with card count, topology, utilization, reliability and power data
 source_ids:
+  - enflame-tencent-agreement-2026-12-26
   - cloud-chip-budget-shift-2026-12-02
   - enflame-briefing-2026-11-23
   - enflame-q3-2026-10-31
@@ -96,7 +105,7 @@ source_ids:
   - guoxin-expo-2026-10-12
   - enflame-ciif-release-2026-10-16
   - enflame-tencent-inference-2026-10-29
-reviewed_at: 2026-12-04
+reviewed_at: 2026-12-28
 slug: enflame
 layers:
   - accelerators
