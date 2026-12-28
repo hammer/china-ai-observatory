@@ -1,0 +1,104 @@
+slug: weekly-2026-12-21-complete
+cadence: weekly
+period_start: '2026-12-21'
+period_end: '2026-12-27'
+through_date: '2026-12-27'
+published_at: '2026-12-28'
+status: complete
+title: Demand and engineering progress still meet physical supply limits
+summary: Orders, networking tests and EDA demonstrations show activity across the stack, while material constraints,
+  concentrated customers and lithography dependencies limit what can be inferred about usable domestic capacity.
+  No dated forecast changes.
+sections:
+- heading: Demand is constrained by delivery capacity
+  body: 'Enflame’s December 26 filing reports RMB 2.165 billion of unaudited January–November Tencent-related
+    sales/services, 86.17% of the same business category, and supply-related order delays. Its proposed delivery
+    supplement still needs shareholder approval. InnoLight’s December 23 call, published December 24, distinguishes
+    cuts to unplaced demand guidance from placed orders, which it says were unchanged. Management attributes
+    an industry shipment shortfall to material constraints. Our inference: customer demand and order visibility
+    can coexist with supply limits; neither disclosure establishes completed future deliveries or a domestic
+    component supply chain.'
+  source_ids:
+  - enflame-tencent-agreement-2026-12-26
+  - innolight-order-guidance-2026-12-24
+- heading: Lithography remains a component and servicing problem
+  body: 'SemiAnalysis’s December 23 analysis cites industry chatter of five domestic immersion tools in 2026
+    and an internal target of up to twenty in 2027, constrained by lenses and image sensors. These are estimates
+    and targets, not customer acceptance records. ASML’s December 22 statement warns about potential China
+    servicing disruption while saying the vote alone does not immediately change operations; its 30% 2027 DUV
+    immersion capacity expansion remains a plan. Our inference: maintaining installed equipment and qualifying
+    domestic substitutes are separate tasks. Supplier capacity outside China does not establish access inside
+    China. No legal effective-date conclusion is drawn here.'
+  source_ids:
+  - duv-component-outlook-2026-12-23
+  - asml-match-statement-2026-12-22
+- heading: Networking progress needs workload validation
+  body: 'H3C’s December 21 announcement describes an earlier, undated joint test with ICC: full-rate nonblocking
+    forwarding on the S9828-64FP, with 64 1.6T ports and 102.4 Tb/s capacity. This is vendor-reported interoperability
+    evidence. It does not supply an independently reproducible AI training or inference comparison, accepted
+    installation counts, power measurements or chip provenance. The next useful evidence is sustained performance
+    and recovery in a named operating cluster.'
+  source_ids:
+  - h3c-switch-interop-2026-12-21
+- heading: EDA agents advance a scoped design demonstration
+  body: MiniMax’s December 22 announcement names Empyrean among its EDA partners and describes an FPGA-validated
+    sparse-attention accelerator design. Its project team claims up to 7.86x energy efficiency against an RTX
+    PRO 6000 Blackwell CUDA implementation for a 32K-context workload under the same latency constraint. The
+    comparison remains a vendor design evaluation with process-library and prototype assumptions. It is not
+    measured fabricated-ASIC performance, foundry-qualified tape-out or independent end-to-end model efficiency.
+    Engineers still supply architecture and final signoff. This supports further investigation of design automation
+    without establishing advanced-node manufacturing sovereignty.
+  source_ids:
+  - minimax-empyrean-design-2026-12-22
+- heading: Forecasts and next evidence
+  body: No dated Observatory forecast is changed. Confidence remains limited where production numbers are estimates
+    or commitments. Watch Enflame shareholder approval and actual delivery disclosures, InnoLight material
+    availability and realized shipments, customer acceptance and measured overlay/throughput for domestic scanners,
+    and H3C deployment-level workload results. EDA evidence should progress toward auditable artifacts and
+    physical-silicon validation before generalizing prototype efficiency. These are prospective evidence requirements,
+    not predictions of successful delivery.
+  source_ids:
+  - enflame-tencent-agreement-2026-12-26
+  - innolight-order-guidance-2026-12-24
+  - duv-component-outlook-2026-12-23
+  - minimax-empyrean-design-2026-12-22
+  - h3c-switch-interop-2026-12-21
+- heading: Benchmark limits
+  body: Recorded reviews during December 21–27 did not establish a new matched independent Chinese-accelerator
+    comparison against current frontier systems. Repository-head checks were metadata checks, not full artifact
+    audits; Endpoints coverage was the default visible view. InferenceX carried an unofficial-deployment warning,
+    so new dashboard claims were excluded. Standardized submitter-run results are not automatically independent.
+    Training time-to-quality and reliability remain distinct from inference throughput and latency; comparisons
+    need matched model, quality, precision, context, batching, device count, software, power and recovery.
+  source_ids:
+  - mlperf-training-6-1
+  - mlperf-inference-6-1
+  - mlperf-endpoints-1-0
+  - inferencex
+news_ids:
+- enflame-tencent-agreement-2026-12-26
+- innolight-order-guidance-2026-12-24
+- duv-component-outlook-2026-12-23
+- minimax-empyrean-design-2026-12-22
+- h3c-switch-interop-2026-12-21
+- asml-match-statement-2026-12-22
+source_ids:
+- enflame-tencent-agreement-2026-12-26
+- innolight-order-guidance-2026-12-24
+- duv-component-outlook-2026-12-23
+- minimax-empyrean-design-2026-12-22
+- h3c-switch-interop-2026-12-21
+- asml-match-statement-2026-12-22
+- mlperf-training-6-1
+- mlperf-inference-6-1
+- mlperf-endpoints-1-0
+- inferencex
+coverage_note: This closed-period edition synthesizes six disclosures public December 21–27. Enflame was recorded
+  December 28 but its formal filing date is December 26; the underlying board decisions were December 25. Supplemental
+  research added the December 22 ASML statement and rechecked H3C, MiniMax and the SemiAnalysis DUV section,
+  alongside the investor filings checked in the daily reviews. Search leads on memory stockpiles, Zhiqi tenders
+  and policy legislation were not promoted to verified production or legal conclusions. Full legislative implementation
+  and effective dates, underlying analyst datasets, private deployments, yields, customer acceptance, component
+  provenance and benchmark artifacts remain unresolved. Benchmark synthesis uses recorded in-period reviews,
+  not a fresh comprehensive audit. Daily coverage was partial; complete denotes the closed calendar period,
+  not exhaustive coverage. Historical briefings, company review dates and forecasts are preserved.

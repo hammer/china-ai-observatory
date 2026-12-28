@@ -3,8 +3,9 @@ baseline_date: 2026-09-11
 last_research_at: 2026-12-28
 last_automated_run_at: 2026-12-28
 last_run_status: partial
-coverage: December 28 screened twelve priority-1 companies and five oldest-reviewed remaining profiles. Only
-  Enflame received a substantive update. Source and benchmark coverage remains partial.
+coverage: "December 28 daily screening and the December 21\u201327 weekly synthesis completed with partial\
+  \ evidence coverage. The briefing covers six disclosures, including a newly checked ASML statement; company\
+  \ and benchmark review dates were not advanced by synthesis."
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5230,5 +5231,38 @@ runs:
       covered.
     source_ids:
     - enflame-tencent-agreement-2026-12-26
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-28'
+    status: partial
+    companies:
+    - enflame
+    - innolight
+    - aishengna
+    - yuliangsheng
+    - smee
+    - empyrean
+    - h3c
+    - smic
+    - cxmt
+    - ymtc
+    summary: Weekly synthesis for December 21–27 selected by npm briefing helper; no completed edition existed.
+      Rechecked original MiniMax, H3C and SemiAnalysis disclosures and used the investor filings checked in daily
+      research. Supplemental English policy/memory searches and official-ASML lookup yielded the December 22
+      supplier statement, added as source and news. GovInfo bill-version leads located but full legal status/effective-date
+      analysis was not completed; no legal conclusion adopted. Six in-period disclosures included, with Enflame
+      addition date distinguished from public filing date. No new benchmark rerun or comprehensive artifact audit.
+      Historical reports and daily run entries preserved; no profile, benchmark or forecast review dates advanced
+      by synthesis. Coverage limitations are explicit in the briefing.
+    source_ids:
+    - enflame-tencent-agreement-2026-12-26
+    - innolight-order-guidance-2026-12-24
+    - duv-component-outlook-2026-12-23
+    - minimax-empyrean-design-2026-12-22
+    - h3c-switch-interop-2026-12-21
+    - asml-match-statement-2026-12-22
+    - mlperf-training-6-1
+    - mlperf-inference-6-1
     - mlperf-endpoints-1-0
     - inferencex
