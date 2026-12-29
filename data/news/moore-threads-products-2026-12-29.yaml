@@ -1,0 +1,16 @@
+slug: moore-threads-products-2026-12-29
+published_at: '2026-12-29'
+event_date: null
+title: Moore Threads discloses S6000 and T1000 plans before commercial validation
+summary: The company filing describes S6000 training/inference and T1000 inference GPUs. Customer discussions
+  are ongoing and the new products have no sales revenue; its 100,000-card system proposal still awaits commercial
+  validation.
+impact: A product announcement does not establish delivered capacity, sustained training, manufacturing provenance
+  or independent performance. Dense BF16 performance and HBM bandwidth are not disclosed in this filing.
+companies:
+- moore-threads
+source_ids:
+- moore-threads-products-2026-12-29
+evidence: vendor
+added_at: '2026-12-29'
+correction_of: null

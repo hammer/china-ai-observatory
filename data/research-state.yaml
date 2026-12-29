@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-28
-last_automated_run_at: 2026-12-28
+last_research_at: 2026-12-29
+last_automated_run_at: 2026-12-29
 last_run_status: partial
-coverage: "December 28 daily screening and the December 21\u201327 weekly synthesis completed with partial\
-  \ evidence coverage. The briefing covers six disclosures, including a newly checked ASML statement; company\
-  \ and benchmark review dates were not advanced by synthesis."
+coverage: >-
+  December 29 screened twelve priority-1 companies and five oldest-reviewed remaining profiles,
+  plus Moore Threads. Two profiles received sourced additions. Coverage remains partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5264,5 +5264,48 @@ runs:
     - asml-match-statement-2026-12-22
     - mlperf-training-6-1
     - mlperf-inference-6-1
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-29'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - biren
+    - moore-threads
+    summary: English/Chinese grouped and targeted searches covered December 21–29 with older context. Read original
+      Moore Threads and Eoptolink filings; added two events and profile facts. Only these two profile review
+      dates advanced. Moore Threads publication follows the formal December 29 filing date; reporting says it
+      was available after market close December 28. Event date remains unknown for the planned release. Eoptolink
+      is a November 18 gap addition, not a current demand check. Earlier forecasts, facts and reports remain
+      intact. Priority searches otherwise returned already-recorded Enflame/InnoLight disclosures and older memory,
+      lithography and equipment-constraint reporting. Zhiqi tender candidate notice was read on an aggregator,
+      but the originating procurement record and final award were not verified; no production claim adopted.
+      Skyverse searches returned recirculated Q3 and November shipment material; RSLaser searches returned commentary
+      without new primary evidence; Biren results repeated validation-stage reporting. These screens are not
+      full profile revalidation. Reopened MLPerf Endpoints default ten-of-twelve view and InferenceX, which still
+      carries an unofficial-deployment warning; no new matched independent frontier comparison verified. No fresh
+      repository artifact audit or benchmark rerun; aggregate benchmark review date unchanged. Moore Threads
+      specification fields remain unknown, so no numerical output was invented. Private deployments, yields,
+      component provenance, customer acceptance, final procurement results and unindexed disclosures remain coverage
+      gaps.
+    source_ids:
+    - moore-threads-products-2026-12-29
+    - eoptolink-operations-2026-11-18
     - mlperf-endpoints-1-0
     - inferencex

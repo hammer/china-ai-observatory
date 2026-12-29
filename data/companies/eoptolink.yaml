@@ -19,6 +19,13 @@ key_fact:
     - eop-dsp
     - eoptolink
 facts:
+  - label: November order and expansion statement
+    value: Company reported no guidance cuts or cancellations as of November 18, with Chengdu and Thailand expansion
+      continuing. NPO batch shipments in 2027 and larger-scale delivery in 2028 remain forecasts.
+    evidence: vendor
+    as_of: '2026-11-18'
+    source_ids:
+    - eoptolink-operations-2026-11-18
   - label: 1.6T shipment progression
     value: Company reports higher second-quarter than first-quarter 2026 shipments;
       faster second-half growth is an expectation, not a realized result.
@@ -88,6 +95,7 @@ watch_for:
   - Volume adoption of next-generation optics
   - Domestic DSP and laser substitution
 source_ids:
+  - eoptolink-operations-2026-11-18
   - eop-dsp
   - eoptolink
   - cioe-optics-2026-09-11
@@ -99,7 +107,7 @@ source_ids:
   - eoptolink-operations-2026-10-23
   - eoptolink-q3-2026-10-30
   - eoptolink-ir-2026-10-29
-reviewed_at: 2026-11-04
+reviewed_at: 2026-12-29
 slug: eoptolink
 layers:
   - photonics
