@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-29
-last_automated_run_at: 2026-12-29
+last_research_at: 2026-12-30
+last_automated_run_at: 2026-12-30
 last_run_status: partial
 coverage: >-
-  December 29 screened twelve priority-1 companies and five oldest-reviewed remaining profiles,
-  plus Moore Threads. Two profiles received sourced additions. Coverage remains partial.
+  December 30 screened twelve priority-1 companies, the five oldest-reviewed remaining profiles
+  and Moore Threads. Only Moore Threads received a sourced addition; coverage remains partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5307,5 +5307,49 @@ runs:
     source_ids:
     - moore-threads-products-2026-12-29
     - eoptolink-operations-2026-11-18
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-30'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - biren
+    - moore-threads
+    summary: 'English/Chinese grouped and targeted searches covered December 22–30 with older context. Read original
+      Sina reporting of the December 29 Lushan announcement and wafer display; added one event and profile fact
+      without treating the localization claim as verified supply-chain sovereignty. Read CLS conference reporting
+      but did not adopt its technical performance ratios: primary artifacts, comparator identity and matched
+      setup were not verified. The vendor homepage was inaccessible through search retrieval. Priority results
+      otherwise mostly repeated existing disclosures, stock-market commentary and memory-policy reporting. A
+      CXMT investment in Wuhan Lianxun testing equipment was a new lead: located filing and shareholder-material
+      references, but full primary documents were not retrieved, so investment completion and equipment qualification
+      were not asserted. Regulatory-list news also remains unverified against the original instrument. Zhiqi
+      searches returned existing tender leads; no final award or capacity acceptance was verified. Skyverse returned
+      a recruitment page and shareholder-meeting notice; SMEE/RSLaser/Aishengna/Yuliangsheng screens produced
+      no newly verified production record, and Biren results were market-price reporting. These screens are not
+      complete profile revalidations; only Moore Threads review date advanced. Reopened MLPerf Endpoints default
+      ten-of-twelve results view. InferenceX no longer showed the previous unofficial-deployment warning in the
+      retrieved page; its removal does not authenticate the data. No new benchmark claims adopted, artifact audit
+      or rerun performed. Benchmark review date, forecasts and historical reports retained. Manufacturing yields,
+      HBM provenance, qualified deliveries and private deployments remain incompletely covered.'
+    source_ids:
+    - moore-threads-lushan-2026-12-29
+    - moore-threads-products-2026-12-29
     - mlperf-endpoints-1-0
     - inferencex

@@ -20,6 +20,13 @@ key_fact:
   source_ids:
     - moore-threads-2026-h1-report
 facts:
+  - label: Lushan localization announcement
+    value: Sina reports a December 29 wafer display and company claim of localization from chip design through
+      systems. Qualified production volume and component provenance were not established.
+    evidence: reported
+    as_of: '2026-12-29'
+    source_ids:
+    - moore-threads-lushan-2026-12-29
   - label: Next-generation product commercialization
     value: S6000 and T1000 remain in customer discussions with no new-product sales revenue. The proposed 100,000-card
       system still requires commercial validation, according to the December 29 filing.
@@ -84,6 +91,7 @@ watch_for:
   - Sustained training throughput
   - Compiler correctness and manufacturing access
 source_ids:
+  - moore-threads-lushan-2026-12-29
   - moore-threads-products-2026-12-29
   - moore-threads-20000-delivery-2026-12-07
   - mthreads
@@ -93,7 +101,7 @@ source_ids:
   - moore-threads-wuxi-center-primary-2026-10-16
   - moore-threads-q3-2026-10-29
   - moore-threads-forgetrain-2026-11-26
-reviewed_at: 2026-12-29
+reviewed_at: 2026-12-30
 slug: moore-threads
 layers:
   - accelerators
