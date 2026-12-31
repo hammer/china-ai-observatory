@@ -1,11 +1,11 @@
 schema_version: 2
 baseline_date: 2026-09-11
-last_research_at: 2026-12-30
-last_automated_run_at: 2026-12-30
+last_research_at: 2026-12-31
+last_automated_run_at: 2026-12-31
 last_run_status: partial
 coverage: >-
-  December 30 screened twelve priority-1 companies, the five oldest-reviewed remaining profiles
-  and Moore Threads. Only Moore Threads received a sourced addition; coverage remains partial.
+  December 31 screened twelve priority-1 companies and the five oldest-reviewed remaining profiles.
+  Added a CXMT-linked testing-equipment financing proposal from retrieved filings; coverage remains partial.
 timezone: Europe/London
 runs:
   - date: 2026-09-12
@@ -5351,5 +5351,46 @@ runs:
     source_ids:
     - moore-threads-lushan-2026-12-29
     - moore-threads-products-2026-12-29
+    - mlperf-endpoints-1-0
+    - inferencex
+
+  - date: '2026-12-31'
+    status: partial
+    companies:
+    - aishengna
+    - amec
+    - cambricon
+    - cxmt
+    - enflame
+    - eoptolink
+    - huawei
+    - innolight
+    - naura
+    - smic
+    - ymtc
+    - yuliangsheng
+    - smee
+    - zhiqi
+    - skyverse
+    - rslaser
+    - biren
+    summary: English/Chinese grouped and targeted searches covered December 23–31 plus older unresolved leads.
+      Retrieved the full Lianxun shareholder materials and CITIC sponsor review, resolving the prior primary-document
+      access gap. Added the December 19 financing proposal with its December 18 board date, January 5 shareholder
+      agenda and reported CXMT ownership link; only CXMT received a new fact and advanced review date. The Hubei
+      republication displays December 27 despite a December 28 URL path. Priority searches otherwise returned
+      mainly existing Enflame disclosures, older memory-policy reporting, optics market commentary and equipment-constraint
+      coverage. SMEE/RSLaser searches did not verify new qualified-production evidence; Zhiqi tender and Skyverse
+      leads remain unresolved against originating acceptance or final-award records. Biren market-price articles
+      did not establish a new industrial milestone. These are screens, not full profile revalidation. Reopened
+      MLPerf Endpoints default ten-of-twelve view and InferenceX; no matched independent current Chinese-versus-frontier
+      comparison was verified. InferenceX headline links were not accepted as benchmark evidence without underlying
+      artifacts and authenticated setup. No fresh repository artifact audit or benchmark rerun; benchmark review
+      date unchanged. Existing facts, forecasts, reports and run history preserved. Investment closing, manufacturing
+      yields, HBM provenance, qualified deliveries and private deployments remain coverage gaps.
+    source_ids:
+    - lianxun-investment-review-2026-12-19
+    - lianxun-meeting-2026-12-26
+    - cxmt-lianxun-report-2026-12-27
     - mlperf-endpoints-1-0
     - inferencex

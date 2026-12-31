@@ -26,6 +26,16 @@ key_fact:
     - cxmt-hbm-reuters-2026-08-31
     - cxmt
 facts:
+  - label: Proposed testing-equipment investment
+    value: ChangXin Xinyue, reported as CXMT’s wholly owned investment platform, proposes RMB 50 million
+      for 16.67% of Wuhan Lianxun. The memory-test project proposal is on the January 5, 2027 shareholder
+      agenda; completion and qualified capacity remain unverified.
+    evidence: reported
+    as_of: '2026-12-26'
+    source_ids:
+    - lianxun-investment-review-2026-12-19
+    - lianxun-meeting-2026-12-26
+    - cxmt-lianxun-report-2026-12-27
   - label: ISSCC 2027 memory research listing
     value: "ISSCC schedules paper 22.8 for February 16, 2027: 32 Gb DDR5 at 9.2 Gb/s/pin using
       vertical-surrounding-gate cells and wafer-level copper hybrid bonding. These title-level
@@ -130,6 +140,7 @@ facts:
     source_ids:
       - cxmt-overfund-projects-2026-09-29
 watch_for:
+  - January 5 shareholder decision and subsequent closing or tool qualification for Wuhan Lianxun
   - Customer-qualified HBM shipments
   - Stack yield and volume
   - Accelerators shipping with verified domestic DRAM
@@ -140,6 +151,9 @@ watch_for:
   - Shareholder approval, construction and operating milestones for the research and testing projects
   - Launch, independent validation and server qualification of the planned 4F2 DDR5 RDIMM
 source_ids:
+  - lianxun-investment-review-2026-12-19
+  - lianxun-meeting-2026-12-26
+  - cxmt-lianxun-report-2026-12-27
   - isscc-2027-program-2026-11-25
   - cxmt-lta-2026-11-17
   - cxmt-rdimm-sampling-2026-10-31
@@ -157,7 +171,7 @@ source_ids:
   - cxmt-4f2-rdimm-2026-10-11
   - cxmt-hbm3e-yields-2026-10-28
   - cxmt-hbm3e-yields-2026-10-28-relay
-reviewed_at: 2026-11-27
+reviewed_at: 2026-12-31
 slug: cxmt
 layers:
   - memory
